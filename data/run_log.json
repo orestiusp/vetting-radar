@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-11-27T14:36:47+00:00",
+  "run_at": "2026-11-28T13:52:58+00:00",
   "scope": "full",
   "sources_checked": 96,
   "baseline": 0,
-  "unchanged": 86,
-  "changed": 2,
+  "unchanged": 87,
+  "changed": 1,
   "error": 8,
   "errors": {
     "ocimf-requesting-a-sire-2-0-inspection": "HTTPError: 403 Client Error: Forbidden for url: https://support.ocimf.org/hc/en-gb/articles/12641420845469-SIRE-Operator-Requesting-a-SIRE-2-0-Inspection",
@@ -17,8 +17,7 @@
     "marathon-petroleum-global-marine": "HTTPError: 403 Client Error: Forbidden for url: https://www.marathonpetroleum.com/Operations/Global-Marine/"
   },
   "changed_ids": [
-    "equasis-home",
-    "intertanko-news-desk"
+    "imo-meeting-summaries"
   ],
   "lesson_candidates": {
     "new": 0,

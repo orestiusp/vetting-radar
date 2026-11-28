@@ -1,0 +1,24 @@
+{
+  "id": "20261128T134653-imo-meeting-summaries",
+  "source_id": "imo-meeting-summaries",
+  "source_name": "IMO – Meeting summaries",
+  "owner": "IMO",
+  "category": "regulation",
+  "url": "https://www.imo.org/en/MediaCentre/MeetingSummaries/Pages/Default.aspx",
+  "detected_at": "2026-11-28T13:46:53+00:00",
+  "previous_hash": "2c41ebf529823682962e16d4a18de8ea75c042001a140393fcfc4ddde6c85825",
+  "new_hash": "1ac821c878cd9c6112b8ef904910261d12be3c94bf9f8a5b0e5beb06cce41774",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -20,2 +20,3 @@\n Session / 23 - 27 November\n+COMPLETED\n Intersessional Working Group on Reduction of GHG Emissions from Ships (ISWG-GHG)",
+    "lines_added": 1,
+    "lines_removed": 0,
+    "added_sample": [
+      "COMPLETED"
+    ],
+    "removed_sample": []
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}
