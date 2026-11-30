@@ -30,9 +30,9 @@ SIRE_SECTIONS = {"2.1": "Certification", "2.2": "Management Oversight", "2.3": "
     "10.7": "Fire Protection Measures"}
 TOOLBOX_LABEL = "Toolbox talk (PDF)"  # one button label everywhere (hub, lesson pages, homepage, the sheet itself)
 TOOLBOX_LABEL_HTML = "Toolbox talk (print)"  # only when no PDF could be made (no headless Chrome): the link then opens the printable page
-TOPICS = ["Enclosed spaces", "Mooring", "Cargo & vapour", "STS", "Fire", "Bridge & navigation", "Personal safety", "Pollution", "Machinery"]
+TOPICS = ["Enclosed spaces", "Mooring", "Cargo & vapour", "STS", "Fire", "Bridge & navigation", "Personal safety", "Pollution", "Machinery", "Cyber security"]
 VESSELS = [("crude", "Crude oil"), ("product", "Product"), ("chemical", "Chemical"), ("LPG", "LPG"), ("LNG", "LNG"), ("other", "Transferable (other ship types)")]
-SOURCE_TYPES = [("investigation body", "Investigation bodies"), ("P&I club", "P&I clubs"), ("industry body", "Industry bodies"), ("class", "Class societies")]
+SOURCE_TYPES = [("investigation body", "Investigation bodies"), ("P&I club", "P&I clubs"), ("industry body", "Industry bodies"), ("class", "Class societies"), ("news organisation", "News organisations")]
 REQUIRED = ["id", "title", "summary3", "what_went_wrong", "root_cause", "key_lessons", "check_on_board", "sire2_tags", "vessel_types",
             "operation", "topic", "source_body", "source_type", "source_title", "source_url", "source_published", "checked_on"]
 # Editorial cap: at most 2 new lessons per ISO week (a warning, never a build failure).
@@ -114,6 +114,21 @@ def build(ctx, vis, preview, lotw):
         return (f'{pre}lessons/{l["id"]}-toolbox.pdf', TOOLBOX_LABEL) if os.path.exists(pdf) else (f'{pre}lessons/{l["id"]}-toolbox.html', TOOLBOX_LABEL_HTML)
     def srcline(l):
         return f'{e(l["source_short"])}{" · published " + fmt_date(l["source_published"]) if l.get("source_published") else ""}'
+    def ww_h(l):
+        return e(l.get("what_went_wrong_heading") or "What went wrong")
+    def rc_h(l):
+        return e(l.get("root_cause_heading") or "Root cause (as found by the investigators)")
+    def further_src(l):
+        refs = l.get("further_sources") or []
+        if not refs:
+            return ""
+        items = "".join(
+            f'<li><a href="{e(s["url"])}" rel="noopener">{e(s["label"])}</a>'
+            + (f' — {e(s["full"])}' if s.get("full") else "")
+            + "</li>"
+            for s in refs
+        )
+        return f'<h2>Further sources</h2><ul class="srclist">{items}</ul>'
 
     # ---- toolbox-talk sheets first (the PDF links depend on them) ----
     tb_files = []
@@ -129,7 +144,7 @@ def build(ctx, vis, preview, lotw):
 <div class="sheet"><div class="sh"><span class="b">{ctx["logo"]("t")}Vetting Radar</span><span class="t">Toolbox talk · onboard safety meeting · 10 min</span></div>
 <h1>{e(l['title'])}</h1><p class="sub">{meta} {draft(l)}</p>
 <h2>What happened</h2><div class="three">{e(l['summary3'])}</div>
-<div class="cols2"><div><h2>What went wrong</h2><ul>{''.join(f"<li>{e(x)}</li>" for x in l['what_went_wrong'][:5])}</ul></div>
+<div class="cols2"><div><h2>{ww_h(l)}</h2><ul>{''.join(f"<li>{e(x)}</li>" for x in l['what_went_wrong'][:5])}</ul></div>
 <div><h2>Key lessons</h2><ul>{''.join(f"<li>{e(x)}</li>" for x in l['key_lessons'][:5])}</ul></div></div>
 {f'<h2>Discuss with your team</h2><ol class="q">{qs}</ol>' if qs else ''}
 <h2>Check on board this week</h2><div class="box"><ul class="checklist">{''.join(f"<li>{e(x)}</li>" for x in l['check_on_board'][:6])}</ul></div>
@@ -184,14 +199,15 @@ This sheet is Vetting Radar's own short summary to support discussion. It is not
 <h1>{e(l['title'])}</h1><div class="metaline"><span class="badge who">{e(l.get('ship_type_label', ''))}</span><span class="badge who">{e(l.get('operation_label', ''))}</span><span class="badge who">{e(l['source_type'].capitalize())}</span>{draft(l)}</div></div></section>
 <div class="wrap page"><div class="lesson-grid"><div><article class="card lbody">
 <h2>In three lines</h2><div class="three">{e(l['summary3'])}</div>
-<h2>What went wrong</h2><ul>{''.join(f"<li>{e(x)}</li>" for x in l['what_went_wrong'])}</ul>
-<h2>Root cause (as found by the investigators)</h2><p>{e(l['root_cause'])}</p>
+<h2>{ww_h(l)}</h2><ul>{''.join(f"<li>{e(x)}</li>" for x in l['what_went_wrong'])}</ul>
+<h2>{rc_h(l)}</h2><p>{e(l['root_cause'])}</p>
 <h2>Key lessons</h2><ul>{''.join(f"<li>{e(x)}</li>" for x in l['key_lessons'])}</ul>
 <h2>What to check on board</h2><ul class="checklist">{''.join(f"<li>{e(x)}</li>" for x in l['check_on_board'])}</ul>
 <h2>Mapping to vetting and PSC</h2><div class="mapwrap"><table class="maptable"><tr><th>Scheme</th><th>Area</th><th>Chapter / meaning</th></tr>{maprows}</table></div>
 <p class="disc">Tags are Vetting Radar's editorial view, not OCIMF's, CDI's, a PSC regime's or the investigators'. SIRE 2.0 section numbers per the OCIMF Question Library v1.0; PSC codes from the Paris MoU deficiency code list.</p>
 <h2>Source</h2><div class="srcbox"><b>{e(l['source_body'])}</b>: "{e(l['source_title'])}".{(' Occurred ' + fmt_date(l['occurred']) + ' ·') if l.get('occurred') else ''} Published {fmt_date(l['source_published'])} · <a href="{e(l['source_url'])}" rel="noopener">Read the full report at the source</a><br>
 <span class="srcnote">Our summary, in our own words; vessel names appear only in the official report title. Checked {fmt_date(l['checked_on'])}. Not legal advice. <a href="../lessons-policy.html">How we write safety lessons</a> · Spotted an error? <a href="mailto:customer@vettingradar.com?subject=Safety%20lesson%20correction:%20{e(l['id'])}">customer@vettingradar.com</a></span></div>
+{further_src(l)}
 <div class="btnrow"><a class="btn" href="{e(tbh)}" data-goatcounter-click="dl-toolbox-{e(l['id'])}" data-goatcounter-title="Toolbox talk">{icon("todo")}{e(tbl)}</a><a class="btn light" href="https://www.linkedin.com/sharing/share-offsite/?url={e(SITE_URL)}/lessons/{e(l['id'])}.html" rel="noopener" data-goatcounter-click="share-linkedin-{e(l['id'])}">Share on LinkedIn</a><button class="btn light" type="button" data-copy>Copy link</button></div>
 </article></div>
 <aside class="side">{review}
@@ -261,7 +277,7 @@ This sheet is Vetting Radar's own short summary to support discussion. It is not
          head=head(0), section="lessons.html", desc="How Vetting Radar writes safety lessons: our own words, source links, no names, human review, not legal advice.")
 
     # ---- public data (published fields only; review notes only in preview) ----
-    keep = [k for k in ["id", "title", "summary3", "what_went_wrong", "root_cause", "key_lessons", "check_on_board", "discussion_questions", "sire2_tags",
+    keep = [k for k in ["id", "title", "summary3", "what_went_wrong", "what_went_wrong_heading", "root_cause", "root_cause_heading", "key_lessons", "check_on_board", "discussion_questions", "further_sources", "sire2_tags",
             "cdi_tags", "psc_codes", "vessel_types", "operation", "topic", "severity", "source_body", "source_type", "source_title", "source_url",
             "source_published", "occurred", "checked_on", "vr_published", "lesson_of_week"]]
     pub = [{**{k: l.get(k) for k in keep}, **({"reviewed": l.get("reviewed"), "review_notes": l.get("review_notes")} if preview else {})} for l in vis]

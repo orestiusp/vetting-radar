@@ -96,6 +96,8 @@
 .pagehead.safe-head .kicker a{color:inherit;text-decoration:none}.pagehead.safe-head .kicker a:hover{text-decoration:underline}
 .revbox{border:1px dashed #c99a1e;background:#fffaf0}.revbox ul{margin:6px 0 0;padding-left:18px;font-size:.84rem}.revbox li{margin:4px 0}
 .srcnote{display:block;margin-top:6px;font-size:.8rem;color:var(--muted)}
+.lbody .srclist{margin:8px 0 0;padding-left:20px;font-size:.88rem}
+.lbody .srclist li{margin:0 0 6px}
 .mapwrap{overflow-x:auto}
 .linkbtn{background:none;border:0;padding:0;font:inherit;color:var(--teal);font-weight:600;cursor:pointer;text-decoration:underline}
 .lcard[hidden]{display:none}
