@@ -1,5 +1,41 @@
 [
   {
+    "id": "20261130T162437-equasis-home",
+    "source_id": "equasis-home",
+    "source_name": "Equasis – home",
+    "owner": "Equasis",
+    "category": "psc",
+    "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+    "detected_at": "2026-11-30T16:24:37+00:00",
+    "previous_hash": "b4cf060667cc2616941163d924283eb814ecdbd380b912c0276b44fcc30c57fe",
+    "new_hash": "bebe61a4d3f8898b7543044420d81c7bfadea3f95e94ff869f7ced933c06b120",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -15,10 +15,6 @@\n LAST DATA UPDATE :\n-VesselTracker\n-Signal Ocean\n-OCIMF\n-CDI\n-Det Norske Veritas\n-Nippon Kaiji Kyokai\n-Registro Italiano Navale\n-Lloyd's Register\n+Türk Loydu\n+Mediterranean MoU\n+Paris MoU\n+Emirates Classification Society\n USER ACTIVITY :",
+      "lines_added": 4,
+      "lines_removed": 8,
+      "added_sample": [
+        "Türk Loydu",
+        "Mediterranean MoU",
+        "Paris MoU",
+        "Emirates Classification Society"
+      ],
+      "removed_sample": [
+        "VesselTracker",
+        "Signal Ocean",
+        "OCIMF",
+        "CDI",
+        "Det Norske Veritas",
+        "Nippon Kaiji Kyokai",
+        "Registro Italiano Navale",
+        "Lloyd's Register"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
     "id": "20261130T122939-siot-trieste-terminal-information-2026-pdf",
     "source_id": "siot-trieste-terminal-information-2026-pdf",
     "source_name": "SIOT Trieste – Terminal Information & Port Regulations 2026 (PDF)",

@@ -13,14 +13,10 @@ Please Login first
 First time visiting ?
 You need to register in order to use ship and company search.
 LAST DATA UPDATE :
-VesselTracker
-Signal Ocean
-OCIMF
-CDI
-Det Norske Veritas
-Nippon Kaiji Kyokai
-Registro Italiano Navale
-Lloyd's Register
+Türk Loydu
+Mediterranean MoU
+Paris MoU
+Emirates Classification Society
 USER ACTIVITY :
 Cluster Maps
 Equasis's contributors
