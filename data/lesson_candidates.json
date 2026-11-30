@@ -3,43 +3,43 @@
   "feeds": {
     "maib": {
       "initialised": true,
-      "last_checked": "2026-11-29T13:59:26+00:00",
-      "last_ok": "2026-11-29T13:59:26+00:00",
+      "last_checked": "2026-11-30T12:35:39+00:00",
+      "last_ok": "2026-11-30T12:35:39+00:00",
       "last_error": null,
       "items_in_feed": 50
     },
     "sg-tsib": {
       "initialised": true,
-      "last_checked": "2026-11-29T13:59:27+00:00",
-      "last_ok": "2026-11-29T13:59:27+00:00",
+      "last_checked": "2026-11-30T12:35:40+00:00",
+      "last_ok": "2026-11-30T12:35:40+00:00",
       "last_error": null,
       "items_in_feed": 72
     },
     "no-nsia": {
       "initialised": true,
-      "last_checked": "2026-11-29T13:59:28+00:00",
-      "last_ok": "2026-11-29T13:59:28+00:00",
+      "last_checked": "2026-11-30T12:35:40+00:00",
+      "last_ok": "2026-11-30T12:35:40+00:00",
       "last_error": null,
       "items_in_feed": 1
     },
     "ocimf-info": {
       "initialised": true,
-      "last_checked": "2026-11-29T13:59:28+00:00",
-      "last_ok": "2026-11-29T13:59:28+00:00",
+      "last_checked": "2026-11-30T12:35:41+00:00",
+      "last_ok": "2026-11-30T12:35:41+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "swedish-club": {
       "initialised": true,
-      "last_checked": "2026-11-29T13:59:29+00:00",
-      "last_ok": "2026-11-29T13:59:29+00:00",
+      "last_checked": "2026-11-30T12:35:42+00:00",
+      "last_ok": "2026-11-30T12:35:42+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "ukpandi-circulars": {
       "initialised": true,
-      "last_checked": "2026-11-29T13:59:30+00:00",
-      "last_ok": "2026-11-29T13:59:30+00:00",
+      "last_checked": "2026-11-30T12:35:42+00:00",
+      "last_ok": "2026-11-30T12:35:42+00:00",
       "last_error": null,
       "items_in_feed": 10
     }

@@ -1,0 +1,47 @@
+{
+  "id": "20261130T122935-imo-meeting-summaries",
+  "source_id": "imo-meeting-summaries",
+  "source_name": "IMO – Meeting summaries",
+  "owner": "IMO",
+  "category": "regulation",
+  "url": "https://www.imo.org/en/MediaCentre/MeetingSummaries/Pages/Default.aspx",
+  "detected_at": "2026-11-30T12:29:35+00:00",
+  "previous_hash": "1ac821c878cd9c6112b8ef904910261d12be3c94bf9f8a5b0e5beb06cce41774",
+  "new_hash": "ae3208b0cea980e9d620bb2a25f5415fcb2a9880016073e074a964da43af0ef0",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -17,18 +17,8 @@\n November\n-23\n-rd\n-Session / 23 - 27 November\n-COMPLETED\n-Intersessional Working Group on Reduction of GHG Emissions from Ships (ISWG-GHG)\n+85\n+th\n+Session / 30 November - 04 December\n+Marine Environment Protection Committee (MEPC)\n Forthcoming Meetings\n-November\n-85\n-th\n-Session / 30 November - 03 December\n-Marine Environment Protection Committee (MEPC)\n December\n-MEPC.ES/2\n-nd\n-Session / 04 - 04 December\n-Marine Environment Protection Committee (MEPC.ES/2) [subject to confirmation by MEPC 85]\n 112\n@@ -118,2 +108,7 @@\n November\n+23\n+rd\n+Session / 23 - 27 November\n+COMPLETED\n+Intersessional Working Group on Reduction of GHG Emissions from Ships (ISWG-GHG)\n 138",
+    "lines_added": 9,
+    "lines_removed": 14,
+    "added_sample": [
+      "85",
+      "th",
+      "Session / 30 November - 04 December",
+      "Marine Environment Protection Committee (MEPC)",
+      "23",
+      "rd",
+      "Session / 23 - 27 November",
+      "COMPLETED",
+      "Intersessional Working Group on Reduction of GHG Emissions from Ships (ISWG-GHG)"
+    ],
+    "removed_sample": [
+      "23",
+      "rd",
+      "Session / 23 - 27 November",
+      "COMPLETED",
+      "Intersessional Working Group on Reduction of GHG Emissions from Ships (ISWG-GHG)",
+      "November",
+      "85",
+      "th",
+      "Session / 30 November - 03 December",
+      "Marine Environment Protection Committee (MEPC)",
+      "MEPC.ES/2",
+      "nd",
+      "Session / 04 - 04 December",
+      "Marine Environment Protection Committee (MEPC.ES/2) [subject to confirmation by MEPC 85]"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

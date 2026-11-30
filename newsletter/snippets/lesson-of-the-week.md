@@ -1,13 +1,13 @@
 ## Lesson of the week
 
-**[Torch used beside an open tank opening: unpermitted hot work caused a fatal explosion](https://vettingradar.com/lessons/hot-work-torch-beside-open-tank-explosion-2025.html?utm_source=newsletter&utm_medium=email&utm_campaign=lesson-of-the-week)**
+**[Cyberattacks reported on up to 50 tankers: what to check on the ship's networks](https://vettingradar.com/lessons/cyber-hygiene-tanker-router-attacks-2026.html?utm_source=newsletter&utm_medium=email&utm_campaign=lesson-of-the-week)**
 
-During loading alongside, the chief engineer of a liquid bulk tank vessel used a small propane torch on deck to free broken bolts on a cargo tank hatch cover. Fittings had been taken off the cover, leaving open holes into a tank whose cargo gave off flammable gas. The flame ignited the gas and the tank exploded, killing the chief engineer and injuring three crew.
+On 24 November 2026, news reports citing US officials said cyberattacks on as many as 50 tankers carrying oil, liquefied gas and chemicals were under investigation. The same reporting said a flaw in a widely used shipboard router and firewall product may have been the entry path, and that some ships received bomb threats. No official investigation report has been published, and this lesson does not treat those details as confirmed findings. The checks below are drawn from published IMO, industry, class and OCIMF guidance.
 
 **Check on board:**
 
-- Hot work procedure and permit on board, in line with ISGOTT and the SMS, and crew can say when it applies (including small torches and heat guns).
-- Recent hot work permits complete: location, gas readings, isolation of nearby tanks and lines, fire watch and the required sign-offs.
-- Portable torches, grinders and heat guns kept in a controlled place and issued only against a permit.
+- Company cyber risk procedure on board, naming the responsible officer and the person who manages accounts and passwords, plus an inventory of sensitive IT and OT systems that matches what is fitted.
+- Router and firewall firmware version recorded, with the date of the last security update; a company-controlled barrier in place, not only the communications provider's device.
+- IT and OT networks segregated; unused USB ports on bridge and control systems secured or disabled; removable media scanned on a stand-alone computer before use.
 
-[Read the lesson](https://vettingradar.com/lessons/hot-work-torch-beside-open-tank-explosion-2025.html) · [This week's toolbox talk](https://vettingradar.com/lessons/hot-work-torch-beside-open-tank-explosion-2025-toolbox.pdf) · Source: US NTSB, published 15 Jul 2026
+[Read the lesson](https://vettingradar.com/lessons/cyber-hygiene-tanker-router-attacks-2026.html) · [This week's toolbox talk](https://vettingradar.com/lessons/cyber-hygiene-tanker-router-attacks-2026-toolbox.pdf) · Source: WSJ (via Iran International and TechCrunch), published 24 Nov 2026

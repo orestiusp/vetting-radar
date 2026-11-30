@@ -13,16 +13,14 @@ Please Login first
 First time visiting ?
 You need to register in order to use ship and company search.
 LAST DATA UPDATE :
-Assuranceforeningen Gard - Bermuda
-Assuranceforeningen Skuld - Norway
-Paris MoU
-Mediterranean MoU
-Türk Loydu
-Lloyd's Register
+VesselTracker
+Signal Ocean
+OCIMF
+CDI
+Det Norske Veritas
 Nippon Kaiji Kyokai
-Biro Klasifikasi Indonesia
-American Bureau of Shipping
-Indian Register of Shipping
+Registro Italiano Navale
+Lloyd's Register
 USER ACTIVITY :
 Cluster Maps
 Equasis's contributors

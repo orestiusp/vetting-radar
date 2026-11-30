@@ -1,0 +1,40 @@
+{
+  "id": "20261130T122935-equasis-home",
+  "source_id": "equasis-home",
+  "source_name": "Equasis – home",
+  "owner": "Equasis",
+  "category": "psc",
+  "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+  "detected_at": "2026-11-30T12:29:35+00:00",
+  "previous_hash": "b81f568cb83f986ed75e01d51b3b5591a185501907f67fdcedb29f40a2a872fc",
+  "new_hash": "b4cf060667cc2616941163d924283eb814ecdbd380b912c0276b44fcc30c57fe",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -15,12 +15,10 @@\n LAST DATA UPDATE :\n-Assuranceforeningen Gard - Bermuda\n-Assuranceforeningen Skuld - Norway\n-Paris MoU\n-Mediterranean MoU\n-Türk Loydu\n+VesselTracker\n+Signal Ocean\n+OCIMF\n+CDI\n+Det Norske Veritas\n+Nippon Kaiji Kyokai\n+Registro Italiano Navale\n Lloyd's Register\n-Nippon Kaiji Kyokai\n-Biro Klasifikasi Indonesia\n-American Bureau of Shipping\n-Indian Register of Shipping\n USER ACTIVITY :",
+    "lines_added": 7,
+    "lines_removed": 9,
+    "added_sample": [
+      "VesselTracker",
+      "Signal Ocean",
+      "OCIMF",
+      "CDI",
+      "Det Norske Veritas",
+      "Nippon Kaiji Kyokai",
+      "Registro Italiano Navale"
+    ],
+    "removed_sample": [
+      "Assuranceforeningen Gard - Bermuda",
+      "Assuranceforeningen Skuld - Norway",
+      "Paris MoU",
+      "Mediterranean MoU",
+      "Türk Loydu",
+      "Nippon Kaiji Kyokai",
+      "Biro Klasifikasi Indonesia",
+      "American Bureau of Shipping",
+      "Indian Register of Shipping"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}
