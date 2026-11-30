@@ -1051,6 +1051,126 @@
       "source_title": "Marine Investigation Report: Explosion aboard Sludge Vessel Hunts Point (MIR-26-22)",
       "source_url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2622.pdf",
       "source_published": "2026-07-15"
+    },
+    {
+      "cdi_tags": [],
+      "psc_codes": [],
+      "discussion_questions": [
+        "Who on board is responsible for cyber risk, and where is the current list of IT and OT systems kept?",
+        "If a crew member received a threatening message, or a computer started acting oddly, who would they tell and what would happen next?",
+        "Which networks on this ship are for office work and crew welfare, and which are for navigation, cargo or machinery? How are they kept apart?",
+        "When did we last update the router or firewall firmware, and how would we know if a technician's USB stick had been checked before it was plugged in?"
+      ],
+      "related_updates": [],
+      "occurred": null,
+      "reuse_note": "News reporting and public guidance; we summarise and link. No official investigation report has been published.",
+      "intertanko_ref": null,
+      "ai_drafted": true,
+      "reviewed": true,
+      "publish": true,
+      "reviewer": "Orestis Perilis",
+      "reviewed_at": "2026-11-30",
+      "vr_published": "2026-11-30",
+      "lesson_of_week": "2026-11-30",
+      "checked_on": "2026-11-30",
+      "id": "cyber-hygiene-tanker-router-attacks-2026",
+      "title": "Cyberattacks reported on up to 50 tankers: what to check on the ship's networks",
+      "summary3": "On 24 November 2026, news reports citing US officials said cyberattacks on as many as 50 tankers carrying oil, liquefied gas and chemicals were under investigation. The same reporting said a flaw in a widely used shipboard router and firewall product may have been the entry path, and that some ships received bomb threats. No official investigation report has been published, and this lesson does not treat those details as confirmed findings. The checks below are drawn from published IMO, industry, class and OCIMF guidance.",
+      "what_went_wrong_heading": "What has been reported",
+      "what_went_wrong": [
+        "News reports on 24 November 2026, citing US officials, said cyberattacks on as many as 50 tankers carrying oil, liquefied gas and chemicals were being investigated.",
+        "The same reporting said attackers may have used a flaw in a widely used shipboard router and firewall product. That entry path has not been confirmed in an official investigation report.",
+        "Some of the ships were also reported to have received bomb threats.",
+        "A separate IMCA safety flash earlier in November 2026, not officially tied to those reports, described a tanker IT incident in which the company relied on a communications provider's firewall, firmware was hard to update, internal network barriers were weak, and a backup allowed the office systems to be restored. The entry point in that case was not confirmed, and key operational technology was reported as unaffected."
+      ],
+      "root_cause_heading": "Cause (not yet established)",
+      "root_cause": "No official investigation findings have been published for the reported attacks on up to 50 tankers, so this lesson does not state a cause. Public reporting has suggested a router and firewall flaw as a possible entry path; that remains unconfirmed here. The practical checks that follow are taken from published guidance that already applies on tankers: IMO resolution MSC.428(98), which says an approved safety management system should take cyber risk into account; the IMO Guidelines on maritime cyber risk management (MSC-FAL.1/Circ.3/Rev.4, 28 May 2026); the industry Guidelines on Cyber Security Onboard Ships, version 5; IACS unified requirements E26 and E27, which are mandatory for ships contracted for construction on or after 1 July 2024 and may be used as guidance on other ships; and OCIMF SIRE 2.0 question 7.5.1.",
+      "key_lessons": [
+        "Treat router and firewall firmware as critical equipment: know the current version, apply security updates in the maintenance cycle, and do not depend only on a communications provider's device.",
+        "Keep information technology (office, email, crew welfare) and operational technology (navigation, cargo, machinery) on separate networks, with only controlled links between them.",
+        "Remote access to shipboard systems should be known to the company, approved in advance, made through a secure method, and switched off when it is not needed.",
+        "USB sticks and other removable media should be scanned on a computer that is not connected to the ship's control network; unused ports on bridge and control systems should be secured or disabled.",
+        "Give each user their own account, change default passwords, do not pass generic passwords on at crew change, and limit administrator rights to senior officers named in the procedure.",
+        "Keep backups that would survive an attack, and test that they can be restored. Have a hard-copy cyber contingency plan and shore technical contacts ready, because some incidents delete data or cut communications.",
+        "Crew should know how to report a suspicious message, a bomb threat, or odd computer behaviour, and how quickly the company, flag or coastal State must be told.",
+        "An inspector or charterer may ask whether officers can explain the cyber procedure, and may want to see the IT and OT inventory, remote-access approvals, training records, hard-copy contingency plans and shore support contacts. They should not be shown the confidential ship security plan; confirmation that it exists is enough."
+      ],
+      "check_on_board": [
+        "Company cyber risk procedure on board, naming the responsible officer and the person who manages accounts and passwords, plus an inventory of sensitive IT and OT systems that matches what is fitted.",
+        "Router and firewall firmware version recorded, with the date of the last security update; a company-controlled barrier in place, not only the communications provider's device.",
+        "IT and OT networks segregated; unused USB ports on bridge and control systems secured or disabled; removable media scanned on a stand-alone computer before use.",
+        "Records of approval for any recent local or remote access by a technician or contractor, and remote access switched off when not in use.",
+        "Only senior officers hold administrator accounts; no default or shared passwords left over from a crew change.",
+        "Backups taken, stored so they would survive an attack, and a test restore recorded; hard-copy cyber contingency plans and shore IT contacts available; crew briefed on how to report threatening or suspicious messages and unusual system behaviour, with the last training or awareness session recorded."
+      ],
+      "sire2_tags": [
+        "7.5"
+      ],
+      "vessel_types": [
+        "all tankers"
+      ],
+      "ship_type_label": "All tankers",
+      "operation": "cyber security",
+      "operation_label": "Shipboard networks and communications",
+      "topic": "Cyber security",
+      "source_body": "The Wall Street Journal, as reported by Iran International and TechCrunch",
+      "source_short": "WSJ (via Iran International and TechCrunch)",
+      "source_type": "news organisation",
+      "source_title": "US suspects Iran may be behind cyberattacks on dozens of ships – WSJ",
+      "source_url": "https://www.iranintl.com/en/202611243672",
+      "source_published": "2026-11-24",
+      "further_sources": [
+        {
+          "label": "TechCrunch, 24 November 2026",
+          "full": "Dozens of oil and shipping tankers hacked in recent weeks, per report (includes the reported router and firewall flaw, not named in the Iran International write-up).",
+          "url": "https://techcrunch.com/2026/11/24/dozens-of-oil-and-shipping-tankers-hacked-in-recent-weeks-per-report/"
+        },
+        {
+          "label": "IMO MSC-FAL.1/Circ.3/Rev.4",
+          "full": "Guidelines on maritime cyber risk management, approved 28 May 2026.",
+          "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Security/Documents/MSC-FAL.1-Circ.3-Rev.4.pdf"
+        },
+        {
+          "label": "IMO resolution MSC.428(98)",
+          "full": "Maritime cyber risk management in safety management systems, adopted 16 June 2017.",
+          "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.428%2898%29.pdf"
+        },
+        {
+          "label": "IMO, Maritime cyber risk",
+          "full": "IMO's public summary of the circular and the resolution.",
+          "url": "https://www.imo.org/en/ourwork/security/pages/cyber-security.aspx"
+        },
+        {
+          "label": "Guidelines on Cyber Security Onboard Ships, version 5",
+          "full": "Industry guidelines published 14 November 2024, produced and supported by BIMCO, ICS, INTERTANKO, OCIMF, IMCA and other bodies.",
+          "url": "https://www.bimco.org/media/s4ddrsfe/2024-11-14-guidelines_on_cyber_security-v5-final.pdf"
+        },
+        {
+          "label": "IACS UR E26 Rev.1",
+          "full": "Cyber resilience of ships, November 2023. Mandatory for ships contracted for construction on or after 1 July 2024; may be used as guidance on other ships.",
+          "url": "https://iacs.s3.af-south-1.amazonaws.com/wp-content/uploads/2022/02/04140503/UR-E26-Rev.1-Nov-2023-CR.pdf"
+        },
+        {
+          "label": "IACS UR E27 Rev.1",
+          "full": "Cyber resilience of on-board systems and equipment, September 2023. Same implementation date as UR E26.",
+          "url": "https://iacs.s3.af-south-1.amazonaws.com/wp-content/uploads/2022/05/29103853/UR-E27-Rev.1-Sep-2023-CLN.pdf"
+        },
+        {
+          "label": "IMCA Safety Flash 19/26",
+          "full": "Cyber-attack on vessel, 5 November 2026. An anonymised flash; not officially tied to the 24 November reporting.",
+          "url": "https://www.imca-int.com/resources/safety/safety-flashes/1926-cyber-attack-on-vessel/?pdf="
+        },
+        {
+          "label": "OCIMF SIRE 2.0 Question Library, Part 1, v1.0 (January 2022), question 7.5.1",
+          "full": "Cyber security risk management, including inspector actions, expected evidence, and a citation of TMSA KPI 13.1.2 (cyber threat among security threats to be identified).",
+          "url": "https://www.ocimf.org/document-libary/630-sire-2-0-question-library-part-1-chapters-1-to-7-version-1-0-january-2022/file"
+        },
+        {
+          "label": "OCIMF, SIRE 2.0 programme",
+          "full": "Programme page for the inspection regime that uses the Question Library.",
+          "url": "https://www.ocimf.org/programmes/sire-2-0/"
+        }
+      ]
     }
   ]
 }
