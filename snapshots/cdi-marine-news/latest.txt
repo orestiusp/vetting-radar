@@ -11,34 +11,16 @@ This section is to inform you of matters of general interest and for advising me
 It will be shown on the homepage everytime you log on.
 CDI address for e-mail:
 chemdist@cdim.org
-6 November 2026
-CDI Welcome Viroque Bioenergy S.L. to CDI-T
-CDI Is pleased to announce that Viroque Bioenergy S.L. has joined CDI-T as a chemical company participant
-18 September 2026
-CDI Welcomes Exelerate Energy Inc to CDI-Marine & CDI-Terminals
-CDI is pleased to announce that Excelerate Energy Inc have joined both the CDI-Marine Scheme as Chemical company participants and the CDI-Terminal inspection scheme as a Chemical company participants
-15 September 2026
-CDI Announces “Alternative Energy & Power Supply” (AEPS) Questionnaire
-At the request of CDI Marine Chemical member companies, CDI established a dedicated working group to develop and produce its new “Alternative Energy & Power Supply” (AEPS) Questionnaire.
-Objectives
-The following are the key objectives:
-1. To incorporate alternative marine fuels and power sources into the ongoing development of the CDI Marine Ship Inspection Report (SIR).
-2. To support CDI stakeholders, participants, and vessel operators in managing the risks associated with emerging fuels and power technologies through CDI's marine inspection programme.
-3. To contribute to the International Maritime Organization's (IMO) objective of achieving net-zero greenhouse gas (GHG) emissions within the shipping industry.
-4. To identify ways in which CDI can support the IMO transition and assist participants and vessel operators through its inspection framework.
-5. To develop rapid-response inspection protocols covering alternative fuels and power sources as they emerge.
-6. To evaluate options for incorporating these protocols into the existing CDI 10th Edition Ship Inspection Report (SIR).
-Development of the AEPS Questionnaire
-Working in close collaboration with CDI stakeholders, CDI has developed a comprehensive AEPS inspection protocol and supporting Guidance Notes (GN) covering a range of alternative fuels and energy sources.
-The AEPS questionnaire is designed to ensure the continued provision of high-quality marine assurance information, addressing the risks associated with these technologies in the following key areas:
-• Personal safety
-• Personal protective equipment and practices
-• Operational safety
-• Crew competency and training
-• Environmental protection, health, and safety
-• Certification and compliance
-• Firefighting and emergency response
-New AEPS Chapters in the 10th Edition Ship Inspection Report (SIR)
+7 November 2026
+Reminder: CDI Will Launch its updated 10th Edition SIR: on the 14 Dec 2026:
+Reminder: CDI Will Launch its updated 10th Edition SIR: on the 14 Dec 2026: To include “Alternative Fuels and Power Supply” (AEPS)
+Further to CDI’s announcement on the 15th September 2026, CDI reminds all stakeholders that CDI is launching its updated and expanded 10th Edition SIR on the 14th December 2026
+Important Ship Operator Notes
+- Any Ship Inspection request received before 14 December, and the inspection is conducted before 14 December ; will use the old 10th Edition SIR (i.e. without AEPS questions).
+- Any Ship inspection request received before, on or after 14 December ; where the inspection is conducted on or after 14 December will use the applicable AEPS questions.
+CDI also reminds all stakeholders that the new “Alternative Energy & Power Supply” (AEPS) Questionnaire, remains available to download from the CDI web shop in PDF format.
+- This is also now available in Chinese as well as the English Language
+As advised, the new AEPS Chapters will be included in the expanded 10th Edition Ship Inspection Report (SIR).
 The AEPS questionnaire introduces the following new chapters to the existing 10th Edition Ship Inspection Report (SIR)
 • Chapter 15 – Marine Biofuels
 • Chapter 16 – Methanol and Ethanol as Fuel
@@ -57,11 +39,51 @@ The AEPS content will be incorporated into:
 • The CDI Marine Report Editor Inspector software
 • The CDI Marine database
 These changes will apply to all vessel types and Marine inspection types currently covered by CDI.
-Availability and Launch
-CDI will shortly release PDF versions of the AEPS questionnaire, next week, which will be available for download from the CDI website.
+Launch
 The official launch of CDI’s “ Alternative Energy & Power Supply” (AEPS) Questionnaire is scheduled for Monday 14th December 2026
+Background
+At the request of CDI Marine Chemical member companies, CDI established a dedicated working group to develop and produce its new “Alternative Energy & Power Supply” (AEPS) Questionnaire.
+Objectives
+The following are the key objectives:
+1. To incorporate alternative marine fuels and power sources into the ongoing development of the CDI Marine Ship Inspection Report (SIR).
+2. To support CDI stakeholders, participants, and vessel operators in managing the risks associated with emerging fuels and power technologies through CDI's marine inspection programme.
+3. To contribute to the International Maritime Organization's (IMO) objective of achieving net-zero greenhouse gas (GHG) emissions within the shipping industry.
+4. To identify ways in which CDI can support the IMO transition and assist participants and vessel operators through its inspection framework.
+5. To develop rapid-response inspection protocols covering alternative fuels and power sources as they emerge.
+Development of the AEPS Questionnaire
+Working in close collaboration with CDI stakeholders, CDI has developed a comprehensive AEPS inspection protocol and supporting Guidance Notes (GN) covering a range of alternative fuels and energy sources.
+The AEPS questionnaire is designed to ensure the continued provision of high-quality marine assurance information, addressing the risks associated with these technologies in the following key areas:
+• Personal safety
+• Personal protective equipment and practices
+• Operational safety
+• Crew competency and training
+• Environmental protection, health, and safety
+• Certification and compliance
+• Firefighting and emergency response
 General Manager
 CDI
+1 December 2026
+CDI Middle East Situation Update 1st December 2026
+CDI Middle East Situation Update 1st December 2026
+This update supersedes CDI’s Middle East statement dated 7th July 2026
+CDI has reviewed the latest “British Foreign & Commonwealth” (FCDO), travel advise and updated its statement regarding conducting CDI inspections in the Middle East region.
+In view of the ongoing/uncertain situation in the Middle East, the FCDO travel advises against all but essential travel to the following countries/areas
+• Saudi Arabia
+• Israel (Palestine Ghazza Strip & Northern Israel)
+• Egypt : (Sinai, Eastern part of Ismailiyah Governorate, Western Desert)
+• Iran
+• Iraq
+• Syria
+• Yemen
+• Jordan : (Jordan/Syrian Border)
+1. CDI inspections that are requested in other CDI Middle East Zone regions, will be considered only on a case-by-case basis
+2. CDI “WILL NOT” be conducting any CDI inspections in the regions listed above due to safety reasons
+3. CDI will continue to monitor and review this situation and update as required
+General Manager
+CDI
+6 November 2026
+CDI Welcome Viroque Bioenergy S.L. to CDI-T
+CDI Is pleased to announce that Viroque Bioenergy S.L. has joined CDI-T as a chemical company participant
 20 November 2026
 New CDI-T report for terminal “Altintel Liman ve Terminal Isletmeleri A.S”
 A new report is uploaded in the
@@ -285,6 +307,9 @@ Kinder Morgan Geismar Methanol Terminal
 United States
 • Inspection date:
 3rd September 2026
+18 September 2026
+CDI Welcomes Exelerate Energy Inc to CDI-Marine & CDI-Terminals
+CDI is pleased to announce that Excelerate Energy Inc have joined both the CDI-Marine Scheme as Chemical company participants and the CDI-Terminal inspection scheme as a Chemical company participants
 11 September 2026
 CDI: Vacancy General Manager
 CDI is seeking a
@@ -293,6 +318,51 @@ to join its dynamic team. The position of “General Manager” will become avai
 Details, qualifications, skills, and experience are set out in the job advert available here
 CDI GM Job Advert 2026.pdf
 The closing date for applications is the 16th October 2026
+General Manager
+CDI
+15 September 2026
+CDI Announces “Alternative Energy & Power Supply” (AEPS) Questionnaire
+At the request of CDI Marine Chemical member companies, CDI established a dedicated working group to develop and produce its new “Alternative Energy & Power Supply” (AEPS) Questionnaire.
+Objectives
+The following are the key objectives:
+1. To incorporate alternative marine fuels and power sources into the ongoing development of the CDI Marine Ship Inspection Report (SIR).
+2. To support CDI stakeholders, participants, and vessel operators in managing the risks associated with emerging fuels and power technologies through CDI's marine inspection programme.
+3. To contribute to the International Maritime Organization's (IMO) objective of achieving net-zero greenhouse gas (GHG) emissions within the shipping industry.
+4. To identify ways in which CDI can support the IMO transition and assist participants and vessel operators through its inspection framework.
+5. To develop rapid-response inspection protocols covering alternative fuels and power sources as they emerge.
+6. To evaluate options for incorporating these protocols into the existing CDI 10th Edition Ship Inspection Report (SIR).
+Development of the AEPS Questionnaire
+Working in close collaboration with CDI stakeholders, CDI has developed a comprehensive AEPS inspection protocol and supporting Guidance Notes (GN) covering a range of alternative fuels and energy sources.
+The AEPS questionnaire is designed to ensure the continued provision of high-quality marine assurance information, addressing the risks associated with these technologies in the following key areas:
+• Personal safety
+• Personal protective equipment and practices
+• Operational safety
+• Crew competency and training
+• Environmental protection, health, and safety
+• Certification and compliance
+• Firefighting and emergency response
+New AEPS Chapters in the 10th Edition Ship Inspection Report (SIR)
+The AEPS questionnaire introduces the following new chapters to the existing 10th Edition Ship Inspection Report (SIR)
+• Chapter 15 – Marine Biofuels
+• Chapter 16 – Methanol and Ethanol as Fuel
+• Chapter 17 – Ammonia as Fuel
+• Chapter 18 – LPG as Fuel
+• Chapter 19 – LNG as Fuel
+• Chapter 20 – Wind Assisted Propulsion Systems (WAPS)
+• Chapter 21 – Onshore Power Supply (OPS)
+• Chapter 22 – Fuel Cells
+• Chapter 23 – Shaft Power Limitation (ShaPoLi) and Engine Power Limitation (EPL) Systems
+• Chapter 24 – Onboard Carbon Capture (OCC)
+Integration with the CDI Ship Inspection Report
+The new AEPS chapters (15-24) will become an integral part of the existing 10th Edition Ship Inspection Report (SIR), with associated updates to section and question numbering.
+The AEPS content will be incorporated into:
+• The full CDI Ship Inspection Report (SIR)
+• The CDI Marine Report Editor Inspector software
+• The CDI Marine database
+These changes will apply to all vessel types and Marine inspection types currently covered by CDI.
+Availability and Launch
+CDI will shortly release PDF versions of the AEPS questionnaire, next week, which will be available for download from the CDI website.
+The official launch of CDI’s “ Alternative Energy & Power Supply” (AEPS) Questionnaire is scheduled for Monday 14th December 2026
 General Manager
 CDI
 13 September 2026
@@ -381,29 +451,6 @@ VOPAK SAKRA
 Singapore
 • Inspection date:
 24th June 2026
-7 July 2026
-CDI Middle East Situation Update 7th July 2026
-CDI Middle East Situation Update 7th July 2026
-This update supersedes CDI’s Middle East statement dated 17th March 2026
-CDI has reviewed the latest “British Foreign & Commonwealth” (FCDO), travel advise and updated its statement regarding conducting CDI inspections in the Middle East region. Consequently, CDI “WILL” resume CDI inspections in
-• Bahrain
-• UAE
-• Qatar
-However, in view of the ongoing/uncertain situation in the Middle East, the FCDO travel advise still advises against all but essential travel to the following countries/areas
-• Southern Saudi Arabia
-• Kuwait
-• Israel
-• Egypt : (Sinai, Eastern part of Ismailiyah Governorate, Western Desert)
-• Iran
-• Iraq
-• Syria
-• Yemen
-• Jordan : (Jordan/Syrian Border)
-1. CDI inspections that are requested in other CDI Middle East Zone regions, will be considered only on a case by case basis
-2. CDI “WILL NOT” be conducting any CDI inspections in the regions listed above due to safety reasons
-3. CDI will continue to monitor and review this situation and update as required
-General Manager
-CDI
 1 July 2026
 New CDI-T report for terminal “Vopak Terminal Penjuru Pte Ltd”
 A new report is uploaded in the

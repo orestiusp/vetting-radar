@@ -13,10 +13,15 @@ Please Login first
 First time visiting ?
 You need to register in order to use ship and company search.
 LAST DATA UPDATE :
+MarineTraffic
 Türk Loydu
 Mediterranean MoU
 Paris MoU
-Emirates Classification Society
+Hydor AS
+Sveriges Angfartys Assurans Forening
+American Steamship Owner P&I Association
+Nippon Kaiji Kyokai
+Lloyd's Register
 USER ACTIVITY :
 Cluster Maps
 Equasis's contributors

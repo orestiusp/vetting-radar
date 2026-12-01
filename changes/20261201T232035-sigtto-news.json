@@ -1,0 +1,26 @@
+{
+  "id": "20261201T232035-sigtto-news",
+  "source_id": "sigtto-news",
+  "source_name": "SIGTTO – News",
+  "owner": "SIGTTO",
+  "category": "industry",
+  "url": "https://www.sigtto.org/news/",
+  "detected_at": "2026-12-01T23:20:35+00:00",
+  "previous_hash": "e604e30f5773570645ecb022a205ca429671d9226aa866c30d8e7731ca03194f",
+  "new_hash": "ea94a23991c7130797e6a248d48d000b10c91de3c38d1b01390b79e0fca8cf12",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -5,2 +5,5 @@\n Title\n+New Publication Available to Download\n+20261130\n+30 Nov 2026\n SIGTTO Welcomes New Leadership Appointment",
+    "lines_added": 3,
+    "lines_removed": 0,
+    "added_sample": [
+      "New Publication Available to Download",
+      "20261130",
+      "30 Nov 2026"
+    ],
+    "removed_sample": []
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

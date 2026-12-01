@@ -1,5 +1,219 @@
 [
   {
+    "id": "20261201T232038-repsol-vetting-page",
+    "source_id": "repsol-vetting-page",
+    "source_name": "Repsol – Vetting page",
+    "owner": "Repsol",
+    "category": "oil-major",
+    "url": "https://www.repsol.com/en/products-and-services/trading/vetting/index.cshtml",
+    "detected_at": "2026-12-01T23:20:38+00:00",
+    "previous_hash": "947b847c04b27818bd1425bfa89b547a082011400b3cc6276b36cbd9c33feaf1",
+    "new_hash": "1ee5c9a9e29aa2f7579445dd4e76d6fba4f89e3ec8fd99a63ad9077ab3780676",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -110,2 +110,2 @@\n incidentebuquefluvial@repsol.com\n-Updated as of April 2026\n+Updated as of November 2026",
+      "lines_added": 1,
+      "lines_removed": 1,
+      "added_sample": [
+        "Updated as of November 2026"
+      ],
+      "removed_sample": [
+        "Updated as of April 2026"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261201T232036-equasis-home",
+    "source_id": "equasis-home",
+    "source_name": "Equasis – home",
+    "owner": "Equasis",
+    "category": "psc",
+    "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+    "detected_at": "2026-12-01T23:20:36+00:00",
+    "previous_hash": "bebe61a4d3f8898b7543044420d81c7bfadea3f95e94ff869f7ced933c06b120",
+    "new_hash": "320eeab96150b71c3388679bf51eb7e0b109cb5190ada6c3b0d60a23fb586cbe",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -15,2 +15,3 @@\n LAST DATA UPDATE :\n+MarineTraffic\n Türk Loydu\n@@ -18,3 +19,7 @@\n Paris MoU\n-Emirates Classification Society\n+Hydor AS\n+Sveriges Angfartys Assurans Forening\n+American Steamship Owner P&I Association\n+Nippon Kaiji Kyokai\n+Lloyd's Register\n USER ACTIVITY :",
+      "lines_added": 6,
+      "lines_removed": 1,
+      "added_sample": [
+        "MarineTraffic",
+        "Hydor AS",
+        "Sveriges Angfartys Assurans Forening",
+        "American Steamship Owner P&I Association",
+        "Nippon Kaiji Kyokai",
+        "Lloyd's Register"
+      ],
+      "removed_sample": [
+        "Emirates Classification Society"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261201T232035-sigtto-news",
+    "source_id": "sigtto-news",
+    "source_name": "SIGTTO – News",
+    "owner": "SIGTTO",
+    "category": "industry",
+    "url": "https://www.sigtto.org/news/",
+    "detected_at": "2026-12-01T23:20:35+00:00",
+    "previous_hash": "e604e30f5773570645ecb022a205ca429671d9226aa866c30d8e7731ca03194f",
+    "new_hash": "ea94a23991c7130797e6a248d48d000b10c91de3c38d1b01390b79e0fca8cf12",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -5,2 +5,5 @@\n Title\n+New Publication Available to Download\n+20261130\n+30 Nov 2026\n SIGTTO Welcomes New Leadership Appointment",
+      "lines_added": 3,
+      "lines_removed": 0,
+      "added_sample": [
+        "New Publication Available to Download",
+        "20261130",
+        "30 Nov 2026"
+      ],
+      "removed_sample": []
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261201T232034-tokyo-mou-press-releases",
+    "source_id": "tokyo-mou-press-releases",
+    "source_name": "Tokyo MOU – Press releases",
+    "owner": "Tokyo MOU",
+    "category": "psc",
+    "url": "https://www.tokyo-mou.org/news/press-releases/",
+    "detected_at": "2026-12-01T23:20:34+00:00",
+    "previous_hash": "1d87d254f4d7e635fef395940ad9bb2af2b9705034b3f878a8f83aae93863b59",
+    "new_hash": "a6647f9c779ec802841937c64ab9c633711e632c20e8cd2e6d6be497a9ab1c77",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -1,4 +1 @@\n-Press Releases\n-Home\n-Publications\n Press Releases",
+      "lines_added": 0,
+      "lines_removed": 3,
+      "added_sample": [],
+      "removed_sample": [
+        "Press Releases",
+        "Home",
+        "Publications"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261201T232034-tokyo-mou-inspections-detentions",
+    "source_id": "tokyo-mou-inspections-detentions",
+    "source_name": "Tokyo MOU – Inspections & detentions",
+    "owner": "Tokyo MOU",
+    "category": "psc",
+    "url": "https://www.tokyo-mou.org/inspections-detentions/",
+    "detected_at": "2026-12-01T23:20:34+00:00",
+    "previous_hash": "7d39e75fd31f0f2f93668f1faf0253da5a1dfa47d1bcb8171830398581a630bb",
+    "new_hash": "facaef403f65a1d633020292e89a36de6805db6d27c0f78a9bfecfc665581e1f",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -1,3 +1 @@\n-Inspections & Detentions\n-Home\n Inspections & Detentions",
+      "lines_added": 0,
+      "lines_removed": 2,
+      "added_sample": [],
+      "removed_sample": [
+        "Inspections & Detentions",
+        "Home"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261201T232034-tokyo-mou-detention-list",
+    "source_id": "tokyo-mou-detention-list",
+    "source_name": "Tokyo MOU – Detention list",
+    "owner": "Tokyo MOU",
+    "category": "psc",
+    "url": "https://www.tokyo-mou.org/inspections-detentions/detention-list/",
+    "detected_at": "2026-12-01T23:20:34+00:00",
+    "previous_hash": "64fc083cdf4bfc214577e0b11f1022feebe3485b22cf6e93b365b8274215bb9e",
+    "new_hash": "3b743bd7efa7365f933d8ce1846fd0388017de025c0ab4becec8083fd29c049b",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -1,4 +1 @@\n-Detention List\n-Home\n-Inspections & Detentions\n Detention List",
+      "lines_added": 0,
+      "lines_removed": 3,
+      "added_sample": [],
+      "removed_sample": [
+        "Detention List",
+        "Home",
+        "Inspections & Detentions"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261201T232031-cdi-marine-news",
+    "source_id": "cdi-marine-news",
+    "source_name": "CDI – Marine news",
+    "owner": "CDI",
+    "category": "cdi",
+    "url": "https://www.cdim.org/psp/cdim.wp_news",
+    "detected_at": "2026-12-01T23:20:31+00:00",
+    "previous_hash": "1a01095716146769f2199cc3bd54cb7218b77362392956374650706b264cf25e",
+    "new_hash": "59e4a6aab05d62421d95cd0b2c08f43fcb482efa1a9299534f8da299dafe9c95",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -13,2 +13,72 @@\n chemdist@cdim.org\n+7 November 2026\n+Reminder: CDI Will Launch its updated 10th Edition SIR: on the 14 Dec 2026:\n+Reminder: CDI Will Launch its updated 10th Edition SIR: on the 14 Dec 2026: To include “Alternative Fuels and Power Supply” (AEPS)\n+Further to CDI’s announcement on the 15th September 2026, CDI reminds all stakeholders that CDI is launching its updated and expanded 10th Edition SIR on the 14th December 2026\n+Important Ship Operator Notes\n+- Any Ship Inspection request received before 14 December, and the inspection is conducted before 14 December ; will use the old 10th Edition SIR (i.e. without AEPS questions).\n+- Any Ship inspection request received before, on or after 14 December ; where the inspection is conducted on or after 14 December will use the applicable AEPS questions.\n+CDI also reminds all stakeholders that the new “Alternative Energy & Power Supply” (AEPS) Questionnaire, remains available to download from the CDI web shop in PDF format.\n+- This is also now available in Chinese as well as the English Language\n+As advised, the new AEPS Chapters will be included in the expanded 10th Edition Ship Inspection Report (SIR).\n+The AEPS questionnaire introduces the following new chapters to the existing 10th Edition Ship Inspection Report (SIR)\n+• Chapter 15 – Marine Biofuels\n+• Chapter 16 – Methanol and Ethanol as Fuel\n+• Chapter 17 – Ammonia as Fuel\n+• Chapter 18 – LPG as Fuel\n+• Chapter 19 – LNG as Fuel\n+• Chapter 20 – Wind Assisted Propulsion Systems (WAPS)\n+• Chapter 21 – Onshore Power Supply (OPS)\n+• Chapter 22 – Fuel Cells\n+• Chapter 23 – Shaft Power Limitation (ShaPoLi) and Engine Power Limitation (EPL) Systems\n+• Chapter 24 – Onboard Carbon Capture (OCC)\n+Integration with the CDI Ship Inspection Report\n+The new AEPS chapters (15-24) will become an integral part of the existing 10th Edition Ship Inspection Report (SIR), with associated updates to section and question numbering.\n+The AEPS content will be incorporated into:\n+• The full CDI Ship Inspection Report (SIR)\n+• The CDI Marine Report Editor Inspector software\n+• The CDI Marine database\n+These changes will apply to all vessel types and Marine inspection types currently covered by CDI.\n+Launch\n+The official launch of CDI’s “ Alternative Energy & Power Supply” (AEPS) Questionnaire is scheduled for Monday 14th December 2026\n+Background\n+At the request of CDI Marine Chemical member companies, CDI established a dedicated working group to develop and produce its new “Alternative Energy & Power Supply” (AEPS) Questionnaire.\n+Objectives\n+The following are the key objectives:\n+1. To incorporate alternative marine fuels and power sources into the ongoing development of the CDI Marine Ship Inspection Report (SIR).\n+2. To support CDI stakeholders, participants, and vessel operators in managing the risks associated with emerging fuels and power technologies through CDI's marine inspection programme.\n+3. To contribute to the International Maritime Organization's (IMO) objective of achieving net-zero greenhouse gas (GHG) emissions within the shipping industry.\n+4. To identify ways in which CDI can support the IMO transition and assist participants and vessel operators through its inspection framework.\n+5. To develop rapid-response inspection protocols covering alternative fuels and power sources as they emerge.\n+Development of the AEPS Questionnaire\n+Working in close collaboration with CDI stakeholders, CDI has developed a comprehensive AEPS inspection protocol and supporting Guidance Notes (GN) covering a range of alternative fuels and energy sources.\n+The AEPS questionnaire is designed to ensure the continued provision of high-quality marine assurance information, addressing the risks associated with these technologies in the following key areas:\n+• Personal safety\n+• Personal protective equipment and practices\n+• Operational safety\n+• Crew competency and training\n+• Environmental protection, health, and safety\n+• Certification and compliance\n+• Firefighting and emergency response\n+General Manager\n+CDI\n+1 December 2026\n+CDI Middle East Situation Update 1st December 2026\n+CDI Middle East Situation Update 1st December 2026\n+This update supersedes CDI’s Middle East statement dated 7th July 2026\n+CDI has reviewed the latest “British Foreign & Commonwealth” (FCDO), travel advise and updated its statement regarding conducting CDI inspections in the Middle East region.\n…(truncated)",
+      "lines_added": 303,
+      "lines_removed": 256,
+      "added_sample": [
+        "7 November 2026",
+        "Reminder: CDI Will Launch its updated 10th Edition SIR: on the 14 Dec 2026:",
+        "Reminder: CDI Will Launch its updated 10th Edition SIR: on the 14 Dec 2026: To include “Alternative Fuels and Power Supply” (AEPS)",
+        "Further to CDI’s announcement on the 15th September 2026, CDI reminds all stakeholders that CDI is launching its updated and expanded 10th Edition SIR on the 14th December 2026",
+        "Important Ship Operator Notes",
+        "- Any Ship Inspection request received before 14 December, and the inspection is conducted before 14 December ; will use the old 10th Edition SIR (i.e. without AEPS questions).",
+        "- Any Ship inspection request received before, on or after 14 December ; where the inspection is conducted on or after 14 December will use the applicable AEPS questions.",
+        "CDI also reminds all stakeholders that the new “Alternative Energy & Power Supply” (AEPS) Questionnaire, remains available to download from the CDI web shop in PDF format.",
+        "- This is also now available in Chinese as well as the English Language",
+        "As advised, the new AEPS Chapters will be included in the expanded 10th Edition Ship Inspection Report (SIR).",
+        "The AEPS questionnaire introduces the following new chapters to the existing 10th Edition Ship Inspection Report (SIR)",
+        "• Chapter 15 – Marine Biofuels",
+        "• Chapter 16 – Methanol and Ethanol as Fuel",
+        "• Chapter 17 – Ammonia as Fuel",
+        "• Chapter 18 – LPG as Fuel"
+      ],
+      "removed_sample": [
+        "20 November 2026",
+        "New CDI-T report for terminal “Altintel Liman ve Terminal Isletmeleri A.S”",
+        "A new report is uploaded in the",
+        "CDI-Terminals",
+        "database for:",
+        "• Terminal:",
+        "Altintel Liman ve Terminal Isletmeleri A.S",
+        "• Country:",
+        "Turkey",
+        "• Inspection date:",
+        "4th November 2026",
+        "20 November 2026",
+        "New CDI-T report for terminal “Tatsumi Shokai Hokko Chemical Terminal”",
+        "A new report is uploaded in the",
+        "CDI-Terminals"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
     "id": "20261130T162437-equasis-home",
     "source_id": "equasis-home",
     "source_name": "Equasis – home",

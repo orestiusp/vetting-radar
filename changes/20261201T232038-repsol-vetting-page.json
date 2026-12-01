@@ -1,0 +1,26 @@
+{
+  "id": "20261201T232038-repsol-vetting-page",
+  "source_id": "repsol-vetting-page",
+  "source_name": "Repsol – Vetting page",
+  "owner": "Repsol",
+  "category": "oil-major",
+  "url": "https://www.repsol.com/en/products-and-services/trading/vetting/index.cshtml",
+  "detected_at": "2026-12-01T23:20:38+00:00",
+  "previous_hash": "947b847c04b27818bd1425bfa89b547a082011400b3cc6276b36cbd9c33feaf1",
+  "new_hash": "1ee5c9a9e29aa2f7579445dd4e76d6fba4f89e3ec8fd99a63ad9077ab3780676",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -110,2 +110,2 @@\n incidentebuquefluvial@repsol.com\n-Updated as of April 2026\n+Updated as of November 2026",
+    "lines_added": 1,
+    "lines_removed": 1,
+    "added_sample": [
+      "Updated as of November 2026"
+    ],
+    "removed_sample": [
+      "Updated as of April 2026"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

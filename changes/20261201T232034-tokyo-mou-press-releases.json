@@ -1,0 +1,26 @@
+{
+  "id": "20261201T232034-tokyo-mou-press-releases",
+  "source_id": "tokyo-mou-press-releases",
+  "source_name": "Tokyo MOU – Press releases",
+  "owner": "Tokyo MOU",
+  "category": "psc",
+  "url": "https://www.tokyo-mou.org/news/press-releases/",
+  "detected_at": "2026-12-01T23:20:34+00:00",
+  "previous_hash": "1d87d254f4d7e635fef395940ad9bb2af2b9705034b3f878a8f83aae93863b59",
+  "new_hash": "a6647f9c779ec802841937c64ab9c633711e632c20e8cd2e6d6be497a9ab1c77",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -1,4 +1 @@\n-Press Releases\n-Home\n-Publications\n Press Releases",
+    "lines_added": 0,
+    "lines_removed": 3,
+    "added_sample": [],
+    "removed_sample": [
+      "Press Releases",
+      "Home",
+      "Publications"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

@@ -1,0 +1,31 @@
+{
+  "id": "20261201T232036-equasis-home",
+  "source_id": "equasis-home",
+  "source_name": "Equasis – home",
+  "owner": "Equasis",
+  "category": "psc",
+  "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+  "detected_at": "2026-12-01T23:20:36+00:00",
+  "previous_hash": "bebe61a4d3f8898b7543044420d81c7bfadea3f95e94ff869f7ced933c06b120",
+  "new_hash": "320eeab96150b71c3388679bf51eb7e0b109cb5190ada6c3b0d60a23fb586cbe",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -15,2 +15,3 @@\n LAST DATA UPDATE :\n+MarineTraffic\n Türk Loydu\n@@ -18,3 +19,7 @@\n Paris MoU\n-Emirates Classification Society\n+Hydor AS\n+Sveriges Angfartys Assurans Forening\n+American Steamship Owner P&I Association\n+Nippon Kaiji Kyokai\n+Lloyd's Register\n USER ACTIVITY :",
+    "lines_added": 6,
+    "lines_removed": 1,
+    "added_sample": [
+      "MarineTraffic",
+      "Hydor AS",
+      "Sveriges Angfartys Assurans Forening",
+      "American Steamship Owner P&I Association",
+      "Nippon Kaiji Kyokai",
+      "Lloyd's Register"
+    ],
+    "removed_sample": [
+      "Emirates Classification Society"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "20261201T232034-tokyo-mou-inspections-detentions",
+  "source_id": "tokyo-mou-inspections-detentions",
+  "source_name": "Tokyo MOU – Inspections & detentions",
+  "owner": "Tokyo MOU",
+  "category": "psc",
+  "url": "https://www.tokyo-mou.org/inspections-detentions/",
+  "detected_at": "2026-12-01T23:20:34+00:00",
+  "previous_hash": "7d39e75fd31f0f2f93668f1faf0253da5a1dfa47d1bcb8171830398581a630bb",
+  "new_hash": "facaef403f65a1d633020292e89a36de6805db6d27c0f78a9bfecfc665581e1f",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -1,3 +1 @@\n-Inspections & Detentions\n-Home\n Inspections & Detentions",
+    "lines_added": 0,
+    "lines_removed": 2,
+    "added_sample": [],
+    "removed_sample": [
+      "Inspections & Detentions",
+      "Home"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}
