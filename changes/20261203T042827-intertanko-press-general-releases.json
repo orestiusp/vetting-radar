@@ -1,0 +1,31 @@
+{
+  "id": "20261203T042827-intertanko-press-general-releases",
+  "source_id": "intertanko-press-general-releases",
+  "source_name": "INTERTANKO – Press & general releases",
+  "owner": "INTERTANKO",
+  "category": "industry",
+  "url": "https://www.intertanko.com/news-desk/press-general-releases",
+  "detected_at": "2026-12-03T04:28:27+00:00",
+  "previous_hash": "23cee29dd1a3253f653694dd2e628f6327bf29b1e538d64fb992864a0502ba29",
+  "new_hash": "df127d07a1287c31a304c945b82a5975e6b6a42ae71078e56c24c82c3654bce9",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -86,2 +86,6 @@\n NEWS\n+2 December 2026\n+INTERTANKO Comment: Rehabilitation of sanctioned and shadow tankers should be demonstrated, not assumed\n+Immediate Release\n+On 15 October, INTERTANKO warned that bringing sanctioned and shadow fleet tankers back into legitimate trade raised a...\n 26 November 2026\n@@ -120,5 +124,2 @@\n The joint industry organisations of the Asian Shipowners' Assoctiation, BIMCO, CLIA, ECSA, ICS,...\n-12 June 2026\n-Global shipping industry associations condemn recent attacks on seafarers\n-BIMCO, the International Chamber of Shipping (ICS), Intercargo and INTERTANKO unanimously condemn recent attacks on seafarers and commercial shipping in...\n INTERTANKO",
+    "lines_added": 4,
+    "lines_removed": 3,
+    "added_sample": [
+      "2 December 2026",
+      "INTERTANKO Comment: Rehabilitation of sanctioned and shadow tankers should be demonstrated, not assumed",
+      "Immediate Release",
+      "On 15 October, INTERTANKO warned that bringing sanctioned and shadow fleet tankers back into legitimate trade raised a..."
+    ],
+    "removed_sample": [
+      "12 June 2026",
+      "Global shipping industry associations condemn recent attacks on seafarers",
+      "BIMCO, the International Chamber of Shipping (ICS), Intercargo and INTERTANKO unanimously condemn recent attacks on seafarers and commercial shipping in..."
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

@@ -3,48 +3,64 @@
   "feeds": {
     "maib": {
       "initialised": true,
-      "last_checked": "2026-12-01T23:26:41+00:00",
-      "last_ok": "2026-12-01T23:26:41+00:00",
+      "last_checked": "2026-12-03T04:34:30+00:00",
+      "last_ok": "2026-12-03T04:34:30+00:00",
       "last_error": null,
       "items_in_feed": 50
     },
     "sg-tsib": {
       "initialised": true,
-      "last_checked": "2026-12-01T23:26:42+00:00",
-      "last_ok": "2026-12-01T23:26:42+00:00",
+      "last_checked": "2026-12-03T04:34:31+00:00",
+      "last_ok": "2026-12-03T04:34:31+00:00",
       "last_error": null,
       "items_in_feed": 72
     },
     "no-nsia": {
       "initialised": true,
-      "last_checked": "2026-12-01T23:26:43+00:00",
-      "last_ok": "2026-12-01T23:26:43+00:00",
+      "last_checked": "2026-12-03T04:34:32+00:00",
+      "last_ok": "2026-12-03T04:34:32+00:00",
       "last_error": null,
       "items_in_feed": 1
     },
     "ocimf-info": {
       "initialised": true,
-      "last_checked": "2026-12-01T23:26:43+00:00",
-      "last_ok": "2026-12-01T23:26:43+00:00",
+      "last_checked": "2026-12-03T04:34:32+00:00",
+      "last_ok": "2026-12-03T04:34:32+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "swedish-club": {
       "initialised": true,
-      "last_checked": "2026-12-01T23:26:44+00:00",
-      "last_ok": "2026-12-01T23:26:44+00:00",
+      "last_checked": "2026-12-03T04:34:33+00:00",
+      "last_ok": "2026-12-03T04:34:33+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "ukpandi-circulars": {
       "initialised": true,
-      "last_checked": "2026-12-01T23:26:45+00:00",
-      "last_ok": "2026-12-01T23:26:45+00:00",
+      "last_checked": "2026-12-03T04:34:34+00:00",
+      "last_ok": "2026-12-03T04:34:34+00:00",
       "last_error": null,
       "items_in_feed": 10
     }
   },
   "candidates": [
+    {
+      "key": "d8e3aef925c938c3",
+      "feed": "maib",
+      "source_body": "UK Marine Accident Investigation Branch",
+      "source_type": "investigation",
+      "title": "Loss of 16 containers from the refrigerated cargo ship Baltic Klipper",
+      "url": "https://www.gov.uk/maib-reports/loss-of-16-containers-from-the-refrigerated-cargo-ship-baltic-klipper",
+      "published": "2026-12-02T23:59:20+00:00",
+      "summary_from_feed": "Location: near the Nab Tower, the Solent, England.",
+      "relevance": "unsorted",
+      "found_at": "2026-12-03T04:34:30+00:00",
+      "status": "new",
+      "reviewed": false,
+      "publish": false,
+      "lesson_id": null
+    },
     {
       "key": "68509c49a6ac34b0",
       "feed": "swedish-club",
@@ -2830,5 +2846,5 @@
       "lesson_id": null
     }
   ],
-  "open_new": 18
+  "open_new": 19
 }

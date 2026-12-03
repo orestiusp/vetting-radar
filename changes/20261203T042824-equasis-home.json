@@ -1,0 +1,45 @@
+{
+  "id": "20261203T042824-equasis-home",
+  "source_id": "equasis-home",
+  "source_name": "Equasis – home",
+  "owner": "Equasis",
+  "category": "psc",
+  "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+  "detected_at": "2026-12-03T04:28:24+00:00",
+  "previous_hash": "320eeab96150b71c3388679bf51eb7e0b109cb5190ada6c3b0d60a23fb586cbe",
+  "new_hash": "dba2f39619e2a7aa634ca5e5141e2463fe4b8d724d85f40d343e64143a1c3909",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -8,3 +8,9 @@\n More news\n-There are no news at the moment\n+News\n+2026-12-02\n+47th Editorial Board meeting on the 5th November 2026\n+Equasis held its 47th Editorial Board meeting, where discussions covered, among other topics, the progress in the implementation of the Equasis Strategy Plan 2026-2030, the expansion of data provided by Green Award, the possible inclusion of information on port reception facilities, the presentation of PSC follow-up inspections, and possible additional services for Equasis data providers.\n+More details\n+here\n+.\n Access\n@@ -15,3 +21,3 @@\n LAST DATA UPDATE :\n-MarineTraffic\n+IHS Maritime\n Türk Loydu\n@@ -19,7 +25,8 @@\n Paris MoU\n-Hydor AS\n-Sveriges Angfartys Assurans Forening\n-American Steamship Owner P&I Association\n-Nippon Kaiji Kyokai\n-Lloyd's Register\n+Ship owners Mutual P&I Association\n+UK P&I Club\n+Phoenix Register of Shipping\n+Polish Register of Shipping\n+US Coast Guard - QualShip 21\n+US Coast Guard - E_ZERO\n USER ACTIVITY :",
+    "lines_added": 14,
+    "lines_removed": 7,
+    "added_sample": [
+      "News",
+      "2026-12-02",
+      "47th Editorial Board meeting on the 5th November 2026",
+      "Equasis held its 47th Editorial Board meeting, where discussions covered, among other topics, the progress in the implementation of the Equasis Strategy Plan 2026-2030, the expansion of data provided by Green Award, the possible inclusion of information on port reception facilities, the presentation of PSC follow-up inspections, and possible additional services for Equasis data providers.",
+      "More details",
+      "here",
+      ".",
+      "IHS Maritime",
+      "Ship owners Mutual P&I Association",
+      "UK P&I Club",
+      "Phoenix Register of Shipping",
+      "Polish Register of Shipping",
+      "US Coast Guard - QualShip 21",
+      "US Coast Guard - E_ZERO"
+    ],
+    "removed_sample": [
+      "There are no news at the moment",
+      "MarineTraffic",
+      "Hydor AS",
+      "Sveriges Angfartys Assurans Forening",
+      "American Steamship Owner P&I Association",
+      "Nippon Kaiji Kyokai",
+      "Lloyd's Register"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}
