@@ -1,0 +1,38 @@
+{
+  "id": "20261204T053932-rightship-vessel-vetting-criteria-help-article",
+  "source_id": "rightship-vessel-vetting-criteria-help-article",
+  "source_name": "RightShip – Vessel vetting criteria (help article)",
+  "owner": "RightShip",
+  "category": "vetting-criteria",
+  "url": "https://help.rightship.com/en/articles/4995365-rightship-s-vessel-vetting-criteria",
+  "detected_at": "2026-12-04T05:39:32+00:00",
+  "previous_hash": "cf5fd4200161210fcce7cb21c7a22d54fceaa45fe89bc58e3d58e74e745e42a2",
+  "new_hash": "dd562c7665953791416a3c5773fc7b1e9b85a64463d6cb1f63192debc134fb21",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -14,33 +14 @@\n We have attempted to provide instances of clear binary failings. i.e. If a vet fails on any one of these hurdles, the vessel cannot be positively recommended at all.\n-Getting started\n-Customer Data Usage\n-Safety Score\n-Vetting & Vessel Risk Evaluation Workflow Products\n-About RightShip Vetting\n-Vet Request, Tracking and RFI Process\n-Due Diligence Hub\n-Due Diligence Hub for Oil, Gas, Chemicals\n-Screening (Trade Check)\n-RightShip Inspections\n-RightFLEET\n-PSC RiskIQ\n-Fleet Focus\n-Document Management Centre\n-Forms\n-Commercial IQ\n-LSEG Sanctions Check\n-Crew Welfare Self-Assessment Tool\n-List and Alerts\n-Feedback Report (FBR)\n-Zero Harm Innovation Partners Program\n-Pre-Arrival Check\n-APIs\n-API Access & Authentication\n-Platform Integration API\n-Data Exchange API\n-Environmental Review\n-GHG Rating Standard\n-Submitting Documentation\n-CII Rating on RightShip Platform\n-Energy Saving Devices\n-Management Audit",
+    "lines_added": 0,
+    "lines_removed": 32,
+    "added_sample": [],
+    "removed_sample": [
+      "Getting started",
+      "Customer Data Usage",
+      "Safety Score",
+      "Vetting & Vessel Risk Evaluation Workflow Products",
+      "About RightShip Vetting",
+      "Vet Request, Tracking and RFI Process",
+      "Due Diligence Hub",
+      "Due Diligence Hub for Oil, Gas, Chemicals",
+      "Screening (Trade Check)",
+      "RightShip Inspections",
+      "RightFLEET",
+      "PSC RiskIQ",
+      "Fleet Focus",
+      "Document Management Centre",
+      "Forms"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

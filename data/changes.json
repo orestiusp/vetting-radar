@@ -1,5 +1,213 @@
 [
   {
+    "id": "20261204T053939-rightship-inspection-validity-criteria",
+    "source_id": "rightship-inspection-validity-criteria",
+    "source_name": "RightShip – Inspection Validity Criteria",
+    "owner": "RightShip",
+    "category": "vetting-criteria",
+    "url": "https://help.rightship.com/en/articles/inspection-validity-criteria",
+    "detected_at": "2026-12-04T05:39:39+00:00",
+    "previous_hash": "bb13d101c3910cfad915d90b97c107bdc2e41069860ffce9930b993a909c5690",
+    "new_hash": "29d11bff103fd5f4219e6583a5c26b35db08a984e0a94115aff573a34d1c6862",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -79,33 +79 @@\n Attempted bribery of any Inspector performing a RightShip Inspection will result in an inspection being recorded as UNACCEPTABLE.\n-Getting started\n-Customer Data Usage\n-Safety Score\n-Vetting & Vessel Risk Evaluation Workflow Products\n-About RightShip Vetting\n-Vet Request, Tracking and RFI Process\n-Due Diligence Hub\n-Due Diligence Hub for Oil, Gas, Chemicals\n-Screening (Trade Check)\n-RightShip Inspections\n-RightFLEET\n-PSC RiskIQ\n-Fleet Focus\n-Document Management Centre\n-Forms\n-Commercial IQ\n-LSEG Sanctions Check\n-Crew Welfare Self-Assessment Tool\n-List and Alerts\n-Feedback Report (FBR)\n-Zero Harm Innovation Partners Program\n-Pre-Arrival Check\n-APIs\n-API Access & Authentication\n-Platform Integration API\n-Data Exchange API\n-Environmental Review\n-GHG Rating Standard\n-Submitting Documentation\n-CII Rating on RightShip Platform\n-Energy Saving Devices\n-Management Audit",
+      "lines_added": 0,
+      "lines_removed": 32,
+      "added_sample": [],
+      "removed_sample": [
+        "Getting started",
+        "Customer Data Usage",
+        "Safety Score",
+        "Vetting & Vessel Risk Evaluation Workflow Products",
+        "About RightShip Vetting",
+        "Vet Request, Tracking and RFI Process",
+        "Due Diligence Hub",
+        "Due Diligence Hub for Oil, Gas, Chemicals",
+        "Screening (Trade Check)",
+        "RightShip Inspections",
+        "RightFLEET",
+        "PSC RiskIQ",
+        "Fleet Focus",
+        "Document Management Centre",
+        "Forms"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261204T053936-equasis-home",
+    "source_id": "equasis-home",
+    "source_name": "Equasis – home",
+    "owner": "Equasis",
+    "category": "psc",
+    "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+    "detected_at": "2026-12-04T05:39:36+00:00",
+    "previous_hash": "dba2f39619e2a7aa634ca5e5141e2463fe4b8d724d85f40d343e64143a1c3909",
+    "new_hash": "aaa106243560cd77138e5111e7f788fbf1cb837ebc78686ee3a3a973022d8315",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -21,3 +21,2 @@\n LAST DATA UPDATE :\n-IHS Maritime\n Türk Loydu\n@@ -25,8 +24,9 @@\n Paris MoU\n-Ship owners Mutual P&I Association\n-UK P&I Club\n-Phoenix Register of Shipping\n-Polish Register of Shipping\n-US Coast Guard - QualShip 21\n-US Coast Guard - E_ZERO\n+China Classification Society\n+Russian Maritime Register of Shipping\n+Nippon Kaiji Kyokai\n+Lloyd's Register\n+American Bureau of Shipping\n+Indian Ocean MoU\n+IHS Maritime\n USER ACTIVITY :",
+      "lines_added": 7,
+      "lines_removed": 7,
+      "added_sample": [
+        "China Classification Society",
+        "Russian Maritime Register of Shipping",
+        "Nippon Kaiji Kyokai",
+        "Lloyd's Register",
+        "American Bureau of Shipping",
+        "Indian Ocean MoU",
+        "IHS Maritime"
+      ],
+      "removed_sample": [
+        "IHS Maritime",
+        "Ship owners Mutual P&I Association",
+        "UK P&I Club",
+        "Phoenix Register of Shipping",
+        "Polish Register of Shipping",
+        "US Coast Guard - QualShip 21",
+        "US Coast Guard - E_ZERO"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261204T053936-imo-media-centre-press-briefings",
+    "source_id": "imo-media-centre-press-briefings",
+    "source_name": "IMO – Media centre press briefings",
+    "owner": "IMO",
+    "category": "regulation",
+    "url": "https://www.imo.org/en/MediaCentre/PressBriefings/Pages/default.aspx",
+    "detected_at": "2026-12-04T05:39:36+00:00",
+    "previous_hash": "d5aa59c1801e00d881255bfe056f8c4ff543b20e56dbb801f8d75cf928e72996",
+    "new_hash": "e58b44b1d62e52c2a1ab8705b70043cbf0b96be5cc31800fa50b5cf2cc1dd638",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -11,2 +11,5 @@\n with your name, organization, and email address to receive the latest press releases and other information from IMO.\n+03 December 2026\n+Better data, safer seas: seafarers invited to share their experiences\n+IMO invites seafarers to take part in a new survey.\n 25 November 2026\n@@ -32,4 +35 @@\n New guidance will help governments evaluate marine geoengineering research proposals to ensure they are safe for the environment.\n-02 October 2026\n-IMO Secretary-General mourns seafarers killed during rescue of hijacked ship\n-While three hijacked vessels have been freed after months in captivity, five seafarers have reportedly died in the crossfire of rescue operations.",
+      "lines_added": 3,
+      "lines_removed": 3,
+      "added_sample": [
+        "03 December 2026",
+        "Better data, safer seas: seafarers invited to share their experiences",
+        "IMO invites seafarers to take part in a new survey."
+      ],
+      "removed_sample": [
+        "02 October 2026",
+        "IMO Secretary-General mourns seafarers killed during rescue of hijacked ship",
+        "While three hijacked vessels have been freed after months in captivity, five seafarers have reportedly died in the crossfire of rescue operations."
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261204T053932-rightship-vessel-vetting-criteria-help-article",
+    "source_id": "rightship-vessel-vetting-criteria-help-article",
+    "source_name": "RightShip – Vessel vetting criteria (help article)",
+    "owner": "RightShip",
+    "category": "vetting-criteria",
+    "url": "https://help.rightship.com/en/articles/4995365-rightship-s-vessel-vetting-criteria",
+    "detected_at": "2026-12-04T05:39:32+00:00",
+    "previous_hash": "cf5fd4200161210fcce7cb21c7a22d54fceaa45fe89bc58e3d58e74e745e42a2",
+    "new_hash": "dd562c7665953791416a3c5773fc7b1e9b85a64463d6cb1f63192debc134fb21",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -14,33 +14 @@\n We have attempted to provide instances of clear binary failings. i.e. If a vet fails on any one of these hurdles, the vessel cannot be positively recommended at all.\n-Getting started\n-Customer Data Usage\n-Safety Score\n-Vetting & Vessel Risk Evaluation Workflow Products\n-About RightShip Vetting\n-Vet Request, Tracking and RFI Process\n-Due Diligence Hub\n-Due Diligence Hub for Oil, Gas, Chemicals\n-Screening (Trade Check)\n-RightShip Inspections\n-RightFLEET\n-PSC RiskIQ\n-Fleet Focus\n-Document Management Centre\n-Forms\n-Commercial IQ\n-LSEG Sanctions Check\n-Crew Welfare Self-Assessment Tool\n-List and Alerts\n-Feedback Report (FBR)\n-Zero Harm Innovation Partners Program\n-Pre-Arrival Check\n-APIs\n-API Access & Authentication\n-Platform Integration API\n-Data Exchange API\n-Environmental Review\n-GHG Rating Standard\n-Submitting Documentation\n-CII Rating on RightShip Platform\n-Energy Saving Devices\n-Management Audit",
+      "lines_added": 0,
+      "lines_removed": 32,
+      "added_sample": [],
+      "removed_sample": [
+        "Getting started",
+        "Customer Data Usage",
+        "Safety Score",
+        "Vetting & Vessel Risk Evaluation Workflow Products",
+        "About RightShip Vetting",
+        "Vet Request, Tracking and RFI Process",
+        "Due Diligence Hub",
+        "Due Diligence Hub for Oil, Gas, Chemicals",
+        "Screening (Trade Check)",
+        "RightShip Inspections",
+        "RightFLEET",
+        "PSC RiskIQ",
+        "Fleet Focus",
+        "Document Management Centre",
+        "Forms"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261204T053930-ocimf-members-news-newsletter-index",
+    "source_id": "ocimf-members-news-newsletter-index",
+    "source_name": "OCIMF – Members' News newsletter index",
+    "owner": "OCIMF",
+    "category": "news",
+    "url": "https://www.ocimf.org/news-and-events/newsletter",
+    "detected_at": "2026-12-04T05:39:30+00:00",
+    "previous_hash": "2c95fcd5dd79f74b67b07d9dc999822007777284dc4ff74e4d4ff673f9efb31c",
+    "new_hash": "95e7680344bb904b42d041039cd0be6975c237e6f9f24428dc1cb8240d83cd41",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -2,2 +2,6 @@\n Keep up to date with the latest news at OCIMF and find out how we are delivering best practice for the maritime industry.\n+OCIMF Members' News - Issue 165\n+Expired\n+02 December 2026\n+\"OCIMF is very fortunate to have such a passionate, engaged and supportive Executive Committee.\"\n OCIMF Members' News - Issue 164\n@@ -38,6 +42,2 @@\n \"At a time of rapid technological advancement and evolving regulatory expectations, investments like this demonstrate how our industry continues to move forward responsibly. \"\n-OCIMF Members' News - Issue 155\n-Expired\n-02 February 2026\n-\"OCIMF is committed to widening its circle of collaboration, with operators, service providers, manufacturers, regulators, educators and others, so that safe practice keeps pace with change.\"\n ×",
+      "lines_added": 4,
+      "lines_removed": 4,
+      "added_sample": [
+        "OCIMF Members' News - Issue 165",
+        "Expired",
+        "02 December 2026",
+        "\"OCIMF is very fortunate to have such a passionate, engaged and supportive Executive Committee.\""
+      ],
+      "removed_sample": [
+        "OCIMF Members' News - Issue 155",
+        "Expired",
+        "02 February 2026",
+        "\"OCIMF is committed to widening its circle of collaboration, with operators, service providers, manufacturers, regulators, educators and others, so that safe practice keeps pace with change.\""
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261204T053930-ocimf-news-press-releases",
+    "source_id": "ocimf-news-press-releases",
+    "source_name": "OCIMF – News & press releases",
+    "owner": "OCIMF",
+    "category": "news",
+    "url": "https://www.ocimf.org/news-and-events/news",
+    "detected_at": "2026-12-04T05:39:30+00:00",
+    "previous_hash": "2c95fcd5dd79f74b67b07d9dc999822007777284dc4ff74e4d4ff673f9efb31c",
+    "new_hash": "95e7680344bb904b42d041039cd0be6975c237e6f9f24428dc1cb8240d83cd41",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -2,2 +2,6 @@\n Keep up to date with the latest news at OCIMF and find out how we are delivering best practice for the maritime industry.\n+OCIMF Members' News - Issue 165\n+Expired\n+02 December 2026\n+\"OCIMF is very fortunate to have such a passionate, engaged and supportive Executive Committee.\"\n OCIMF Members' News - Issue 164\n@@ -38,6 +42,2 @@\n \"At a time of rapid technological advancement and evolving regulatory expectations, investments like this demonstrate how our industry continues to move forward responsibly. \"\n-OCIMF Members' News - Issue 155\n-Expired\n-02 February 2026\n-\"OCIMF is committed to widening its circle of collaboration, with operators, service providers, manufacturers, regulators, educators and others, so that safe practice keeps pace with change.\"\n ×",
+      "lines_added": 4,
+      "lines_removed": 4,
+      "added_sample": [
+        "OCIMF Members' News - Issue 165",
+        "Expired",
+        "02 December 2026",
+        "\"OCIMF is very fortunate to have such a passionate, engaged and supportive Executive Committee.\""
+      ],
+      "removed_sample": [
+        "OCIMF Members' News - Issue 155",
+        "Expired",
+        "02 February 2026",
+        "\"OCIMF is committed to widening its circle of collaboration, with operators, service providers, manufacturers, regulators, educators and others, so that safe practice keeps pace with change.\""
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
     "id": "20261203T042827-intertanko-press-general-releases",
     "source_id": "intertanko-press-general-releases",
     "source_name": "INTERTANKO – Press & general releases",

@@ -1,0 +1,38 @@
+{
+  "id": "20261204T053939-rightship-inspection-validity-criteria",
+  "source_id": "rightship-inspection-validity-criteria",
+  "source_name": "RightShip – Inspection Validity Criteria",
+  "owner": "RightShip",
+  "category": "vetting-criteria",
+  "url": "https://help.rightship.com/en/articles/inspection-validity-criteria",
+  "detected_at": "2026-12-04T05:39:39+00:00",
+  "previous_hash": "bb13d101c3910cfad915d90b97c107bdc2e41069860ffce9930b993a909c5690",
+  "new_hash": "29d11bff103fd5f4219e6583a5c26b35db08a984e0a94115aff573a34d1c6862",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -79,33 +79 @@\n Attempted bribery of any Inspector performing a RightShip Inspection will result in an inspection being recorded as UNACCEPTABLE.\n-Getting started\n-Customer Data Usage\n-Safety Score\n-Vetting & Vessel Risk Evaluation Workflow Products\n-About RightShip Vetting\n-Vet Request, Tracking and RFI Process\n-Due Diligence Hub\n-Due Diligence Hub for Oil, Gas, Chemicals\n-Screening (Trade Check)\n-RightShip Inspections\n-RightFLEET\n-PSC RiskIQ\n-Fleet Focus\n-Document Management Centre\n-Forms\n-Commercial IQ\n-LSEG Sanctions Check\n-Crew Welfare Self-Assessment Tool\n-List and Alerts\n-Feedback Report (FBR)\n-Zero Harm Innovation Partners Program\n-Pre-Arrival Check\n-APIs\n-API Access & Authentication\n-Platform Integration API\n-Data Exchange API\n-Environmental Review\n-GHG Rating Standard\n-Submitting Documentation\n-CII Rating on RightShip Platform\n-Energy Saving Devices\n-Management Audit",
+    "lines_added": 0,
+    "lines_removed": 32,
+    "added_sample": [],
+    "removed_sample": [
+      "Getting started",
+      "Customer Data Usage",
+      "Safety Score",
+      "Vetting & Vessel Risk Evaluation Workflow Products",
+      "About RightShip Vetting",
+      "Vet Request, Tracking and RFI Process",
+      "Due Diligence Hub",
+      "Due Diligence Hub for Oil, Gas, Chemicals",
+      "Screening (Trade Check)",
+      "RightShip Inspections",
+      "RightFLEET",
+      "PSC RiskIQ",
+      "Fleet Focus",
+      "Document Management Centre",
+      "Forms"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

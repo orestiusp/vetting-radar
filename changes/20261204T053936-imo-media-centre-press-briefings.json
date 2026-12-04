@@ -1,0 +1,30 @@
+{
+  "id": "20261204T053936-imo-media-centre-press-briefings",
+  "source_id": "imo-media-centre-press-briefings",
+  "source_name": "IMO – Media centre press briefings",
+  "owner": "IMO",
+  "category": "regulation",
+  "url": "https://www.imo.org/en/MediaCentre/PressBriefings/Pages/default.aspx",
+  "detected_at": "2026-12-04T05:39:36+00:00",
+  "previous_hash": "d5aa59c1801e00d881255bfe056f8c4ff543b20e56dbb801f8d75cf928e72996",
+  "new_hash": "e58b44b1d62e52c2a1ab8705b70043cbf0b96be5cc31800fa50b5cf2cc1dd638",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -11,2 +11,5 @@\n with your name, organization, and email address to receive the latest press releases and other information from IMO.\n+03 December 2026\n+Better data, safer seas: seafarers invited to share their experiences\n+IMO invites seafarers to take part in a new survey.\n 25 November 2026\n@@ -32,4 +35 @@\n New guidance will help governments evaluate marine geoengineering research proposals to ensure they are safe for the environment.\n-02 October 2026\n-IMO Secretary-General mourns seafarers killed during rescue of hijacked ship\n-While three hijacked vessels have been freed after months in captivity, five seafarers have reportedly died in the crossfire of rescue operations.",
+    "lines_added": 3,
+    "lines_removed": 3,
+    "added_sample": [
+      "03 December 2026",
+      "Better data, safer seas: seafarers invited to share their experiences",
+      "IMO invites seafarers to take part in a new survey."
+    ],
+    "removed_sample": [
+      "02 October 2026",
+      "IMO Secretary-General mourns seafarers killed during rescue of hijacked ship",
+      "While three hijacked vessels have been freed after months in captivity, five seafarers have reportedly died in the crossfire of rescue operations."
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

@@ -77,35 +77,3 @@ ADDITIONAL NOTES
 Where several low or medium risk findings are identified within the same RISQ section, this may indicate an underlying weakness in the vessel’s Safety Management System (SMS) for that area.
 In particular, RightShip are currently placing additional emphasis on Section 3 (Navigation) and Section 13 (Machinery Space). For these sections, clusters of low and/or medium risk findings will be considered collectively, such that one in every four low and/or medium risk findings may be treated equivalently to a single high risk finding during evaluation.
 Attempted bribery of any Inspector performing a RightShip Inspection will result in an inspection being recorded as UNACCEPTABLE.
-Getting started
-Customer Data Usage
-Safety Score
-Vetting & Vessel Risk Evaluation Workflow Products
-About RightShip Vetting
-Vet Request, Tracking and RFI Process
-Due Diligence Hub
-Due Diligence Hub for Oil, Gas, Chemicals
-Screening (Trade Check)
-RightShip Inspections
-RightFLEET
-PSC RiskIQ
-Fleet Focus
-Document Management Centre
-Forms
-Commercial IQ
-LSEG Sanctions Check
-Crew Welfare Self-Assessment Tool
-List and Alerts
-Feedback Report (FBR)
-Zero Harm Innovation Partners Program
-Pre-Arrival Check
-APIs
-API Access & Authentication
-Platform Integration API
-Data Exchange API
-Environmental Review
-GHG Rating Standard
-Submitting Documentation
-CII Rating on RightShip Platform
-Energy Saving Devices
-Management Audit

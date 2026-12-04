@@ -1,0 +1,32 @@
+{
+  "id": "20261204T053930-ocimf-members-news-newsletter-index",
+  "source_id": "ocimf-members-news-newsletter-index",
+  "source_name": "OCIMF – Members' News newsletter index",
+  "owner": "OCIMF",
+  "category": "news",
+  "url": "https://www.ocimf.org/news-and-events/newsletter",
+  "detected_at": "2026-12-04T05:39:30+00:00",
+  "previous_hash": "2c95fcd5dd79f74b67b07d9dc999822007777284dc4ff74e4d4ff673f9efb31c",
+  "new_hash": "95e7680344bb904b42d041039cd0be6975c237e6f9f24428dc1cb8240d83cd41",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -2,2 +2,6 @@\n Keep up to date with the latest news at OCIMF and find out how we are delivering best practice for the maritime industry.\n+OCIMF Members' News - Issue 165\n+Expired\n+02 December 2026\n+\"OCIMF is very fortunate to have such a passionate, engaged and supportive Executive Committee.\"\n OCIMF Members' News - Issue 164\n@@ -38,6 +42,2 @@\n \"At a time of rapid technological advancement and evolving regulatory expectations, investments like this demonstrate how our industry continues to move forward responsibly. \"\n-OCIMF Members' News - Issue 155\n-Expired\n-02 February 2026\n-\"OCIMF is committed to widening its circle of collaboration, with operators, service providers, manufacturers, regulators, educators and others, so that safe practice keeps pace with change.\"\n ×",
+    "lines_added": 4,
+    "lines_removed": 4,
+    "added_sample": [
+      "OCIMF Members' News - Issue 165",
+      "Expired",
+      "02 December 2026",
+      "\"OCIMF is very fortunate to have such a passionate, engaged and supportive Executive Committee.\""
+    ],
+    "removed_sample": [
+      "OCIMF Members' News - Issue 155",
+      "Expired",
+      "02 February 2026",
+      "\"OCIMF is committed to widening its circle of collaboration, with operators, service providers, manufacturers, regulators, educators and others, so that safe practice keeps pace with change.\""
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

@@ -3,48 +3,80 @@
   "feeds": {
     "maib": {
       "initialised": true,
-      "last_checked": "2026-12-03T04:34:30+00:00",
-      "last_ok": "2026-12-03T04:34:30+00:00",
+      "last_checked": "2026-12-04T05:45:40+00:00",
+      "last_ok": "2026-12-04T05:45:40+00:00",
       "last_error": null,
       "items_in_feed": 50
     },
     "sg-tsib": {
       "initialised": true,
-      "last_checked": "2026-12-03T04:34:31+00:00",
-      "last_ok": "2026-12-03T04:34:31+00:00",
+      "last_checked": "2026-12-04T05:45:40+00:00",
+      "last_ok": "2026-12-04T05:45:40+00:00",
       "last_error": null,
       "items_in_feed": 72
     },
     "no-nsia": {
       "initialised": true,
-      "last_checked": "2026-12-03T04:34:32+00:00",
-      "last_ok": "2026-12-03T04:34:32+00:00",
+      "last_checked": "2026-12-04T05:45:41+00:00",
+      "last_ok": "2026-12-04T05:45:41+00:00",
       "last_error": null,
-      "items_in_feed": 1
+      "items_in_feed": 3
     },
     "ocimf-info": {
       "initialised": true,
-      "last_checked": "2026-12-03T04:34:32+00:00",
-      "last_ok": "2026-12-03T04:34:32+00:00",
+      "last_checked": "2026-12-04T05:45:41+00:00",
+      "last_ok": "2026-12-04T05:45:41+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "swedish-club": {
       "initialised": true,
-      "last_checked": "2026-12-03T04:34:33+00:00",
-      "last_ok": "2026-12-03T04:34:33+00:00",
+      "last_checked": "2026-12-04T05:45:42+00:00",
+      "last_ok": "2026-12-04T05:45:42+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "ukpandi-circulars": {
       "initialised": true,
-      "last_checked": "2026-12-03T04:34:34+00:00",
+      "last_checked": "2026-12-04T05:45:42+00:00",
       "last_ok": "2026-12-03T04:34:34+00:00",
-      "last_error": null,
+      "last_error": "ConnectionError: HTTPSConnectionPool(host='www.ukpandi.com', port=443): Max retries exceeded with url: /news-and-resources/circulars/rss (Caused by NewConnectionError(\"HTTPSConnection(host='www.ukpandi.com', port=443)",
       "items_in_feed": 10
     }
   },
   "candidates": [
+    {
+      "key": "bd1d1b9b812d4405",
+      "feed": "no-nsia",
+      "source_body": "Norwegian Safety Investigation Authority",
+      "source_type": "investigation",
+      "title": "Report on marine accident involving a tourist fishing vessel in Nappstraumen, Lofoten, Norway, on 26 September 2025 - Part 2",
+      "url": "https://nsia.no/Marine/Published-reports/2026-07",
+      "published": "Thu, 03 Dec 2026 09:05:18 +0100",
+      "summary_from_feed": "The NSIA’s investigation into the marine accident involving a tourist fishing vessel in Nappstraumen, Lofoten, is presented in two reports. Report 2 addresses the sequence of events following the capsize and the subsequent rescue operation, during which a diver lost his life whil...",
+      "relevance": "skip",
+      "found_at": "2026-12-04T05:45:41+00:00",
+      "status": "new",
+      "reviewed": false,
+      "publish": false,
+      "lesson_id": null
+    },
+    {
+      "key": "59ab2155db9017f9",
+      "feed": "no-nsia",
+      "source_body": "Norwegian Safety Investigation Authority",
+      "source_type": "investigation",
+      "title": "Report on marine accident involving a tourist fishing vessel in Nappstraumen, Lofoten, Norway, on 26 September 2025 - Part 1",
+      "url": "https://nsia.no/Marine/Published-reports/2026-06",
+      "published": "Thu, 03 Dec 2026 09:05:01 +0100",
+      "summary_from_feed": "The NSIA’s investigation into the marine accident involving a tourist fishing vessel in Nappstraumen, Lofoten, is presented in two reports. Report 1 addresses the sequence of events leading up to the capsize of the vessel and the evacuation of the survivors. On 26 September 2025...",
+      "relevance": "skip",
+      "found_at": "2026-12-04T05:45:41+00:00",
+      "status": "new",
+      "reviewed": false,
+      "publish": false,
+      "lesson_id": null
+    },
     {
       "key": "d8e3aef925c938c3",
       "feed": "maib",

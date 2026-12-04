@@ -12,35 +12,3 @@ Key Considerations
 These criteria can be customised based on the specific needs and risk profiles of each vetting customer. The tailored requirements are then used to establish final vetting rules, which guide the vetting process and inform vessel recommendations, considering factors such as safety, environmental impact, and crew wellbeing.
 These criteria cover sections for Port State Control, Incidents, Age, Inspections, Flag and Class, Human Rights, Sanctions, Structures and Machinery, P&I, Environment, Management of Change, together with Operator and Vessel performance.
 We have attempted to provide instances of clear binary failings. i.e. If a vet fails on any one of these hurdles, the vessel cannot be positively recommended at all.
-Getting started
-Customer Data Usage
-Safety Score
-Vetting & Vessel Risk Evaluation Workflow Products
-About RightShip Vetting
-Vet Request, Tracking and RFI Process
-Due Diligence Hub
-Due Diligence Hub for Oil, Gas, Chemicals
-Screening (Trade Check)
-RightShip Inspections
-RightFLEET
-PSC RiskIQ
-Fleet Focus
-Document Management Centre
-Forms
-Commercial IQ
-LSEG Sanctions Check
-Crew Welfare Self-Assessment Tool
-List and Alerts
-Feedback Report (FBR)
-Zero Harm Innovation Partners Program
-Pre-Arrival Check
-APIs
-API Access & Authentication
-Platform Integration API
-Data Exchange API
-Environmental Review
-GHG Rating Standard
-Submitting Documentation
-CII Rating on RightShip Platform
-Energy Saving Devices
-Management Audit
