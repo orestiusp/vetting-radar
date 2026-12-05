@@ -1,0 +1,41 @@
+{
+  "id": "20261205T135547-cdi-marine-news",
+  "source_id": "cdi-marine-news",
+  "source_name": "CDI – Marine news",
+  "owner": "CDI",
+  "category": "cdi",
+  "url": "https://www.cdim.org/psp/cdim.wp_news",
+  "detected_at": "2026-12-05T13:55:47+00:00",
+  "previous_hash": "59e4a6aab05d62421d95cd0b2c08f43fcb482efa1a9299534f8da299dafe9c95",
+  "new_hash": "79c409470ce17167acefcc03d8b41be6366c068db89bf5d57ac6417c707ba8d1",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -83,5 +83,13 @@\n CDI\n-6 November 2026\n-CDI Welcome Viroque Bioenergy S.L. to CDI-T\n-CDI Is pleased to announce that Viroque Bioenergy S.L. has joined CDI-T as a chemical company participant\n+5 December 2026\n+New CDI-T report for terminal “Vopak Terminal Vlissingen”\n+A new report is uploaded in the\n+CDI-Terminals\n+database for:\n+• Terminal:\n+Vopak Terminal Vlissingen\n+• Country:\n+Netherlands\n+• Inspection date:\n+20th November 2026\n 20 November 2026\n@@ -122,2 +130,5 @@\n 28th September 2026\n+6 November 2026\n+CDI Welcome Viroque Bioenergy S.L. to CDI-T\n+CDI Is pleased to announce that Viroque Bioenergy S.L. has joined CDI-T as a chemical company participant\n 5 November 2026",
+    "lines_added": 14,
+    "lines_removed": 3,
+    "added_sample": [
+      "5 December 2026",
+      "New CDI-T report for terminal “Vopak Terminal Vlissingen”",
+      "A new report is uploaded in the",
+      "CDI-Terminals",
+      "database for:",
+      "• Terminal:",
+      "Vopak Terminal Vlissingen",
+      "• Country:",
+      "Netherlands",
+      "• Inspection date:",
+      "20th November 2026",
+      "6 November 2026",
+      "CDI Welcome Viroque Bioenergy S.L. to CDI-T",
+      "CDI Is pleased to announce that Viroque Bioenergy S.L. has joined CDI-T as a chemical company participant"
+    ],
+    "removed_sample": [
+      "6 November 2026",
+      "CDI Welcome Viroque Bioenergy S.L. to CDI-T",
+      "CDI Is pleased to announce that Viroque Bioenergy S.L. has joined CDI-T as a chemical company participant"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

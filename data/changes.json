@@ -1,5 +1,233 @@
 [
   {
+    "id": "20261205T135555-rightship-risq-help-article",
+    "source_id": "rightship-risq-help-article",
+    "source_name": "RightShip – RISQ help article",
+    "owner": "RightShip",
+    "category": "vetting-criteria",
+    "url": "https://help.rightship.com/en/articles/rightships-inspection-questionnaire-risq",
+    "detected_at": "2026-12-05T13:55:55+00:00",
+    "previous_hash": "c5391bcad6a3c29fd919ac618f944da38b05e0437f89f5253450af3ef237fa3c",
+    "new_hash": "ece979f60edefaa16e9d24a78071e680a684387fe3c2d203de16157f1b7d7813",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -39,33 +39 @@\n Download RightShip Inspection Ship Questionnaire (RISQ) here\n-Getting started\n-Customer Data Usage\n-Safety Score\n-Vetting & Vessel Risk Evaluation Workflow Products\n-About RightShip Vetting\n-Vet Request, Tracking and RFI Process\n-Due Diligence Hub\n-Due Diligence Hub for Oil, Gas, Chemicals\n-Screening (Trade Check)\n-RightShip Inspections\n-RightFLEET\n-PSC RiskIQ\n-Fleet Focus\n-Document Management Centre\n-Forms\n-Commercial IQ\n-LSEG Sanctions Check\n-Crew Welfare Self-Assessment Tool\n-List and Alerts\n-Feedback Report (FBR)\n-Zero Harm Innovation Partners Program\n-Pre-Arrival Check\n-APIs\n-API Access & Authentication\n-Platform Integration API\n-Data Exchange API\n-Environmental Review\n-GHG Rating Standard\n-Submitting Documentation\n-CII Rating on RightShip Platform\n-Energy Saving Devices\n-Management Audit",
+      "lines_added": 0,
+      "lines_removed": 32,
+      "added_sample": [],
+      "removed_sample": [
+        "Getting started",
+        "Customer Data Usage",
+        "Safety Score",
+        "Vetting & Vessel Risk Evaluation Workflow Products",
+        "About RightShip Vetting",
+        "Vet Request, Tracking and RFI Process",
+        "Due Diligence Hub",
+        "Due Diligence Hub for Oil, Gas, Chemicals",
+        "Screening (Trade Check)",
+        "RightShip Inspections",
+        "RightFLEET",
+        "PSC RiskIQ",
+        "Fleet Focus",
+        "Document Management Centre",
+        "Forms"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261205T135553-intertanko-press-general-releases",
+    "source_id": "intertanko-press-general-releases",
+    "source_name": "INTERTANKO – Press & general releases",
+    "owner": "INTERTANKO",
+    "category": "industry",
+    "url": "https://www.intertanko.com/news-desk/press-general-releases",
+    "detected_at": "2026-12-05T13:55:53+00:00",
+    "previous_hash": "df127d07a1287c31a304c945b82a5975e6b6a42ae71078e56c24c82c3654bce9",
+    "new_hash": "f28d1457af29ed7c3b2acd30d91727a650b1afb7e9ed73266ba4fd8ee9479a63",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -86,2 +86,7 @@\n NEWS\n+4 December 2026\n+Advice for Members regarding situation in Gulf region\n+===========\n+4 December: Continued threats across key shipping regions\n+INTERTANKO’s latest security briefings continue to highlight a complex maritime security environment,...\n 2 December 2026\n@@ -93,7 +98,2 @@\n INTERTANKO has joined seven international shipping associations in welcoming and supporting the EU-led ‘Pledge on Maintaining the Integrity of the...\n-20 November 2026\n-Advice for Members regarding situation in Gulf region\n-===========\n-20 November: Intensity of the Gulf region attacks continue\n-The Iranians have continued to attack ships in the Gulf region,...\n 18 November 2026",
+      "lines_added": 5,
+      "lines_removed": 5,
+      "added_sample": [
+        "4 December 2026",
+        "Advice for Members regarding situation in Gulf region",
+        "===========",
+        "4 December: Continued threats across key shipping regions",
+        "INTERTANKO’s latest security briefings continue to highlight a complex maritime security environment,..."
+      ],
+      "removed_sample": [
+        "20 November 2026",
+        "Advice for Members regarding situation in Gulf region",
+        "===========",
+        "20 November: Intensity of the Gulf region attacks continue",
+        "The Iranians have continued to attack ships in the Gulf region,..."
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261205T135553-intertanko-news-desk",
+    "source_id": "intertanko-news-desk",
+    "source_name": "INTERTANKO – News desk",
+    "owner": "INTERTANKO",
+    "category": "industry",
+    "url": "https://www.intertanko.com/news-desk",
+    "detected_at": "2026-12-05T13:55:53+00:00",
+    "previous_hash": "dbaad814e19ce7788fe506ab21a30b5afe739252f617d83eae20dec1f592d8ee",
+    "new_hash": "75d2ae195c6e051aed77843feaf1c6cae6de74da206313381dc77daae72875cb",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -86,28 +86,30 @@\n NEWS\n-27 November 2026\n-Council and Executive Committee meets in London, re-elects Association Chair Rolf Westfal-Larsen Jr., welcomes new Members\n-INTERTANKO’s board meetings were held this week in London under the Chairmanship of Rolf Westfal-Larsen Jr.\n-Re-election of Association Chair...\n-27 November 2026\n-ISWG-GHG 23: negotiations continue on the IMO GHG framework\n-The 23rd session of the IMO Intersessional Working Group on Reduction of GHG Emissions from Ships (ISWG-GHG 23) took place...\n-27 November 2026\n-Resilience does not mean accepting attacks on shipping, says INTERTANKO\n-The tanker industry has remained resilient amid geopolitical disruption but cannot accept that attacks on shipping are the “new normal”,...\n-27 November 2026\n-Security Update: Multiple attacks continue in the Gulf region, intensity showing no sign of letting up\n-The trend started in October of an increased tempo of attacks continued throughout November. Over the last seven days, nine...\n-27 November 2026\n-Commercial & Markets Committee meets in London, IMO Net Zero Framework among discussions\n-The IMO Net Zero Framework, EU ETS & FuelEU Maritime, offshore locations & UN/LOCODE as well as sanctions and geopolitics,...\n-27 November 2026\n-INTERTANKO calls for clear and predictable port processes in Indonesia\n-INTERTANKO welcomed the Indonesian Government’s continued engagement with international shipping, highlighting the importance of clear, transparent and predictable port requirements....\n-27 November 2026\n-Shipping industry backs EU-led freedom of navigation pledge\n-INTERTANKO joined seven international shipping associations in welcoming and supporting the EU-led ‘Pledge on Maintaining the Integrity of the International...\n-27 November 2026\n-Maritime Security Reports (IMB/ReCAAP/IFC) - 27 November 2026\n-IMB Piracy Report The IMB Live Piracy Report displays all the latest piracy and armed robbery incidents reported to the...\n-27 November 2026\n+4 December 2026\n+Maritime Security: Continued threats across key shipping regions\n+INTERTANKO’s latest security briefings continue to highlight a complex maritime security environment, with particular concerns in the Strait of Hormuz,...\n+4 December 2026\n+MEPC 85: Extensive IMO Net-Zero Framework discussions do not reach concrete consensus, though some progress made on Ballast Water Convention and amendments to MARPOL Annexes\n+The 85th Session of the MEPC took place this week, covering major items including the IMO Net-Zero Framework (NZF), Carbon...\n+4 December 2026\n+Recognition of Gil-Yong Han at IMO’s MEPC 85\n+Following the saddening news of our colleague Gil-Yong Han, his memory was acknowledged in the closing of the IMO’s Marine...\n+4 December 2026\n+Council report: Discussions focus on seafarers, decarbonisation and the shadow fleet\n+During its meeting in London last week, INTERTANKO’s Council focused on several key topics linked to seafarers, decarbonisation, sanctions and...\n+4 December 2026\n+Rehabilitation of sanctioned and shadow tankers should be demonstrated, not assumed\n+Following the Council discussion, INTERTANKO has issued a comment recognising that a pathway exists for sanctioned and shadow vessels to...\n+4 December 2026\n+Biofouling outlook: Time for one global rulebook, says INTERTANKO Associate Members Forum\n+With the IMO moving towards a mandatory framework and regional rules multiplying, the first new-format INTERTANKO Associate Members Forum called...\n+4 December 2026\n+Permanent means of access (PMA): IACS publishes Interim guidance to clarify application\n+Following INTERTANKOs discussions with IACS on the application of MSC.1/Circ.1572/Rev.2 and UI SC191 Rev.9 to tanker...\n+4 December 2026\n+INTERTANKO and OCIMF continue cooperation on vetting and SIRE 2.0\n+INTERTANKO’s Vetting Committee met with representatives of OCIMF’s Programmes Committee last week for the latest in a series of regular...\n+4 December 2026\n+INTERTANKO calls for fit-for-purpose tanker regulations at China Oil Transportation Safety Forum in Dalian\n+The China Oil Transportation Safety Forum 2026, was held in Dalian on 1 December. The annual forum, hosted by the...\n+4 December 2026\n INTERTANKO Commentary Paper on CO₂ Monitoring Requirements Released\n@@ -115,5 +117,2 @@\n…(truncated)",
+      "lines_added": 28,
+      "lines_removed": 29,
+      "added_sample": [
+        "4 December 2026",
+        "Maritime Security: Continued threats across key shipping regions",
+        "INTERTANKO’s latest security briefings continue to highlight a complex maritime security environment, with particular concerns in the Strait of Hormuz,...",
+        "4 December 2026",
+        "MEPC 85: Extensive IMO Net-Zero Framework discussions do not reach concrete consensus, though some progress made on Ballast Water Convention and amendments to MARPOL Annexes",
+        "The 85th Session of the MEPC took place this week, covering major items including the IMO Net-Zero Framework (NZF), Carbon...",
+        "4 December 2026",
+        "Recognition of Gil-Yong Han at IMO’s MEPC 85",
+        "Following the saddening news of our colleague Gil-Yong Han, his memory was acknowledged in the closing of the IMO’s Marine...",
+        "4 December 2026",
+        "Council report: Discussions focus on seafarers, decarbonisation and the shadow fleet",
+        "During its meeting in London last week, INTERTANKO’s Council focused on several key topics linked to seafarers, decarbonisation, sanctions and...",
+        "4 December 2026",
+        "Rehabilitation of sanctioned and shadow tankers should be demonstrated, not assumed",
+        "Following the Council discussion, INTERTANKO has issued a comment recognising that a pathway exists for sanctioned and shadow vessels to..."
+      ],
+      "removed_sample": [
+        "27 November 2026",
+        "Council and Executive Committee meets in London, re-elects Association Chair Rolf Westfal-Larsen Jr., welcomes new Members",
+        "INTERTANKO’s board meetings were held this week in London under the Chairmanship of Rolf Westfal-Larsen Jr.",
+        "Re-election of Association Chair...",
+        "27 November 2026",
+        "ISWG-GHG 23: negotiations continue on the IMO GHG framework",
+        "The 23rd session of the IMO Intersessional Working Group on Reduction of GHG Emissions from Ships (ISWG-GHG 23) took place...",
+        "27 November 2026",
+        "Resilience does not mean accepting attacks on shipping, says INTERTANKO",
+        "The tanker industry has remained resilient amid geopolitical disruption but cannot accept that attacks on shipping are the “new normal”,...",
+        "27 November 2026",
+        "Security Update: Multiple attacks continue in the Gulf region, intensity showing no sign of letting up",
+        "The trend started in October of an increased tempo of attacks continued throughout November. Over the last seven days, nine...",
+        "27 November 2026",
+        "Commercial & Markets Committee meets in London, IMO Net Zero Framework among discussions"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261205T135551-equasis-home",
+    "source_id": "equasis-home",
+    "source_name": "Equasis – home",
+    "owner": "Equasis",
+    "category": "psc",
+    "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+    "detected_at": "2026-12-05T13:55:51+00:00",
+    "previous_hash": "aaa106243560cd77138e5111e7f788fbf1cb837ebc78686ee3a3a973022d8315",
+    "new_hash": "5c49f36dbee6a946e7025f1d71ce63e4737d0bf21cca13c9c98a1b592ccb629c",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -21,7 +21,7 @@\n LAST DATA UPDATE :\n-Türk Loydu\n Mediterranean MoU\n Paris MoU\n-China Classification Society\n-Russian Maritime Register of Shipping\n+Dromon Bureau of Shipping\n+Korean Register of Shipping\n+Biro Klasifikasi Indonesia\n Nippon Kaiji Kyokai\n@@ -29,4 +29,4 @@\n American Bureau of Shipping\n-Indian Ocean MoU\n-IHS Maritime\n+Türk Loydu\n+Mediterranean MoU\n USER ACTIVITY :",
+      "lines_added": 5,
+      "lines_removed": 5,
+      "added_sample": [
+        "Dromon Bureau of Shipping",
+        "Korean Register of Shipping",
+        "Biro Klasifikasi Indonesia",
+        "Türk Loydu",
+        "Mediterranean MoU"
+      ],
+      "removed_sample": [
+        "Türk Loydu",
+        "China Classification Society",
+        "Russian Maritime Register of Shipping",
+        "Indian Ocean MoU",
+        "IHS Maritime"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261205T135551-imo-meeting-summaries",
+    "source_id": "imo-meeting-summaries",
+    "source_name": "IMO – Meeting summaries",
+    "owner": "IMO",
+    "category": "regulation",
+    "url": "https://www.imo.org/en/MediaCentre/MeetingSummaries/Pages/Default.aspx",
+    "detected_at": "2026-12-05T13:55:51+00:00",
+    "previous_hash": "ae3208b0cea980e9d620bb2a25f5415fcb2a9880016073e074a964da43af0ef0",
+    "new_hash": "16ba485dc599e4504d3b3aa10235513d27453f507193c723d17e6d5b975bd320",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -19,3 +19,4 @@\n th\n-Session / 30 November - 04 December\n+Session / 30 Nov - 04 December\n+COMPLETED\n Marine Environment Protection Committee (MEPC)",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "added_sample": [
+        "Session / 30 Nov - 04 December",
+        "COMPLETED"
+      ],
+      "removed_sample": [
+        "Session / 30 November - 04 December"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261205T135547-cdi-marine-news",
+    "source_id": "cdi-marine-news",
+    "source_name": "CDI – Marine news",
+    "owner": "CDI",
+    "category": "cdi",
+    "url": "https://www.cdim.org/psp/cdim.wp_news",
+    "detected_at": "2026-12-05T13:55:47+00:00",
+    "previous_hash": "59e4a6aab05d62421d95cd0b2c08f43fcb482efa1a9299534f8da299dafe9c95",
+    "new_hash": "79c409470ce17167acefcc03d8b41be6366c068db89bf5d57ac6417c707ba8d1",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -83,5 +83,13 @@\n CDI\n-6 November 2026\n-CDI Welcome Viroque Bioenergy S.L. to CDI-T\n-CDI Is pleased to announce that Viroque Bioenergy S.L. has joined CDI-T as a chemical company participant\n+5 December 2026\n+New CDI-T report for terminal “Vopak Terminal Vlissingen”\n+A new report is uploaded in the\n+CDI-Terminals\n+database for:\n+• Terminal:\n+Vopak Terminal Vlissingen\n+• Country:\n+Netherlands\n+• Inspection date:\n+20th November 2026\n 20 November 2026\n@@ -122,2 +130,5 @@\n 28th September 2026\n+6 November 2026\n+CDI Welcome Viroque Bioenergy S.L. to CDI-T\n+CDI Is pleased to announce that Viroque Bioenergy S.L. has joined CDI-T as a chemical company participant\n 5 November 2026",
+      "lines_added": 14,
+      "lines_removed": 3,
+      "added_sample": [
+        "5 December 2026",
+        "New CDI-T report for terminal “Vopak Terminal Vlissingen”",
+        "A new report is uploaded in the",
+        "CDI-Terminals",
+        "database for:",
+        "• Terminal:",
+        "Vopak Terminal Vlissingen",
+        "• Country:",
+        "Netherlands",
+        "• Inspection date:",
+        "20th November 2026",
+        "6 November 2026",
+        "CDI Welcome Viroque Bioenergy S.L. to CDI-T",
+        "CDI Is pleased to announce that Viroque Bioenergy S.L. has joined CDI-T as a chemical company participant"
+      ],
+      "removed_sample": [
+        "6 November 2026",
+        "CDI Welcome Viroque Bioenergy S.L. to CDI-T",
+        "CDI Is pleased to announce that Viroque Bioenergy S.L. has joined CDI-T as a chemical company participant"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
     "id": "20261204T053939-rightship-inspection-validity-criteria",
     "source_id": "rightship-inspection-validity-criteria",
     "source_name": "RightShip – Inspection Validity Criteria",

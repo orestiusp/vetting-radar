@@ -1,0 +1,34 @@
+{
+  "id": "20261205T135553-intertanko-press-general-releases",
+  "source_id": "intertanko-press-general-releases",
+  "source_name": "INTERTANKO – Press & general releases",
+  "owner": "INTERTANKO",
+  "category": "industry",
+  "url": "https://www.intertanko.com/news-desk/press-general-releases",
+  "detected_at": "2026-12-05T13:55:53+00:00",
+  "previous_hash": "df127d07a1287c31a304c945b82a5975e6b6a42ae71078e56c24c82c3654bce9",
+  "new_hash": "f28d1457af29ed7c3b2acd30d91727a650b1afb7e9ed73266ba4fd8ee9479a63",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -86,2 +86,7 @@\n NEWS\n+4 December 2026\n+Advice for Members regarding situation in Gulf region\n+===========\n+4 December: Continued threats across key shipping regions\n+INTERTANKO’s latest security briefings continue to highlight a complex maritime security environment,...\n 2 December 2026\n@@ -93,7 +98,2 @@\n INTERTANKO has joined seven international shipping associations in welcoming and supporting the EU-led ‘Pledge on Maintaining the Integrity of the...\n-20 November 2026\n-Advice for Members regarding situation in Gulf region\n-===========\n-20 November: Intensity of the Gulf region attacks continue\n-The Iranians have continued to attack ships in the Gulf region,...\n 18 November 2026",
+    "lines_added": 5,
+    "lines_removed": 5,
+    "added_sample": [
+      "4 December 2026",
+      "Advice for Members regarding situation in Gulf region",
+      "===========",
+      "4 December: Continued threats across key shipping regions",
+      "INTERTANKO’s latest security briefings continue to highlight a complex maritime security environment,..."
+    ],
+    "removed_sample": [
+      "20 November 2026",
+      "Advice for Members regarding situation in Gulf region",
+      "===========",
+      "20 November: Intensity of the Gulf region attacks continue",
+      "The Iranians have continued to attack ships in the Gulf region,..."
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

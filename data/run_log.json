@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-04T05:45:39+00:00",
+  "run_at": "2026-12-05T14:01:55+00:00",
   "scope": "full",
   "sources_checked": 96,
   "baseline": 0,
@@ -17,19 +17,17 @@
     "marathon-petroleum-global-marine": "HTTPError: 403 Client Error: Forbidden for url: https://www.marathonpetroleum.com/Operations/Global-Marine/"
   },
   "changed_ids": [
-    "ocimf-news-press-releases",
-    "ocimf-members-news-newsletter-index",
-    "rightship-vessel-vetting-criteria-help-article",
-    "imo-media-centre-press-briefings",
+    "cdi-marine-news",
+    "imo-meeting-summaries",
     "equasis-home",
-    "rightship-inspection-validity-criteria"
+    "intertanko-news-desk",
+    "intertanko-press-general-releases",
+    "rightship-risq-help-article"
   ],
   "lesson_candidates": {
-    "new": 2,
+    "new": 0,
     "baseline": 0,
-    "errors": {
-      "ukpandi-circulars": "ConnectionError: HTTPSConnectionPool(host='www.ukpandi.com', port=443): Max retries exceeded with url: /news-and-resources/circulars/rss (Caused by NewConnectionError(\"HTTPSConnection(host='www.ukpandi.com', port=443)"
-    },
+    "errors": {},
     "open_new": 19
   }
 }

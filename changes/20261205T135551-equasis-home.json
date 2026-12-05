@@ -1,0 +1,34 @@
+{
+  "id": "20261205T135551-equasis-home",
+  "source_id": "equasis-home",
+  "source_name": "Equasis – home",
+  "owner": "Equasis",
+  "category": "psc",
+  "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+  "detected_at": "2026-12-05T13:55:51+00:00",
+  "previous_hash": "aaa106243560cd77138e5111e7f788fbf1cb837ebc78686ee3a3a973022d8315",
+  "new_hash": "5c49f36dbee6a946e7025f1d71ce63e4737d0bf21cca13c9c98a1b592ccb629c",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -21,7 +21,7 @@\n LAST DATA UPDATE :\n-Türk Loydu\n Mediterranean MoU\n Paris MoU\n-China Classification Society\n-Russian Maritime Register of Shipping\n+Dromon Bureau of Shipping\n+Korean Register of Shipping\n+Biro Klasifikasi Indonesia\n Nippon Kaiji Kyokai\n@@ -29,4 +29,4 @@\n American Bureau of Shipping\n-Indian Ocean MoU\n-IHS Maritime\n+Türk Loydu\n+Mediterranean MoU\n USER ACTIVITY :",
+    "lines_added": 5,
+    "lines_removed": 5,
+    "added_sample": [
+      "Dromon Bureau of Shipping",
+      "Korean Register of Shipping",
+      "Biro Klasifikasi Indonesia",
+      "Türk Loydu",
+      "Mediterranean MoU"
+    ],
+    "removed_sample": [
+      "Türk Loydu",
+      "China Classification Society",
+      "Russian Maritime Register of Shipping",
+      "Indian Ocean MoU",
+      "IHS Maritime"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

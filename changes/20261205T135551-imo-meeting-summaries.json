@@ -1,0 +1,27 @@
+{
+  "id": "20261205T135551-imo-meeting-summaries",
+  "source_id": "imo-meeting-summaries",
+  "source_name": "IMO – Meeting summaries",
+  "owner": "IMO",
+  "category": "regulation",
+  "url": "https://www.imo.org/en/MediaCentre/MeetingSummaries/Pages/Default.aspx",
+  "detected_at": "2026-12-05T13:55:51+00:00",
+  "previous_hash": "ae3208b0cea980e9d620bb2a25f5415fcb2a9880016073e074a964da43af0ef0",
+  "new_hash": "16ba485dc599e4504d3b3aa10235513d27453f507193c723d17e6d5b975bd320",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -19,3 +19,4 @@\n th\n-Session / 30 November - 04 December\n+Session / 30 Nov - 04 December\n+COMPLETED\n Marine Environment Protection Committee (MEPC)",
+    "lines_added": 2,
+    "lines_removed": 1,
+    "added_sample": [
+      "Session / 30 Nov - 04 December",
+      "COMPLETED"
+    ],
+    "removed_sample": [
+      "Session / 30 November - 04 December"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

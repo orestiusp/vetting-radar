@@ -1,0 +1,38 @@
+{
+  "id": "20261205T135555-rightship-risq-help-article",
+  "source_id": "rightship-risq-help-article",
+  "source_name": "RightShip – RISQ help article",
+  "owner": "RightShip",
+  "category": "vetting-criteria",
+  "url": "https://help.rightship.com/en/articles/rightships-inspection-questionnaire-risq",
+  "detected_at": "2026-12-05T13:55:55+00:00",
+  "previous_hash": "c5391bcad6a3c29fd919ac618f944da38b05e0437f89f5253450af3ef237fa3c",
+  "new_hash": "ece979f60edefaa16e9d24a78071e680a684387fe3c2d203de16157f1b7d7813",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -39,33 +39 @@\n Download RightShip Inspection Ship Questionnaire (RISQ) here\n-Getting started\n-Customer Data Usage\n-Safety Score\n-Vetting & Vessel Risk Evaluation Workflow Products\n-About RightShip Vetting\n-Vet Request, Tracking and RFI Process\n-Due Diligence Hub\n-Due Diligence Hub for Oil, Gas, Chemicals\n-Screening (Trade Check)\n-RightShip Inspections\n-RightFLEET\n-PSC RiskIQ\n-Fleet Focus\n-Document Management Centre\n-Forms\n-Commercial IQ\n-LSEG Sanctions Check\n-Crew Welfare Self-Assessment Tool\n-List and Alerts\n-Feedback Report (FBR)\n-Zero Harm Innovation Partners Program\n-Pre-Arrival Check\n-APIs\n-API Access & Authentication\n-Platform Integration API\n-Data Exchange API\n-Environmental Review\n-GHG Rating Standard\n-Submitting Documentation\n-CII Rating on RightShip Platform\n-Energy Saving Devices\n-Management Audit",
+    "lines_added": 0,
+    "lines_removed": 32,
+    "added_sample": [],
+    "removed_sample": [
+      "Getting started",
+      "Customer Data Usage",
+      "Safety Score",
+      "Vetting & Vessel Risk Evaluation Workflow Products",
+      "About RightShip Vetting",
+      "Vet Request, Tracking and RFI Process",
+      "Due Diligence Hub",
+      "Due Diligence Hub for Oil, Gas, Chemicals",
+      "Screening (Trade Check)",
+      "RightShip Inspections",
+      "RightFLEET",
+      "PSC RiskIQ",
+      "Fleet Focus",
+      "Document Management Centre",
+      "Forms"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

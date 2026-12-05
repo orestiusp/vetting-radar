@@ -3,44 +3,44 @@
   "feeds": {
     "maib": {
       "initialised": true,
-      "last_checked": "2026-12-04T05:45:40+00:00",
-      "last_ok": "2026-12-04T05:45:40+00:00",
+      "last_checked": "2026-12-05T14:01:55+00:00",
+      "last_ok": "2026-12-05T14:01:55+00:00",
       "last_error": null,
       "items_in_feed": 50
     },
     "sg-tsib": {
       "initialised": true,
-      "last_checked": "2026-12-04T05:45:40+00:00",
-      "last_ok": "2026-12-04T05:45:40+00:00",
+      "last_checked": "2026-12-05T14:01:56+00:00",
+      "last_ok": "2026-12-05T14:01:56+00:00",
       "last_error": null,
       "items_in_feed": 72
     },
     "no-nsia": {
       "initialised": true,
-      "last_checked": "2026-12-04T05:45:41+00:00",
-      "last_ok": "2026-12-04T05:45:41+00:00",
+      "last_checked": "2026-12-05T14:01:56+00:00",
+      "last_ok": "2026-12-05T14:01:56+00:00",
       "last_error": null,
       "items_in_feed": 3
     },
     "ocimf-info": {
       "initialised": true,
-      "last_checked": "2026-12-04T05:45:41+00:00",
-      "last_ok": "2026-12-04T05:45:41+00:00",
+      "last_checked": "2026-12-05T14:01:57+00:00",
+      "last_ok": "2026-12-05T14:01:57+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "swedish-club": {
       "initialised": true,
-      "last_checked": "2026-12-04T05:45:42+00:00",
-      "last_ok": "2026-12-04T05:45:42+00:00",
+      "last_checked": "2026-12-05T14:01:57+00:00",
+      "last_ok": "2026-12-05T14:01:57+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "ukpandi-circulars": {
       "initialised": true,
-      "last_checked": "2026-12-04T05:45:42+00:00",
-      "last_ok": "2026-12-03T04:34:34+00:00",
-      "last_error": "ConnectionError: HTTPSConnectionPool(host='www.ukpandi.com', port=443): Max retries exceeded with url: /news-and-resources/circulars/rss (Caused by NewConnectionError(\"HTTPSConnection(host='www.ukpandi.com', port=443)",
+      "last_checked": "2026-12-05T14:01:58+00:00",
+      "last_ok": "2026-12-05T14:01:58+00:00",
+      "last_error": null,
       "items_in_feed": 10
     }
   },

@@ -81,9 +81,17 @@ In view of the ongoing/uncertain situation in the Middle East, the FCDO travel a
 3. CDI will continue to monitor and review this situation and update as required
 General Manager
 CDI
-6 November 2026
-CDI Welcome Viroque Bioenergy S.L. to CDI-T
-CDI Is pleased to announce that Viroque Bioenergy S.L. has joined CDI-T as a chemical company participant
+5 December 2026
+New CDI-T report for terminal “Vopak Terminal Vlissingen”
+A new report is uploaded in the
+CDI-Terminals
+database for:
+• Terminal:
+Vopak Terminal Vlissingen
+• Country:
+Netherlands
+• Inspection date:
+20th November 2026
 20 November 2026
 New CDI-T report for terminal “Altintel Liman ve Terminal Isletmeleri A.S”
 A new report is uploaded in the
@@ -120,6 +128,9 @@ Kinder Morgan Wilmington
 United States
 • Inspection date:
 28th September 2026
+6 November 2026
+CDI Welcome Viroque Bioenergy S.L. to CDI-T
+CDI Is pleased to announce that Viroque Bioenergy S.L. has joined CDI-T as a chemical company participant
 5 November 2026
 New CDI-T report for terminal “UM Terminals Ltd”
 A new report is uploaded in the
