@@ -1,5 +1,41 @@
 [
   {
+    "id": "20261207T163142-equasis-home",
+    "source_id": "equasis-home",
+    "source_name": "Equasis – home",
+    "owner": "Equasis",
+    "category": "psc",
+    "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+    "detected_at": "2026-12-07T16:31:42+00:00",
+    "previous_hash": "5c49f36dbee6a946e7025f1d71ce63e4737d0bf21cca13c9c98a1b592ccb629c",
+    "new_hash": "597c8149e141c857d9610131a20b382ed2e824ad2760cfc6856570b87c88cf8b",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -21,11 +21,7 @@\n LAST DATA UPDATE :\n-Mediterranean MoU\n-Paris MoU\n-Dromon Bureau of Shipping\n-Korean Register of Shipping\n-Biro Klasifikasi Indonesia\n-Nippon Kaiji Kyokai\n-Lloyd's Register\n-American Bureau of Shipping\n+VesselTracker\n+Signal Ocean\n+West of England Shipowners\n Türk Loydu\n+CDI\n Mediterranean MoU",
+      "lines_added": 4,
+      "lines_removed": 8,
+      "added_sample": [
+        "VesselTracker",
+        "Signal Ocean",
+        "West of England Shipowners",
+        "CDI"
+      ],
+      "removed_sample": [
+        "Mediterranean MoU",
+        "Paris MoU",
+        "Dromon Bureau of Shipping",
+        "Korean Register of Shipping",
+        "Biro Klasifikasi Indonesia",
+        "Nippon Kaiji Kyokai",
+        "Lloyd's Register",
+        "American Bureau of Shipping"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
     "id": "20261205T135555-rightship-risq-help-article",
     "source_id": "rightship-risq-help-article",
     "source_name": "RightShip – RISQ help article",

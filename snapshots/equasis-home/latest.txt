@@ -19,15 +19,11 @@ Please Login first
 First time visiting ?
 You need to register in order to use ship and company search.
 LAST DATA UPDATE :
-Mediterranean MoU
-Paris MoU
-Dromon Bureau of Shipping
-Korean Register of Shipping
-Biro Klasifikasi Indonesia
-Nippon Kaiji Kyokai
-Lloyd's Register
-American Bureau of Shipping
+VesselTracker
+Signal Ocean
+West of England Shipowners
 Türk Loydu
+CDI
 Mediterranean MoU
 USER ACTIVITY :
 Cluster Maps
