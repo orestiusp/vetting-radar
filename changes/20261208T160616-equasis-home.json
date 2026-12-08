@@ -1,0 +1,35 @@
+{
+  "id": "20261208T160616-equasis-home",
+  "source_id": "equasis-home",
+  "source_name": "Equasis – home",
+  "owner": "Equasis",
+  "category": "psc",
+  "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+  "detected_at": "2026-12-08T16:06:16+00:00",
+  "previous_hash": "597c8149e141c857d9610131a20b382ed2e824ad2760cfc6856570b87c88cf8b",
+  "new_hash": "29be51f37ea21046eebd6a5dd933394da46adb76e4b53f225374d9905422b136",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -21,8 +21,9 @@\n LAST DATA UPDATE :\n+MarineTraffic\n+Türk Loydu\n+Mediterranean MoU\n+Paris MoU\n+Lloyd's Register\n+American Bureau of Shipping\n VesselTracker\n-Signal Ocean\n-West of England Shipowners\n-Türk Loydu\n-CDI\n-Mediterranean MoU\n USER ACTIVITY :",
+    "lines_added": 6,
+    "lines_removed": 5,
+    "added_sample": [
+      "MarineTraffic",
+      "Türk Loydu",
+      "Mediterranean MoU",
+      "Paris MoU",
+      "Lloyd's Register",
+      "American Bureau of Shipping"
+    ],
+    "removed_sample": [
+      "Signal Ocean",
+      "West of England Shipowners",
+      "Türk Loydu",
+      "CDI",
+      "Mediterranean MoU"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}
