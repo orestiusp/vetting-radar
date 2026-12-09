@@ -1,5 +1,72 @@
 [
   {
+    "id": "20261209T183535-equasis-home",
+    "source_id": "equasis-home",
+    "source_name": "Equasis – home",
+    "owner": "Equasis",
+    "category": "psc",
+    "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+    "detected_at": "2026-12-09T18:35:35+00:00",
+    "previous_hash": "29be51f37ea21046eebd6a5dd933394da46adb76e4b53f225374d9905422b136",
+    "new_hash": "ce29ee10ddf9c141a4ebf5bcb297e1911cb92643fad8f856fea98484c57d3e8a",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -21,3 +21,4 @@\n LAST DATA UPDATE :\n-MarineTraffic\n+Nippon Kaiji Kyokai\n+EMSA\n Türk Loydu\n@@ -25,5 +26,7 @@\n Paris MoU\n+Polish Register of Shipping\n Lloyd's Register\n American Bureau of Shipping\n-VesselTracker\n+IHS Maritime\n+Polish Register of Shipping\n USER ACTIVITY :",
+      "lines_added": 5,
+      "lines_removed": 2,
+      "added_sample": [
+        "Nippon Kaiji Kyokai",
+        "EMSA",
+        "Polish Register of Shipping",
+        "IHS Maritime",
+        "Polish Register of Shipping"
+      ],
+      "removed_sample": [
+        "MarineTraffic",
+        "VesselTracker"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261209T183535-imo-media-centre-press-briefings",
+    "source_id": "imo-media-centre-press-briefings",
+    "source_name": "IMO – Media centre press briefings",
+    "owner": "IMO",
+    "category": "regulation",
+    "url": "https://www.imo.org/en/MediaCentre/PressBriefings/Pages/default.aspx",
+    "detected_at": "2026-12-09T18:35:35+00:00",
+    "previous_hash": "e58b44b1d62e52c2a1ab8705b70043cbf0b96be5cc31800fa50b5cf2cc1dd638",
+    "new_hash": "8554b5d192f1cdb7222220c885e925d23f48b998f3d36032bfe88b591c5cd051",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -11,2 +11,8 @@\n with your name, organization, and email address to receive the latest press releases and other information from IMO.\n+09 December 2026\n+Seafarers serve the world. The world must protect them\n+​Joint Statement by the Director-General of the International Labour Organization (ILO), the Secretary-General of the International Maritime Organization (IMO), and the United Nations High Commissioner for Human Rights.\n+04 December 2026\n+IMO moves towards convergence on new rules to cut ship emissions\n+Marine Environment Protection Committee outlines main elements for package of mid-term measures, with negotiations set to continue in April 2027.\n 03 December 2026\n@@ -29,7 +35 @@\n From the bridge to the classroom, Ms Yu has helped build a more inclusive maritime sector in China, serving as a role model for the global maritime community.\n-28 October 2026\n-Maritime leaders push for stronger action on global shipping rules in Busan\n-World Maritime Day Parallel Event spotlights theme “From Policy into Practice: Powering Maritime Excellence”.\n-09 October 2026\n-IMO adopts frameworks to assess marine geoengineering research activities\n-New guidance will help governments evaluate marine geoengineering research proposals to ensure they are safe for the environment.",
+      "lines_added": 6,
+      "lines_removed": 6,
+      "added_sample": [
+        "09 December 2026",
+        "Seafarers serve the world. The world must protect them",
+        "​Joint Statement by the Director-General of the International Labour Organization (ILO), the Secretary-General of the International Maritime Organization (IMO), and the United Nations High Commissioner for Human Rights.",
+        "04 December 2026",
+        "IMO moves towards convergence on new rules to cut ship emissions",
+        "Marine Environment Protection Committee outlines main elements for package of mid-term measures, with negotiations set to continue in April 2027."
+      ],
+      "removed_sample": [
+        "28 October 2026",
+        "Maritime leaders push for stronger action on global shipping rules in Busan",
+        "World Maritime Day Parallel Event spotlights theme “From Policy into Practice: Powering Maritime Excellence”.",
+        "09 October 2026",
+        "IMO adopts frameworks to assess marine geoengineering research activities",
+        "New guidance will help governments evaluate marine geoengineering research proposals to ensure they are safe for the environment."
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
     "id": "20261208T160616-equasis-home",
     "source_id": "equasis-home",
     "source_name": "Equasis – home",

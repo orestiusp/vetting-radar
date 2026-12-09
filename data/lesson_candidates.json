@@ -3,48 +3,64 @@
   "feeds": {
     "maib": {
       "initialised": true,
-      "last_checked": "2026-12-08T16:12:22+00:00",
-      "last_ok": "2026-12-08T16:12:22+00:00",
+      "last_checked": "2026-12-09T18:41:41+00:00",
+      "last_ok": "2026-12-09T18:41:41+00:00",
       "last_error": null,
       "items_in_feed": 50
     },
     "sg-tsib": {
       "initialised": true,
-      "last_checked": "2026-12-08T16:12:23+00:00",
-      "last_ok": "2026-12-08T16:12:23+00:00",
+      "last_checked": "2026-12-09T18:41:42+00:00",
+      "last_ok": "2026-12-09T18:41:42+00:00",
       "last_error": null,
       "items_in_feed": 72
     },
     "no-nsia": {
       "initialised": true,
-      "last_checked": "2026-12-08T16:12:23+00:00",
-      "last_ok": "2026-12-08T16:12:23+00:00",
+      "last_checked": "2026-12-09T18:41:43+00:00",
+      "last_ok": "2026-12-09T18:41:43+00:00",
       "last_error": null,
       "items_in_feed": 3
     },
     "ocimf-info": {
       "initialised": true,
-      "last_checked": "2026-12-08T16:12:24+00:00",
-      "last_ok": "2026-12-08T16:12:24+00:00",
+      "last_checked": "2026-12-09T18:41:44+00:00",
+      "last_ok": "2026-12-09T18:41:44+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "swedish-club": {
       "initialised": true,
-      "last_checked": "2026-12-08T16:12:25+00:00",
-      "last_ok": "2026-12-08T16:12:25+00:00",
+      "last_checked": "2026-12-09T18:41:45+00:00",
+      "last_ok": "2026-12-09T18:41:45+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "ukpandi-circulars": {
       "initialised": true,
-      "last_checked": "2026-12-08T16:12:25+00:00",
-      "last_ok": "2026-12-08T16:12:25+00:00",
+      "last_checked": "2026-12-09T18:41:45+00:00",
+      "last_ok": "2026-12-09T18:41:45+00:00",
       "last_error": null,
       "items_in_feed": 10
     }
   },
   "candidates": [
+    {
+      "key": "ce12fc25dfbdfc16",
+      "feed": "swedish-club",
+      "source_body": "The Swedish Club",
+      "source_type": "pandi",
+      "title": "The Swedish Club upgraded to A- by S&P Global Ratings",
+      "url": "https://www.swedishclub.com/news/press-release/the-swedish-club-upgraded-to-a-by-sp-global-ratings-2/",
+      "published": "Wed, 09 Dec 2026 10:43:09 +0000",
+      "summary_from_feed": "For release following publication by S&#38;P Global Ratings The Swedish Club has welcomed S&#38;P Global Ratings’ decision to upgrade its issuer credit and financial strength ratings to A- from BBB+, with a stable outlook. S&#38;P said the upgrade reflects the Club’s sustained improvement in technical performance and its capacity to continue strengthening its capital position, [&#8230;]",
+      "relevance": "unsorted",
+      "found_at": "2026-12-09T18:41:45+00:00",
+      "status": "new",
+      "reviewed": false,
+      "publish": false,
+      "lesson_id": null
+    },
     {
       "key": "bd1d1b9b812d4405",
       "feed": "no-nsia",
@@ -2878,5 +2894,5 @@
       "lesson_id": null
     }
   ],
-  "open_new": 19
+  "open_new": 20
 }

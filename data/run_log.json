@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-08T16:12:21+00:00",
+  "run_at": "2026-12-09T18:41:40+00:00",
   "scope": "full",
   "sources_checked": 96,
   "baseline": 0,
-  "unchanged": 86,
-  "changed": 1,
+  "unchanged": 85,
+  "changed": 2,
   "error": 9,
   "errors": {
     "ocimf-requesting-a-sire-2-0-inspection": "HTTPError: 403 Client Error: Forbidden for url: https://support.ocimf.org/hc/en-gb/articles/12641420845469-SIRE-Operator-Requesting-a-SIRE-2-0-Inspection",
@@ -18,12 +18,13 @@
     "marathon-petroleum-global-marine": "HTTPError: 403 Client Error: Forbidden for url: https://www.marathonpetroleum.com/Operations/Global-Marine/"
   },
   "changed_ids": [
+    "imo-media-centre-press-briefings",
     "equasis-home"
   ],
   "lesson_candidates": {
-    "new": 0,
+    "new": 1,
     "baseline": 0,
     "errors": {},
-    "open_new": 19
+    "open_new": 20
   }
 }

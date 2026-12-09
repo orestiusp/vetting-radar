@@ -1,0 +1,31 @@
+{
+  "id": "20261209T183535-equasis-home",
+  "source_id": "equasis-home",
+  "source_name": "Equasis – home",
+  "owner": "Equasis",
+  "category": "psc",
+  "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+  "detected_at": "2026-12-09T18:35:35+00:00",
+  "previous_hash": "29be51f37ea21046eebd6a5dd933394da46adb76e4b53f225374d9905422b136",
+  "new_hash": "ce29ee10ddf9c141a4ebf5bcb297e1911cb92643fad8f856fea98484c57d3e8a",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -21,3 +21,4 @@\n LAST DATA UPDATE :\n-MarineTraffic\n+Nippon Kaiji Kyokai\n+EMSA\n Türk Loydu\n@@ -25,5 +26,7 @@\n Paris MoU\n+Polish Register of Shipping\n Lloyd's Register\n American Bureau of Shipping\n-VesselTracker\n+IHS Maritime\n+Polish Register of Shipping\n USER ACTIVITY :",
+    "lines_added": 5,
+    "lines_removed": 2,
+    "added_sample": [
+      "Nippon Kaiji Kyokai",
+      "EMSA",
+      "Polish Register of Shipping",
+      "IHS Maritime",
+      "Polish Register of Shipping"
+    ],
+    "removed_sample": [
+      "MarineTraffic",
+      "VesselTracker"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}
