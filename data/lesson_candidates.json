@@ -3,48 +3,64 @@
   "feeds": {
     "maib": {
       "initialised": true,
-      "last_checked": "2026-12-09T18:41:41+00:00",
-      "last_ok": "2026-12-09T18:41:41+00:00",
+      "last_checked": "2026-12-10T20:32:58+00:00",
+      "last_ok": "2026-12-10T20:32:58+00:00",
       "last_error": null,
       "items_in_feed": 50
     },
     "sg-tsib": {
       "initialised": true,
-      "last_checked": "2026-12-09T18:41:42+00:00",
-      "last_ok": "2026-12-09T18:41:42+00:00",
+      "last_checked": "2026-12-10T20:32:59+00:00",
+      "last_ok": "2026-12-10T20:32:59+00:00",
       "last_error": null,
       "items_in_feed": 72
     },
     "no-nsia": {
       "initialised": true,
-      "last_checked": "2026-12-09T18:41:43+00:00",
-      "last_ok": "2026-12-09T18:41:43+00:00",
+      "last_checked": "2026-12-10T20:32:59+00:00",
+      "last_ok": "2026-12-10T20:32:59+00:00",
       "last_error": null,
       "items_in_feed": 3
     },
     "ocimf-info": {
       "initialised": true,
-      "last_checked": "2026-12-09T18:41:44+00:00",
-      "last_ok": "2026-12-09T18:41:44+00:00",
+      "last_checked": "2026-12-10T20:33:00+00:00",
+      "last_ok": "2026-12-10T20:33:00+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "swedish-club": {
       "initialised": true,
-      "last_checked": "2026-12-09T18:41:45+00:00",
-      "last_ok": "2026-12-09T18:41:45+00:00",
+      "last_checked": "2026-12-10T20:33:01+00:00",
+      "last_ok": "2026-12-10T20:33:01+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "ukpandi-circulars": {
       "initialised": true,
-      "last_checked": "2026-12-09T18:41:45+00:00",
-      "last_ok": "2026-12-09T18:41:45+00:00",
+      "last_checked": "2026-12-10T20:33:01+00:00",
+      "last_ok": "2026-12-10T20:33:01+00:00",
       "last_error": null,
       "items_in_feed": 10
     }
   },
   "candidates": [
+    {
+      "key": "2013af54785ad10a",
+      "feed": "maib",
+      "source_body": "UK Marine Accident Investigation Branch",
+      "source_type": "investigation",
+      "title": "Grounding and subsequent loss of the guard vessel Resolute",
+      "url": "https://www.gov.uk/maib-reports/grounding-and-subsequent-loss-of-the-guard-vessel-resolute",
+      "published": "2026-12-10T09:59:45+00:00",
+      "summary_from_feed": "Location: Fishguard Bay, Wales.",
+      "relevance": "transferable",
+      "found_at": "2026-12-10T20:32:58+00:00",
+      "status": "new",
+      "reviewed": false,
+      "publish": false,
+      "lesson_id": null
+    },
     {
       "key": "ce12fc25dfbdfc16",
       "feed": "swedish-club",
@@ -2894,5 +2910,5 @@
       "lesson_id": null
     }
   ],
-  "open_new": 20
+  "open_new": 21
 }

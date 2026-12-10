@@ -1,5 +1,39 @@
 [
   {
+    "id": "20261210T202651-equasis-home",
+    "source_id": "equasis-home",
+    "source_name": "Equasis – home",
+    "owner": "Equasis",
+    "category": "psc",
+    "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+    "detected_at": "2026-12-10T20:26:51+00:00",
+    "previous_hash": "ce29ee10ddf9c141a4ebf5bcb297e1911cb92643fad8f856fea98484c57d3e8a",
+    "new_hash": "9242a10e62a454cccc1ecdfa974299ee402e540402bd45cb1adab3612b0a43cb",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -21,4 +21,3 @@\n LAST DATA UPDATE :\n-Nippon Kaiji Kyokai\n-EMSA\n+Indian Ocean MoU\n Türk Loydu\n@@ -26,7 +25,8 @@\n Paris MoU\n-Polish Register of Shipping\n+Russian Maritime Register of Shipping\n+Nippon Kaiji Kyokai\n Lloyd's Register\n American Bureau of Shipping\n-IHS Maritime\n-Polish Register of Shipping\n+Nippon Kaiji Kyokai\n+EMSA\n USER ACTIVITY :",
+      "lines_added": 5,
+      "lines_removed": 5,
+      "added_sample": [
+        "Indian Ocean MoU",
+        "Russian Maritime Register of Shipping",
+        "Nippon Kaiji Kyokai",
+        "Nippon Kaiji Kyokai",
+        "EMSA"
+      ],
+      "removed_sample": [
+        "Nippon Kaiji Kyokai",
+        "EMSA",
+        "Polish Register of Shipping",
+        "IHS Maritime",
+        "Polish Register of Shipping"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
     "id": "20261209T183535-equasis-home",
     "source_id": "equasis-home",
     "source_name": "Equasis – home",
