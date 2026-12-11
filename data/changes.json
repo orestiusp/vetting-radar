@@ -1,5 +1,93 @@
 [
   {
+    "id": "20261211T213606-intertanko-news-desk",
+    "source_id": "intertanko-news-desk",
+    "source_name": "INTERTANKO – News desk",
+    "owner": "INTERTANKO",
+    "category": "industry",
+    "url": "https://www.intertanko.com/news-desk",
+    "detected_at": "2026-12-11T21:36:06+00:00",
+    "previous_hash": "75d2ae195c6e051aed77843feaf1c6cae6de74da206313381dc77daae72875cb",
+    "new_hash": "d399debb32533783ef840b1310cdec84a8387403da7c153c2567273541682f54",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -86,30 +86,24 @@\n NEWS\n-4 December 2026\n-Maritime Security: Continued threats across key shipping regions\n-INTERTANKO’s latest security briefings continue to highlight a complex maritime security environment, with particular concerns in the Strait of Hormuz,...\n-4 December 2026\n-MEPC 85: Extensive IMO Net-Zero Framework discussions do not reach concrete consensus, though some progress made on Ballast Water Convention and amendments to MARPOL Annexes\n-The 85th Session of the MEPC took place this week, covering major items including the IMO Net-Zero Framework (NZF), Carbon...\n-4 December 2026\n+11 December 2026\n+INTERTANKO briefs CENTCOM security conference on industry concerns\n+At a conference bringing together owners, the shipping industry, insurers and charterers, the US Central Command (CENTCOM) and Department of...\n+11 December 2026\n+IMO Maritime Safety Committee preview: shadow fleet, security and new standards dominate the agenda\n+The 112th session of the IMO’s Maritime Safety Committee (MSC 112) will meet next week. A busy programme containing over...\n+11 December 2026\n+Geopolitics, security, sanctions and decarbonisation dominate Hellenic Mediterranean Panel meeting\n+Geopolitics, sanctions and the future of shipping regulation topped the agenda when INTERTANKO's Hellenic Mediterranean Panel (HMP) met at the...\n+11 December 2026\n+EU Innovation Fund opens €200 million call for maritime decarbonisation\n+On 4 December 2026, the European Commission launched a dedicated €200 million call for maritime decarbonisation projects under the EU...\n+11 December 2026\n+China replaces its ship pollution Provisions with some incremental changes\n+China's Ministry of Transport has repealed its 2010 Provisions on the Prevention and Control of Marine Environmental Pollution Caused by...\n+11 December 2026\n+Sponsorship opportunities for INTERTANKO's Annual Tanker Event 2027\n+We invite Members and Associate Members to take advantage of sponsorship opportunities at its Annual Tanker Event 2027, to be...\n+11 December 2026\n Recognition of Gil-Yong Han at IMO’s MEPC 85\n Following the saddening news of our colleague Gil-Yong Han, his memory was acknowledged in the closing of the IMO’s Marine...\n-4 December 2026\n-Council report: Discussions focus on seafarers, decarbonisation and the shadow fleet\n-During its meeting in London last week, INTERTANKO’s Council focused on several key topics linked to seafarers, decarbonisation, sanctions and...\n-4 December 2026\n-Rehabilitation of sanctioned and shadow tankers should be demonstrated, not assumed\n-Following the Council discussion, INTERTANKO has issued a comment recognising that a pathway exists for sanctioned and shadow vessels to...\n-4 December 2026\n-Biofouling outlook: Time for one global rulebook, says INTERTANKO Associate Members Forum\n-With the IMO moving towards a mandatory framework and regional rules multiplying, the first new-format INTERTANKO Associate Members Forum called...\n-4 December 2026\n-Permanent means of access (PMA): IACS publishes Interim guidance to clarify application\n-Following INTERTANKOs discussions with IACS on the application of MSC.1/Circ.1572/Rev.2 and UI SC191 Rev.9 to tanker...\n-4 December 2026\n-INTERTANKO and OCIMF continue cooperation on vetting and SIRE 2.0\n-INTERTANKO’s Vetting Committee met with representatives of OCIMF’s Programmes Committee last week for the latest in a series of regular...\n-4 December 2026\n-INTERTANKO calls for fit-for-purpose tanker regulations at China Oil Transportation Safety Forum in Dalian\n-The China Oil Transportation Safety Forum 2026, was held in Dalian on 1 December. The annual forum, hosted by the...\n-4 December 2026\n+11 December 2026\n INTERTANKO Commentary Paper on CO₂ Monitoring Requirements Released\n@@ -117,2 +111,8 @@\n The paper...\n+11 December 2026\n+Free Member Guidance: Conventional Fuel Oil and Alternative (including gaseous) fuel comparison table expanded with Ethanol and LPG\n+Choosing an alternative fuel involves more than assessing its emissions performance. Its physical properties, storage, handling and onboard operational requirements...\n+11 December 2026\n+INTERTANKO publishes new advisory on Mexican-US oil smuggling\n…(truncated)",
+      "lines_added": 26,
+      "lines_removed": 26,
+      "added_sample": [
+        "11 December 2026",
+        "INTERTANKO briefs CENTCOM security conference on industry concerns",
+        "At a conference bringing together owners, the shipping industry, insurers and charterers, the US Central Command (CENTCOM) and Department of...",
+        "11 December 2026",
+        "IMO Maritime Safety Committee preview: shadow fleet, security and new standards dominate the agenda",
+        "The 112th session of the IMO’s Maritime Safety Committee (MSC 112) will meet next week. A busy programme containing over...",
+        "11 December 2026",
+        "Geopolitics, security, sanctions and decarbonisation dominate Hellenic Mediterranean Panel meeting",
+        "Geopolitics, sanctions and the future of shipping regulation topped the agenda when INTERTANKO's Hellenic Mediterranean Panel (HMP) met at the...",
+        "11 December 2026",
+        "EU Innovation Fund opens €200 million call for maritime decarbonisation",
+        "On 4 December 2026, the European Commission launched a dedicated €200 million call for maritime decarbonisation projects under the EU...",
+        "11 December 2026",
+        "China replaces its ship pollution Provisions with some incremental changes",
+        "China's Ministry of Transport has repealed its 2010 Provisions on the Prevention and Control of Marine Environmental Pollution Caused by..."
+      ],
+      "removed_sample": [
+        "4 December 2026",
+        "Maritime Security: Continued threats across key shipping regions",
+        "INTERTANKO’s latest security briefings continue to highlight a complex maritime security environment, with particular concerns in the Strait of Hormuz,...",
+        "4 December 2026",
+        "MEPC 85: Extensive IMO Net-Zero Framework discussions do not reach concrete consensus, though some progress made on Ballast Water Convention and amendments to MARPOL Annexes",
+        "The 85th Session of the MEPC took place this week, covering major items including the IMO Net-Zero Framework (NZF), Carbon...",
+        "4 December 2026",
+        "4 December 2026",
+        "Council report: Discussions focus on seafarers, decarbonisation and the shadow fleet",
+        "During its meeting in London last week, INTERTANKO’s Council focused on several key topics linked to seafarers, decarbonisation, sanctions and...",
+        "4 December 2026",
+        "Rehabilitation of sanctioned and shadow tankers should be demonstrated, not assumed",
+        "Following the Council discussion, INTERTANKO has issued a comment recognising that a pathway exists for sanctioned and shadow vessels to...",
+        "4 December 2026",
+        "Biofouling outlook: Time for one global rulebook, says INTERTANKO Associate Members Forum"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261211T213604-equasis-home",
+    "source_id": "equasis-home",
+    "source_name": "Equasis – home",
+    "owner": "Equasis",
+    "category": "psc",
+    "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+    "detected_at": "2026-12-11T21:36:04+00:00",
+    "previous_hash": "9242a10e62a454cccc1ecdfa974299ee402e540402bd45cb1adab3612b0a43cb",
+    "new_hash": "1422edf0441ffa9b6d9ca59348d42c3c3a73b9678739ca7ac887a72f4a034f37",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -21,2 +21,6 @@\n LAST DATA UPDATE :\n+US Coast Guard\n+US Coast Guard - QualShip 21\n+US Coast Guard - E_ZERO\n+Tokyo MoU\n Indian Ocean MoU\n@@ -25,8 +29,4 @@\n Paris MoU\n-Russian Maritime Register of Shipping\n+Biro Klasifikasi Indonesia\n Nippon Kaiji Kyokai\n-Lloyd's Register\n-American Bureau of Shipping\n-Nippon Kaiji Kyokai\n-EMSA\n USER ACTIVITY :",
+      "lines_added": 5,
+      "lines_removed": 5,
+      "added_sample": [
+        "US Coast Guard",
+        "US Coast Guard - QualShip 21",
+        "US Coast Guard - E_ZERO",
+        "Tokyo MoU",
+        "Biro Klasifikasi Indonesia"
+      ],
+      "removed_sample": [
+        "Russian Maritime Register of Shipping",
+        "Lloyd's Register",
+        "American Bureau of Shipping",
+        "Nippon Kaiji Kyokai",
+        "EMSA"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
     "id": "20261210T202651-equasis-home",
     "source_id": "equasis-home",
     "source_name": "Equasis – home",

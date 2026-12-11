@@ -1,0 +1,34 @@
+{
+  "id": "20261211T213604-equasis-home",
+  "source_id": "equasis-home",
+  "source_name": "Equasis – home",
+  "owner": "Equasis",
+  "category": "psc",
+  "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+  "detected_at": "2026-12-11T21:36:04+00:00",
+  "previous_hash": "9242a10e62a454cccc1ecdfa974299ee402e540402bd45cb1adab3612b0a43cb",
+  "new_hash": "1422edf0441ffa9b6d9ca59348d42c3c3a73b9678739ca7ac887a72f4a034f37",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -21,2 +21,6 @@\n LAST DATA UPDATE :\n+US Coast Guard\n+US Coast Guard - QualShip 21\n+US Coast Guard - E_ZERO\n+Tokyo MoU\n Indian Ocean MoU\n@@ -25,8 +29,4 @@\n Paris MoU\n-Russian Maritime Register of Shipping\n+Biro Klasifikasi Indonesia\n Nippon Kaiji Kyokai\n-Lloyd's Register\n-American Bureau of Shipping\n-Nippon Kaiji Kyokai\n-EMSA\n USER ACTIVITY :",
+    "lines_added": 5,
+    "lines_removed": 5,
+    "added_sample": [
+      "US Coast Guard",
+      "US Coast Guard - QualShip 21",
+      "US Coast Guard - E_ZERO",
+      "Tokyo MoU",
+      "Biro Klasifikasi Indonesia"
+    ],
+    "removed_sample": [
+      "Russian Maritime Register of Shipping",
+      "Lloyd's Register",
+      "American Bureau of Shipping",
+      "Nippon Kaiji Kyokai",
+      "EMSA"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}
