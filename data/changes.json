@@ -1,5 +1,97 @@
 [
   {
+    "id": "20261213T193843-paris-mou-news",
+    "source_id": "paris-mou-news",
+    "source_name": "Paris MoU – News",
+    "owner": "Paris MoU",
+    "category": "psc",
+    "url": "https://parismou.org/posts/news/",
+    "detected_at": "2026-12-13T19:38:43+00:00",
+    "previous_hash": "dd80de99acad8ce3dd2a341b232c1c0cd0d7eca3b4a6df569626458d38e50a4d",
+    "new_hash": "6b936fefdd6232fe7de8fa89ce637b3a24a8e53ac35d597c16d5d20858553571",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -1,2 +1,5 @@\n News\n+13 December 2026\n+M/V “FORTUNATE” – IMO no: 9422342 refused access to the Paris MoU region\n+More info\n 16 November 2026\n@@ -28,4 +31 @@\n More info\n-16 July 2026\n-M/V “ADOMY” – IMO no: 9085900 refused access to the Paris MoU region\n-More info",
+      "lines_added": 3,
+      "lines_removed": 3,
+      "added_sample": [
+        "13 December 2026",
+        "M/V “FORTUNATE” – IMO no: 9422342 refused access to the Paris MoU region",
+        "More info"
+      ],
+      "removed_sample": [
+        "16 July 2026",
+        "M/V “ADOMY” – IMO no: 9085900 refused access to the Paris MoU region",
+        "More info"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261213T193839-paris-mou-home",
+    "source_id": "paris-mou-home",
+    "source_name": "Paris MoU – home",
+    "owner": "Paris MoU",
+    "category": "psc",
+    "url": "https://parismou.org/",
+    "detected_at": "2026-12-13T19:38:39+00:00",
+    "previous_hash": "081cc51edeb1ce6b36294e4dd8ce0be12dbcc8ec272e73ff195362b280514374",
+    "new_hash": "4f3ef7566569243dc1b956f91d793d6d0b35fbaa074caa20e8c8ad19de2ef6af",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -17,2 +17,4 @@\n Link to all news items\n+13 December 2026\n+M/V “FORTUNATE” – IMO no: 9422342 refused access to the Paris MoU region\n 16 November 2026\n@@ -21,4 +23,2 @@\n M/V “LIRA” – IMO no: 8516744 refused access to the Paris MoU region\n-20 October 2026\n-Lifting of Refusal of Access of M/V “SEA BREEZE” – IMO no: 9361988\n 3 August 2026",
+      "lines_added": 2,
+      "lines_removed": 2,
+      "added_sample": [
+        "13 December 2026",
+        "M/V “FORTUNATE” – IMO no: 9422342 refused access to the Paris MoU region"
+      ],
+      "removed_sample": [
+        "20 October 2026",
+        "Lifting of Refusal of Access of M/V “SEA BREEZE” – IMO no: 9361988"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261213T193837-cdi-marine-news",
+    "source_id": "cdi-marine-news",
+    "source_name": "CDI – Marine news",
+    "owner": "CDI",
+    "category": "cdi",
+    "url": "https://www.cdim.org/psp/cdim.wp_news",
+    "detected_at": "2026-12-13T19:38:37+00:00",
+    "previous_hash": "79c409470ce17167acefcc03d8b41be6366c068db89bf5d57ac6417c707ba8d1",
+    "new_hash": "5f2e063ea3748e86288002c02f2cf7379d9a1cf115f54fef5c597eab2416a04e",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -83,2 +83,13 @@\n CDI\n+13 December 2026\n+New CDI-T report for terminal “Taicang Power Shell Petrochemical Co.,Ltd.”\n+A new report is uploaded in the\n+CDI-Terminals\n+database for:\n+• Terminal:\n+Taicang Power Shell Petrochemical Co.,Ltd.\n+• Country:\n+China\n+• Inspection date:\n+28th November 2026\n 5 December 2026",
+      "lines_added": 11,
+      "lines_removed": 0,
+      "added_sample": [
+        "13 December 2026",
+        "New CDI-T report for terminal “Taicang Power Shell Petrochemical Co.,Ltd.”",
+        "A new report is uploaded in the",
+        "CDI-Terminals",
+        "database for:",
+        "• Terminal:",
+        "Taicang Power Shell Petrochemical Co.,Ltd.",
+        "• Country:",
+        "China",
+        "• Inspection date:",
+        "28th November 2026"
+      ],
+      "removed_sample": []
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
     "id": "20261211T213606-intertanko-news-desk",
     "source_id": "intertanko-news-desk",
     "source_name": "INTERTANKO – News desk",

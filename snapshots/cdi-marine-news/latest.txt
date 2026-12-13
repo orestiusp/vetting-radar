@@ -81,6 +81,17 @@ In view of the ongoing/uncertain situation in the Middle East, the FCDO travel a
 3. CDI will continue to monitor and review this situation and update as required
 General Manager
 CDI
+13 December 2026
+New CDI-T report for terminal “Taicang Power Shell Petrochemical Co.,Ltd.”
+A new report is uploaded in the
+CDI-Terminals
+database for:
+• Terminal:
+Taicang Power Shell Petrochemical Co.,Ltd.
+• Country:
+China
+• Inspection date:
+28th November 2026
 5 December 2026
 New CDI-T report for terminal “Vopak Terminal Vlissingen”
 A new report is uploaded in the
