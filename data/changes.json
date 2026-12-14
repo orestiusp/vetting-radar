@@ -1,5 +1,162 @@
 [
   {
+    "id": "20261214T215120-equasis-home",
+    "source_id": "equasis-home",
+    "source_name": "Equasis – home",
+    "owner": "Equasis",
+    "category": "psc",
+    "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+    "detected_at": "2026-12-14T21:51:20+00:00",
+    "previous_hash": "1422edf0441ffa9b6d9ca59348d42c3c3a73b9678739ca7ac887a72f4a034f37",
+    "new_hash": "5c2192d7e7d1e71623c35f840a4cdb89aacf6a72a8b1a3e368f99161050a99be",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -21,7 +21,2 @@\n LAST DATA UPDATE :\n-US Coast Guard\n-US Coast Guard - QualShip 21\n-US Coast Guard - E_ZERO\n-Tokyo MoU\n-Indian Ocean MoU\n Türk Loydu\n@@ -29,4 +24,4 @@\n Paris MoU\n-Biro Klasifikasi Indonesia\n-Nippon Kaiji Kyokai\n+Emirates Classification Society\n+Det Norske Veritas\n USER ACTIVITY :",
+      "lines_added": 2,
+      "lines_removed": 7,
+      "added_sample": [
+        "Emirates Classification Society",
+        "Det Norske Veritas"
+      ],
+      "removed_sample": [
+        "US Coast Guard",
+        "US Coast Guard - QualShip 21",
+        "US Coast Guard - E_ZERO",
+        "Tokyo MoU",
+        "Indian Ocean MoU",
+        "Biro Klasifikasi Indonesia",
+        "Nippon Kaiji Kyokai"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261214T215120-imo-meeting-summaries",
+    "source_id": "imo-meeting-summaries",
+    "source_name": "IMO – Meeting summaries",
+    "owner": "IMO",
+    "category": "regulation",
+    "url": "https://www.imo.org/en/MediaCentre/MeetingSummaries/Pages/Default.aspx",
+    "detected_at": "2026-12-14T21:51:20+00:00",
+    "previous_hash": "16ba485dc599e4504d3b3aa10235513d27453f507193c723d17e6d5b975bd320",
+    "new_hash": "f3340c4cdd82818ede5e7291ea320fe96a1ba1a412c2721e7625bacf0af529d2",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -16,9 +16,2 @@\n Current Meeting\n-November\n-85\n-th\n-Session / 30 Nov - 04 December\n-COMPLETED\n-Marine Environment Protection Committee (MEPC)\n-Forthcoming Meetings\n December\n@@ -28,2 +21,3 @@\n Maritime Safety Committee (MSC)\n+Forthcoming Meetings\n January\n@@ -47,3 +41,15 @@\n Sub-Committee on Ship Systems and Equipment (SSE)\n+24\n+th\n+Session / 31 March - 06 April\n+Intersessional Working Group on Reduction of GHG\n+1\n+st\n+Session / 31 March - 06 April\n+Intersessional Working Group on the Further Development of the IMO Life Cycle GHG Assessment (LCA) Framework\n April\n+86\n+th\n+Session / 08 - 08 April\n+Marine Environment Protection Committee (MEPC)\n 51\n@@ -85,6 +91,10 @@\n October\n-86\n-th\n-Session / 11 - 15 October\n+87\n+th\n+Session / 11 - 14 October\n Marine Environment Protection Committee (MEPC)\n+ES. 2 (subject to MEPC confirmation)\n+th\n+Session / 15 - 15 October\n+Marine Environment Protection Committee (MEPC ES.2 - subject to MEPC confirmation)\n LC 49/LP 21\n@@ -109,2 +119,7 @@\n November\n+85\n+th\n+Session / 30 Nov - 04 December\n+COMPLETED\n+Marine Environment Protection Committee (MEPC)\n 23\n@@ -165,7 +180,2 @@\n April\n-84\n-th\n-Session / 27 Apr - 01 May\n-COMPLETED\n…(truncated)",
+      "lines_added": 25,
+      "lines_removed": 21,
+      "added_sample": [
+        "Forthcoming Meetings",
+        "24",
+        "th",
+        "Session / 31 March - 06 April",
+        "Intersessional Working Group on Reduction of GHG",
+        "1",
+        "st",
+        "Session / 31 March - 06 April",
+        "Intersessional Working Group on the Further Development of the IMO Life Cycle GHG Assessment (LCA) Framework",
+        "86",
+        "th",
+        "Session / 08 - 08 April",
+        "Marine Environment Protection Committee (MEPC)",
+        "87",
+        "th"
+      ],
+      "removed_sample": [
+        "November",
+        "85",
+        "th",
+        "Session / 30 Nov - 04 December",
+        "COMPLETED",
+        "Marine Environment Protection Committee (MEPC)",
+        "Forthcoming Meetings",
+        "86",
+        "th",
+        "Session / 11 - 15 October",
+        "84",
+        "th",
+        "Session / 27 Apr - 01 May",
+        "COMPLETED",
+        "Marine Environment Protection Committee (MEPC)"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261214T215120-imo-media-centre-press-briefings",
+    "source_id": "imo-media-centre-press-briefings",
+    "source_name": "IMO – Media centre press briefings",
+    "owner": "IMO",
+    "category": "regulation",
+    "url": "https://www.imo.org/en/MediaCentre/PressBriefings/Pages/default.aspx",
+    "detected_at": "2026-12-14T21:51:20+00:00",
+    "previous_hash": "8554b5d192f1cdb7222220c885e925d23f48b998f3d36032bfe88b591c5cd051",
+    "new_hash": "3329b4e885cd208673ad871e20a546e97c8a3a63b79ba34ef732f1c4a97be01a",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -11,2 +11,8 @@\n with your name, organization, and email address to receive the latest press releases and other information from IMO.\n+14 December 2026\n+Selfless acts of courage honoured at IMO Bravery Awards\n+Norwegian rescue diver honoured for his attempt to save a child; Philippine Coast Guard sea marshals and Stena Immaculate crew recognized for lifesaving actions.\n+14 December 2026\n+Ex-U.S Coast Guard captain recognized for lasting contributions to global shipping\n+Mr. Jeffrey G. Lantz, former head of the United States delegation to IMO, was presented with the prestigious International Maritime Prize.\n 09 December 2026\n@@ -29,7 +35 @@\n Council condemns attacks on merchant shipping in the Red Sea and Black Sea, mourns loss of 25th seafarer since onset of Strait of Hormuz conflict, and renews Secretary-General’s tenure.\n-05 November 2026\n-IMO Council backs second term for Secretary-General Arsenio Dominguez\n-Decision to extend the Secretary-General’s mandate for another four years is subject to approval by the IMO Assembly in 2027.\n-04 November 2026\n-Dalian Maritime University's Yu Jiajia to receive 2027 IMO Gender Equality Award\n-From the bridge to the classroom, Ms Yu has helped build a more inclusive maritime sector in China, serving as a role model for the global maritime community.",
+      "lines_added": 6,
+      "lines_removed": 6,
+      "added_sample": [
+        "14 December 2026",
+        "Selfless acts of courage honoured at IMO Bravery Awards",
+        "Norwegian rescue diver honoured for his attempt to save a child; Philippine Coast Guard sea marshals and Stena Immaculate crew recognized for lifesaving actions.",
+        "14 December 2026",
+        "Ex-U.S Coast Guard captain recognized for lasting contributions to global shipping",
+        "Mr. Jeffrey G. Lantz, former head of the United States delegation to IMO, was presented with the prestigious International Maritime Prize."
+      ],
+      "removed_sample": [
+        "05 November 2026",
+        "IMO Council backs second term for Secretary-General Arsenio Dominguez",
+        "Decision to extend the Secretary-General’s mandate for another four years is subject to approval by the IMO Assembly in 2027.",
+        "04 November 2026",
+        "Dalian Maritime University's Yu Jiajia to receive 2027 IMO Gender Equality Award",
+        "From the bridge to the classroom, Ms Yu has helped build a more inclusive maritime sector in China, serving as a role model for the global maritime community."
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261214T215116-cdi-marine-news",
+    "source_id": "cdi-marine-news",
+    "source_name": "CDI – Marine news",
+    "owner": "CDI",
+    "category": "cdi",
+    "url": "https://www.cdim.org/psp/cdim.wp_news",
+    "detected_at": "2026-12-14T21:51:16+00:00",
+    "previous_hash": "5f2e063ea3748e86288002c02f2cf7379d9a1cf115f54fef5c597eab2416a04e",
+    "new_hash": "c03c4be8504a00ca6fe63dd017560b23ebbd665383c081d94df95f37d6b32f88",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -83,2 +83,13 @@\n CDI\n+14 December 2026\n+New CDI-T report for terminal “ODFJELL Terminals Houston”\n+A new report is uploaded in the\n+CDI-Terminals\n+database for:\n+• Terminal:\n+ODFJELL Terminals Houston\n+• Country:\n+United States\n+• Inspection date:\n+26th October 2026\n 13 December 2026",
+      "lines_added": 11,
+      "lines_removed": 0,
+      "added_sample": [
+        "14 December 2026",
+        "New CDI-T report for terminal “ODFJELL Terminals Houston”",
+        "A new report is uploaded in the",
+        "CDI-Terminals",
+        "database for:",
+        "• Terminal:",
+        "ODFJELL Terminals Houston",
+        "• Country:",
+        "United States",
+        "• Inspection date:",
+        "26th October 2026"
+      ],
+      "removed_sample": []
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
     "id": "20261213T193843-paris-mou-news",
     "source_id": "paris-mou-news",
     "source_name": "Paris MoU – News",

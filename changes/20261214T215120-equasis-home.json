@@ -1,0 +1,33 @@
+{
+  "id": "20261214T215120-equasis-home",
+  "source_id": "equasis-home",
+  "source_name": "Equasis – home",
+  "owner": "Equasis",
+  "category": "psc",
+  "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+  "detected_at": "2026-12-14T21:51:20+00:00",
+  "previous_hash": "1422edf0441ffa9b6d9ca59348d42c3c3a73b9678739ca7ac887a72f4a034f37",
+  "new_hash": "5c2192d7e7d1e71623c35f840a4cdb89aacf6a72a8b1a3e368f99161050a99be",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -21,7 +21,2 @@\n LAST DATA UPDATE :\n-US Coast Guard\n-US Coast Guard - QualShip 21\n-US Coast Guard - E_ZERO\n-Tokyo MoU\n-Indian Ocean MoU\n Türk Loydu\n@@ -29,4 +24,4 @@\n Paris MoU\n-Biro Klasifikasi Indonesia\n-Nippon Kaiji Kyokai\n+Emirates Classification Society\n+Det Norske Veritas\n USER ACTIVITY :",
+    "lines_added": 2,
+    "lines_removed": 7,
+    "added_sample": [
+      "Emirates Classification Society",
+      "Det Norske Veritas"
+    ],
+    "removed_sample": [
+      "US Coast Guard",
+      "US Coast Guard - QualShip 21",
+      "US Coast Guard - E_ZERO",
+      "Tokyo MoU",
+      "Indian Ocean MoU",
+      "Biro Klasifikasi Indonesia",
+      "Nippon Kaiji Kyokai"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

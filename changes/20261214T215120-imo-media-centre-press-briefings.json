@@ -1,0 +1,36 @@
+{
+  "id": "20261214T215120-imo-media-centre-press-briefings",
+  "source_id": "imo-media-centre-press-briefings",
+  "source_name": "IMO – Media centre press briefings",
+  "owner": "IMO",
+  "category": "regulation",
+  "url": "https://www.imo.org/en/MediaCentre/PressBriefings/Pages/default.aspx",
+  "detected_at": "2026-12-14T21:51:20+00:00",
+  "previous_hash": "8554b5d192f1cdb7222220c885e925d23f48b998f3d36032bfe88b591c5cd051",
+  "new_hash": "3329b4e885cd208673ad871e20a546e97c8a3a63b79ba34ef732f1c4a97be01a",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -11,2 +11,8 @@\n with your name, organization, and email address to receive the latest press releases and other information from IMO.\n+14 December 2026\n+Selfless acts of courage honoured at IMO Bravery Awards\n+Norwegian rescue diver honoured for his attempt to save a child; Philippine Coast Guard sea marshals and Stena Immaculate crew recognized for lifesaving actions.\n+14 December 2026\n+Ex-U.S Coast Guard captain recognized for lasting contributions to global shipping\n+Mr. Jeffrey G. Lantz, former head of the United States delegation to IMO, was presented with the prestigious International Maritime Prize.\n 09 December 2026\n@@ -29,7 +35 @@\n Council condemns attacks on merchant shipping in the Red Sea and Black Sea, mourns loss of 25th seafarer since onset of Strait of Hormuz conflict, and renews Secretary-General’s tenure.\n-05 November 2026\n-IMO Council backs second term for Secretary-General Arsenio Dominguez\n-Decision to extend the Secretary-General’s mandate for another four years is subject to approval by the IMO Assembly in 2027.\n-04 November 2026\n-Dalian Maritime University's Yu Jiajia to receive 2027 IMO Gender Equality Award\n-From the bridge to the classroom, Ms Yu has helped build a more inclusive maritime sector in China, serving as a role model for the global maritime community.",
+    "lines_added": 6,
+    "lines_removed": 6,
+    "added_sample": [
+      "14 December 2026",
+      "Selfless acts of courage honoured at IMO Bravery Awards",
+      "Norwegian rescue diver honoured for his attempt to save a child; Philippine Coast Guard sea marshals and Stena Immaculate crew recognized for lifesaving actions.",
+      "14 December 2026",
+      "Ex-U.S Coast Guard captain recognized for lasting contributions to global shipping",
+      "Mr. Jeffrey G. Lantz, former head of the United States delegation to IMO, was presented with the prestigious International Maritime Prize."
+    ],
+    "removed_sample": [
+      "05 November 2026",
+      "IMO Council backs second term for Secretary-General Arsenio Dominguez",
+      "Decision to extend the Secretary-General’s mandate for another four years is subject to approval by the IMO Assembly in 2027.",
+      "04 November 2026",
+      "Dalian Maritime University's Yu Jiajia to receive 2027 IMO Gender Equality Award",
+      "From the bridge to the classroom, Ms Yu has helped build a more inclusive maritime sector in China, serving as a role model for the global maritime community."
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

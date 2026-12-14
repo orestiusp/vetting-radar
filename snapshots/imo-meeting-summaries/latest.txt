@@ -14,18 +14,12 @@ For information on media accreditation and meeting previews,
 please click here
 .
 Current Meeting
-November
-85
-th
-Session / 30 Nov - 04 December
-COMPLETED
-Marine Environment Protection Committee (MEPC)
-Forthcoming Meetings
 December
 112
 th
 Session / 14 - 18 December
 Maritime Safety Committee (MSC)
+Forthcoming Meetings
 January
 14
 th
@@ -45,7 +39,19 @@ March
 th
 Session / 15 - 19 March
 Sub-Committee on Ship Systems and Equipment (SSE)
+24
+th
+Session / 31 March - 06 April
+Intersessional Working Group on Reduction of GHG
+1
+st
+Session / 31 March - 06 April
+Intersessional Working Group on the Further Development of the IMO Life Cycle GHG Assessment (LCA) Framework
 April
+86
+th
+Session / 08 - 08 April
+Marine Environment Protection Committee (MEPC)
 51
 st
 Session / 12 - 16 April
@@ -83,10 +89,14 @@ th
 Session / 20 - 24 September
 Sub-Committee on Carriage of Cargoes and Containers (CCC)
 October
-86
+87
 th
-Session / 11 - 15 October
+Session / 11 - 14 October
 Marine Environment Protection Committee (MEPC)
+ES. 2 (subject to MEPC confirmation)
+th
+Session / 15 - 15 October
+Marine Environment Protection Committee (MEPC ES.2 - subject to MEPC confirmation)
 LC 49/LP 21
 st
 Session / 25 - 29 October
@@ -107,6 +117,11 @@ Session / 09 - 09 December
 IMO Council
 Completed Meetings
 November
+85
+th
+Session / 30 Nov - 04 December
+COMPLETED
+Marine Environment Protection Committee (MEPC)
 23
 rd
 Session / 23 - 27 November
@@ -163,11 +178,6 @@ Session / 13 - 22 May
 COMPLETED
 Maritime Safety Committee (MSC)
 April
-84
-th
-Session / 27 Apr - 01 May
-COMPLETED
-Marine Environment Protection Committee (MEPC)
 113
 th
 Session / 13 - 17 April
@@ -206,9 +216,3 @@ th
 Session / 19 - 23 January
 COMPLETED
 Sub-Committee on Ship Design and Construction (SDC)
-October
-ES.2
-nd
-Session / 14 - 17 October
-COMPLETED
-Marine Environment Protection Committee (MEPC)

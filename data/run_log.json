@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-13T19:44:45+00:00",
+  "run_at": "2026-12-14T21:57:24+00:00",
   "scope": "full",
   "sources_checked": 96,
   "baseline": 0,
-  "unchanged": 84,
-  "changed": 3,
+  "unchanged": 83,
+  "changed": 4,
   "error": 9,
   "errors": {
     "ocimf-requesting-a-sire-2-0-inspection": "HTTPError: 403 Client Error: Forbidden for url: https://support.ocimf.org/hc/en-gb/articles/12641420845469-SIRE-Operator-Requesting-a-SIRE-2-0-Inspection",
@@ -19,8 +19,9 @@
   },
   "changed_ids": [
     "cdi-marine-news",
-    "paris-mou-home",
-    "paris-mou-news"
+    "imo-media-centre-press-briefings",
+    "imo-meeting-summaries",
+    "equasis-home"
   ],
   "lesson_candidates": {
     "new": 0,
