@@ -1,5 +1,77 @@
 [
   {
+    "id": "20261216T154333-equasis-home",
+    "source_id": "equasis-home",
+    "source_name": "Equasis – home",
+    "owner": "Equasis",
+    "category": "psc",
+    "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+    "detected_at": "2026-12-16T15:43:33+00:00",
+    "previous_hash": "a0b3bd32d8ab2d6e8350e1683e8276aae7b5f5b454f08e13e90f2476b855a4bc",
+    "new_hash": "4fe5dcebdf3e90a125cecb03d4c72c9a0139013b90bf2f2bb0e6d004e629b232",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -21,10 +21,12 @@\n LAST DATA UPDATE :\n+Indian Ocean MoU\n+Tokyo MoU\n+Paris MoU\n+Türk Loydu\n+Mediterranean MoU\n+Nippon Kaiji Kyokai\n+Lloyd's Register\n+American Bureau of Shipping\n EMSA\n Polish Register of Shipping\n-US Coast Guard\n-US Coast Guard - QualShip 21\n-US Coast Guard - E_ZERO\n-IHS Maritime\n-Türk Loydu\n-Mediterranean MoU\n USER ACTIVITY :",
+      "lines_added": 8,
+      "lines_removed": 6,
+      "added_sample": [
+        "Indian Ocean MoU",
+        "Tokyo MoU",
+        "Paris MoU",
+        "Türk Loydu",
+        "Mediterranean MoU",
+        "Nippon Kaiji Kyokai",
+        "Lloyd's Register",
+        "American Bureau of Shipping"
+      ],
+      "removed_sample": [
+        "US Coast Guard",
+        "US Coast Guard - QualShip 21",
+        "US Coast Guard - E_ZERO",
+        "IHS Maritime",
+        "Türk Loydu",
+        "Mediterranean MoU"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261216T154328-cdi-marine-news",
+    "source_id": "cdi-marine-news",
+    "source_name": "CDI – Marine news",
+    "owner": "CDI",
+    "category": "cdi",
+    "url": "https://www.cdim.org/psp/cdim.wp_news",
+    "detected_at": "2026-12-16T15:43:28+00:00",
+    "previous_hash": "c03c4be8504a00ca6fe63dd017560b23ebbd665383c081d94df95f37d6b32f88",
+    "new_hash": "c49d0e6a25cb0461d4c64fcafb2b0bd5afb64b4633c25f93948ec71334111293",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -83,2 +83,13 @@\n CDI\n+16 December 2026\n+New CDI-T report for terminal “Tianjin Stolthaven Lingang Terminal”\n+A new report is uploaded in the\n+CDI-Terminals\n+database for:\n+• Terminal:\n+Tianjin Stolthaven Lingang Terminal\n+• Country:\n+China\n+• Inspection date:\n+1st December 2026\n 14 December 2026",
+      "lines_added": 11,
+      "lines_removed": 0,
+      "added_sample": [
+        "16 December 2026",
+        "New CDI-T report for terminal “Tianjin Stolthaven Lingang Terminal”",
+        "A new report is uploaded in the",
+        "CDI-Terminals",
+        "database for:",
+        "• Terminal:",
+        "Tianjin Stolthaven Lingang Terminal",
+        "• Country:",
+        "China",
+        "• Inspection date:",
+        "1st December 2026"
+      ],
+      "removed_sample": []
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
     "id": "20261216T005114-equasis-home",
     "source_id": "equasis-home",
     "source_name": "Equasis – home",
