@@ -1,0 +1,26 @@
+{
+  "id": "20261216T005114-sigtto-news",
+  "source_id": "sigtto-news",
+  "source_name": "SIGTTO – News",
+  "owner": "SIGTTO",
+  "category": "industry",
+  "url": "https://www.sigtto.org/news/",
+  "detected_at": "2026-12-16T00:51:14+00:00",
+  "previous_hash": "ea94a23991c7130797e6a248d48d000b10c91de3c38d1b01390b79e0fca8cf12",
+  "new_hash": "695cc3b7a1421ad9f45d39835f52ea539d51c452b69c9cf78739824772707365",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -5,2 +5,5 @@\n Title\n+SIGTTO Autumn Winter Newsletter - Issue 55\n+20261214\n+14 Dec 2026\n New Publication Available to Download",
+    "lines_added": 3,
+    "lines_removed": 0,
+    "added_sample": [
+      "SIGTTO Autumn Winter Newsletter - Issue 55",
+      "20261214",
+      "14 Dec 2026"
+    ],
+    "removed_sample": []
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

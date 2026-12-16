@@ -1,0 +1,30 @@
+{
+  "id": "20261216T005113-med-mou-home",
+  "source_id": "med-mou-home",
+  "source_name": "Mediterranean MOU – home",
+  "owner": "Med MoU",
+  "category": "psc",
+  "url": "https://www.medmou.org/",
+  "detected_at": "2026-12-16T00:51:13+00:00",
+  "previous_hash": "6ea4c334021cc0af01fb6ef1fb272709e6df079df25084011a68c404cd2fd8fd",
+  "new_hash": "e731bb4bd015ebab25b138e6b91ec175f6bb8755e708000125ca2e7461ea4a7d",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -67,5 +67,5 @@\n Know More ...\n-Specialized Blended Training, delivered by EMSA, on MARPOL Annex VI - Istanbul, TÃ¼rkiye, 09-11 Dec. 2025\n+Specialized Blended Training, delivered by EMSA, on MARPOL Annex VI - Istanbul, TÜRKİYE, 09-11 Dec. 2025\n PSCC27 Malta (21-23 October 2025)\n-First Specialized Training on Ballast Water Management Inspection - Istanbul, TÃ¼rkiye, 10-12 Dec. 2024\n+First Specialized Training on Ballast Water Management Inspection - Istanbul, Türkiye, 10-12 Dec. 2024\n PSCC26 Online (08-10 October 2024)\n@@ -109,3 +109,3 @@\n January 05, 2026\n-The Med MoU Committee expressed its appreciation for EMSAâ€™s continued support and partnership, which has been instrumental in advancing regional harmonization, digital transformation, and inspector capability across the Mediterranean. In 2025, key collaborative achievements were made in digital tools and data enhancement. These included the development of a dynamic Microsoft Power BI tool for the Med MoU,\n+The Med MoU Committee expressed its appreciation for EMSA’s continued support and partnership, which has been instrumental in advancing regional harmonization, digital transformation, and inspector capability across the Mediterranean. In 2025, key collaborative achievements were made in digital tools and data enhancement. These included the development of a dynamic Microsoft Power BI tool for the Med MoU,\n Joint 2025 CIC on Ballast Water Management",
+    "lines_added": 3,
+    "lines_removed": 3,
+    "added_sample": [
+      "Specialized Blended Training, delivered by EMSA, on MARPOL Annex VI - Istanbul, TÜRKİYE, 09-11 Dec. 2025",
+      "First Specialized Training on Ballast Water Management Inspection - Istanbul, Türkiye, 10-12 Dec. 2024",
+      "The Med MoU Committee expressed its appreciation for EMSA’s continued support and partnership, which has been instrumental in advancing regional harmonization, digital transformation, and inspector capability across the Mediterranean. In 2025, key collaborative achievements were made in digital tools and data enhancement. These included the development of a dynamic Microsoft Power BI tool for the Med MoU,"
+    ],
+    "removed_sample": [
+      "Specialized Blended Training, delivered by EMSA, on MARPOL Annex VI - Istanbul, TÃ¼rkiye, 09-11 Dec. 2025",
+      "First Specialized Training on Ballast Water Management Inspection - Istanbul, TÃ¼rkiye, 10-12 Dec. 2024",
+      "The Med MoU Committee expressed its appreciation for EMSAâ€™s continued support and partnership, which has been instrumental in advancing regional harmonization, digital transformation, and inspector capability across the Mediterranean. In 2025, key collaborative achievements were made in digital tools and data enhancement. These included the development of a dynamic Microsoft Power BI tool for the Med MoU,"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

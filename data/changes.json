@@ -1,5 +1,94 @@
 [
   {
+    "id": "20261216T005114-equasis-home",
+    "source_id": "equasis-home",
+    "source_name": "Equasis – home",
+    "owner": "Equasis",
+    "category": "psc",
+    "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+    "detected_at": "2026-12-16T00:51:14+00:00",
+    "previous_hash": "5c2192d7e7d1e71623c35f840a4cdb89aacf6a72a8b1a3e368f99161050a99be",
+    "new_hash": "a0b3bd32d8ab2d6e8350e1683e8276aae7b5f5b454f08e13e90f2476b855a4bc",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -21,7 +21,10 @@\n LAST DATA UPDATE :\n+EMSA\n+Polish Register of Shipping\n+US Coast Guard\n+US Coast Guard - QualShip 21\n+US Coast Guard - E_ZERO\n+IHS Maritime\n Türk Loydu\n Mediterranean MoU\n-Paris MoU\n-Emirates Classification Society\n-Det Norske Veritas\n USER ACTIVITY :",
+      "lines_added": 6,
+      "lines_removed": 3,
+      "added_sample": [
+        "EMSA",
+        "Polish Register of Shipping",
+        "US Coast Guard",
+        "US Coast Guard - QualShip 21",
+        "US Coast Guard - E_ZERO",
+        "IHS Maritime"
+      ],
+      "removed_sample": [
+        "Paris MoU",
+        "Emirates Classification Society",
+        "Det Norske Veritas"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261216T005114-sigtto-news",
+    "source_id": "sigtto-news",
+    "source_name": "SIGTTO – News",
+    "owner": "SIGTTO",
+    "category": "industry",
+    "url": "https://www.sigtto.org/news/",
+    "detected_at": "2026-12-16T00:51:14+00:00",
+    "previous_hash": "ea94a23991c7130797e6a248d48d000b10c91de3c38d1b01390b79e0fca8cf12",
+    "new_hash": "695cc3b7a1421ad9f45d39835f52ea539d51c452b69c9cf78739824772707365",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -5,2 +5,5 @@\n Title\n+SIGTTO Autumn Winter Newsletter - Issue 55\n+20261214\n+14 Dec 2026\n New Publication Available to Download",
+      "lines_added": 3,
+      "lines_removed": 0,
+      "added_sample": [
+        "SIGTTO Autumn Winter Newsletter - Issue 55",
+        "20261214",
+        "14 Dec 2026"
+      ],
+      "removed_sample": []
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261216T005113-med-mou-home",
+    "source_id": "med-mou-home",
+    "source_name": "Mediterranean MOU – home",
+    "owner": "Med MoU",
+    "category": "psc",
+    "url": "https://www.medmou.org/",
+    "detected_at": "2026-12-16T00:51:13+00:00",
+    "previous_hash": "6ea4c334021cc0af01fb6ef1fb272709e6df079df25084011a68c404cd2fd8fd",
+    "new_hash": "e731bb4bd015ebab25b138e6b91ec175f6bb8755e708000125ca2e7461ea4a7d",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -67,5 +67,5 @@\n Know More ...\n-Specialized Blended Training, delivered by EMSA, on MARPOL Annex VI - Istanbul, TÃ¼rkiye, 09-11 Dec. 2025\n+Specialized Blended Training, delivered by EMSA, on MARPOL Annex VI - Istanbul, TÜRKİYE, 09-11 Dec. 2025\n PSCC27 Malta (21-23 October 2025)\n-First Specialized Training on Ballast Water Management Inspection - Istanbul, TÃ¼rkiye, 10-12 Dec. 2024\n+First Specialized Training on Ballast Water Management Inspection - Istanbul, Türkiye, 10-12 Dec. 2024\n PSCC26 Online (08-10 October 2024)\n@@ -109,3 +109,3 @@\n January 05, 2026\n-The Med MoU Committee expressed its appreciation for EMSAâ€™s continued support and partnership, which has been instrumental in advancing regional harmonization, digital transformation, and inspector capability across the Mediterranean. In 2025, key collaborative achievements were made in digital tools and data enhancement. These included the development of a dynamic Microsoft Power BI tool for the Med MoU,\n+The Med MoU Committee expressed its appreciation for EMSA’s continued support and partnership, which has been instrumental in advancing regional harmonization, digital transformation, and inspector capability across the Mediterranean. In 2025, key collaborative achievements were made in digital tools and data enhancement. These included the development of a dynamic Microsoft Power BI tool for the Med MoU,\n Joint 2025 CIC on Ballast Water Management",
+      "lines_added": 3,
+      "lines_removed": 3,
+      "added_sample": [
+        "Specialized Blended Training, delivered by EMSA, on MARPOL Annex VI - Istanbul, TÜRKİYE, 09-11 Dec. 2025",
+        "First Specialized Training on Ballast Water Management Inspection - Istanbul, Türkiye, 10-12 Dec. 2024",
+        "The Med MoU Committee expressed its appreciation for EMSA’s continued support and partnership, which has been instrumental in advancing regional harmonization, digital transformation, and inspector capability across the Mediterranean. In 2025, key collaborative achievements were made in digital tools and data enhancement. These included the development of a dynamic Microsoft Power BI tool for the Med MoU,"
+      ],
+      "removed_sample": [
+        "Specialized Blended Training, delivered by EMSA, on MARPOL Annex VI - Istanbul, TÃ¼rkiye, 09-11 Dec. 2025",
+        "First Specialized Training on Ballast Water Management Inspection - Istanbul, TÃ¼rkiye, 10-12 Dec. 2024",
+        "The Med MoU Committee expressed its appreciation for EMSAâ€™s continued support and partnership, which has been instrumental in advancing regional harmonization, digital transformation, and inspector capability across the Mediterranean. In 2025, key collaborative achievements were made in digital tools and data enhancement. These included the development of a dynamic Microsoft Power BI tool for the Med MoU,"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
     "id": "20261214T215120-equasis-home",
     "source_id": "equasis-home",
     "source_name": "Equasis – home",
