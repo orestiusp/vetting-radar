@@ -1,5 +1,41 @@
 [
   {
+    "id": "20261218T105333-equasis-home",
+    "source_id": "equasis-home",
+    "source_name": "Equasis – home",
+    "owner": "Equasis",
+    "category": "psc",
+    "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+    "detected_at": "2026-12-18T10:53:33+00:00",
+    "previous_hash": "70d2a7e81c53d5cf4499e0ccee6d5d4f5ba4a8d03e66cce3934e2be4bb84b392",
+    "new_hash": "86ac4315cd764f39181a008b00343ed38d9384735f0c571356ae6e458127712c",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -21,2 +21,8 @@\n LAST DATA UPDATE :\n+Biro Klasifikasi Indonesia\n+Mediterranean MoU\n+Paris MoU\n+Türk Loydu\n+American Bureau of Shipping\n+Lloyd's Register\n Türk Loydu\n@@ -25,8 +31,2 @@\n Russian Maritime Register of Shipping\n-Nippon Kaiji Kyokai\n-Lloyd's Register\n-American Bureau of Shipping\n-Indian Ocean MoU\n-Tokyo MoU\n-Paris MoU\n USER ACTIVITY :",
+      "lines_added": 6,
+      "lines_removed": 6,
+      "added_sample": [
+        "Biro Klasifikasi Indonesia",
+        "Mediterranean MoU",
+        "Paris MoU",
+        "Türk Loydu",
+        "American Bureau of Shipping",
+        "Lloyd's Register"
+      ],
+      "removed_sample": [
+        "Nippon Kaiji Kyokai",
+        "Lloyd's Register",
+        "American Bureau of Shipping",
+        "Indian Ocean MoU",
+        "Tokyo MoU",
+        "Paris MoU"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
     "id": "20261217T112124-equasis-home",
     "source_id": "equasis-home",
     "source_name": "Equasis – home",
