@@ -1,0 +1,24 @@
+{
+  "id": "20261219T102508-imo-meeting-summaries",
+  "source_id": "imo-meeting-summaries",
+  "source_name": "IMO – Meeting summaries",
+  "owner": "IMO",
+  "category": "regulation",
+  "url": "https://www.imo.org/en/MediaCentre/MeetingSummaries/Pages/Default.aspx",
+  "detected_at": "2026-12-19T10:25:08+00:00",
+  "previous_hash": "f3340c4cdd82818ede5e7291ea320fe96a1ba1a412c2721e7625bacf0af529d2",
+  "new_hash": "bb1ae952cd1cd401cb10b42df5189fe21dfe834ea286d26348fb00e442d87772",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -20,2 +20,3 @@\n Session / 14 - 18 December\n+COMPLETED\n Maritime Safety Committee (MSC)",
+    "lines_added": 1,
+    "lines_removed": 0,
+    "added_sample": [
+      "COMPLETED"
+    ],
+    "removed_sample": []
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

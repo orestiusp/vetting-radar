@@ -3,48 +3,64 @@
   "feeds": {
     "maib": {
       "initialised": true,
-      "last_checked": "2026-12-18T10:59:38+00:00",
-      "last_ok": "2026-12-18T10:59:38+00:00",
+      "last_checked": "2026-12-19T10:31:13+00:00",
+      "last_ok": "2026-12-19T10:31:13+00:00",
       "last_error": null,
       "items_in_feed": 50
     },
     "sg-tsib": {
       "initialised": true,
-      "last_checked": "2026-12-18T10:59:39+00:00",
-      "last_ok": "2026-12-18T10:59:39+00:00",
+      "last_checked": "2026-12-19T10:31:13+00:00",
+      "last_ok": "2026-12-19T10:31:13+00:00",
       "last_error": null,
       "items_in_feed": 72
     },
     "no-nsia": {
       "initialised": true,
-      "last_checked": "2026-12-18T10:59:40+00:00",
-      "last_ok": "2026-12-18T10:59:40+00:00",
+      "last_checked": "2026-12-19T10:31:14+00:00",
+      "last_ok": "2026-12-19T10:31:14+00:00",
       "last_error": null,
       "items_in_feed": 2
     },
     "ocimf-info": {
       "initialised": true,
-      "last_checked": "2026-12-18T10:59:40+00:00",
-      "last_ok": "2026-12-18T10:59:40+00:00",
+      "last_checked": "2026-12-19T10:31:14+00:00",
+      "last_ok": "2026-12-19T10:31:14+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "swedish-club": {
       "initialised": true,
-      "last_checked": "2026-12-18T10:59:41+00:00",
-      "last_ok": "2026-12-18T10:59:41+00:00",
+      "last_checked": "2026-12-19T10:31:15+00:00",
+      "last_ok": "2026-12-19T10:31:15+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "ukpandi-circulars": {
       "initialised": true,
-      "last_checked": "2026-12-18T10:59:41+00:00",
-      "last_ok": "2026-12-18T10:59:41+00:00",
+      "last_checked": "2026-12-19T10:31:16+00:00",
+      "last_ok": "2026-12-19T10:31:16+00:00",
       "last_error": null,
       "items_in_feed": 10
     }
   },
   "candidates": [
+    {
+      "key": "1c8a9c0402b7936a",
+      "feed": "swedish-club",
+      "source_body": "The Swedish Club",
+      "source_type": "pandi",
+      "title": "EU 22nd sanctions package against Russia",
+      "url": "https://www.swedishclub.com/news/member-alert/eu-22nd-sanctions-package-against-russia/",
+      "published": "Fri, 18 Dec 2026 11:22:25 +0000",
+      "summary_from_feed": "Implications for shipping and marine insurance Dear Members, The EU adopted its 22nd sanctions package against Russia on 17 December 2026. Council Regulation (EU) 2026/2846 sets out the main changes. New asset-freeze listings are set out in Council Implementing Regulation (EU) 2026/2829. Key application dates Date Measure 17 December 2026 New asset-freeze listings, including two [&#8230;]",
+      "relevance": "unsorted",
+      "found_at": "2026-12-19T10:31:15+00:00",
+      "status": "new",
+      "reviewed": false,
+      "publish": false,
+      "lesson_id": null
+    },
     {
       "key": "7c248e7fbfb5613a",
       "feed": "ukpandi-circulars",
@@ -2942,5 +2958,5 @@
       "lesson_id": null
     }
   ],
-  "open_new": 23
+  "open_new": 24
 }
