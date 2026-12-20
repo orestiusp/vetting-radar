@@ -1,5 +1,51 @@
 [
   {
+    "id": "20261220T103028-med-mou-home",
+    "source_id": "med-mou-home",
+    "source_name": "Mediterranean MOU – home",
+    "owner": "Med MoU",
+    "category": "psc",
+    "url": "https://www.medmou.org/",
+    "detected_at": "2026-12-20T10:30:28+00:00",
+    "previous_hash": "e731bb4bd015ebab25b138e6b91ec175f6bb8755e708000125ca2e7461ea4a7d",
+    "new_hash": "f4d09e91c874318cfdc4349298174717eca14596655b5c1ca6fb03c8b9c7c9d1",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -27,2 +27,3 @@\n CODES FOR DEFICIENCIES\n+FLAG/RO PERFORMANCE\n Basic Knowledge\n@@ -39,8 +40,9 @@\n on Port State Control\n-Eleven Maritime Authorities carrying out port state control inspections under the umbrella of a unified memorandum of understanding to eliminate substandard ships; for the Safety of navigation and prevention of pollution at the Mediterranean sea region.\n+Thirteen Maritime Authorities carrying out port state control inspections under the umbrella of a unified memorandum of understanding to eliminate substandard ships; for the Safety of navigation and prevention of pollution at the Mediterranean sea region.\n Explore Inspection Results\n Med MoU on PSC Annual Reports\n-2024 Annual Report\n-Eleven members states of the memorandum have carried out 5,993 inspections on 4,907 individual ships and the number of detentions increased by 20% to record 196 detentions in 2024. 61% of the inspections (3,661 inspections) recorded with deficiencies, the total number of detainable\n-deficiencies recorded was 1,290 deficiencies, 16% of those deficiencies were Ro related .\n+2025 Annual Report\n+Eleven member states of the memorandum have carried out 5,984 inspections on 4,621 individual ships\n+and the number of detentions increased by 124% to record 440 detentions in 2025. 68% of the inspections (4,065 inspections) recorded with deficiencies. This annual report highlights the developments and activities of the Med MOU in 2025. Moreover, the\n+report also provides port State control statistics and analysis on the results of inspections in 2025.\n Explore Our Annual Reports\n@@ -52,9 +54,11 @@\n 20 - 22 October 2026\n+PSCC29: Türkiye\n+October 2027\n MAB Meetings\n-MAB38: Online\n-04 March 2026\n-MAB39: Lisbon\n-09 - 10 June 2026\n+MAB41: Online\n+March 2027\n+MAB42: Lisbon\n+02 - 03 June 2027\n MAB40: Online\n-08 September 2026\n+September 2027\n List of Meetings ...",
+      "lines_added": 13,
+      "lines_removed": 9,
+      "added_sample": [
+        "FLAG/RO PERFORMANCE",
+        "Thirteen Maritime Authorities carrying out port state control inspections under the umbrella of a unified memorandum of understanding to eliminate substandard ships; for the Safety of navigation and prevention of pollution at the Mediterranean sea region.",
+        "2025 Annual Report",
+        "Eleven member states of the memorandum have carried out 5,984 inspections on 4,621 individual ships",
+        "and the number of detentions increased by 124% to record 440 detentions in 2025. 68% of the inspections (4,065 inspections) recorded with deficiencies. This annual report highlights the developments and activities of the Med MOU in 2025. Moreover, the",
+        "report also provides port State control statistics and analysis on the results of inspections in 2025.",
+        "PSCC29: Türkiye",
+        "October 2027",
+        "MAB41: Online",
+        "March 2027",
+        "MAB42: Lisbon",
+        "02 - 03 June 2027",
+        "September 2027"
+      ],
+      "removed_sample": [
+        "Eleven Maritime Authorities carrying out port state control inspections under the umbrella of a unified memorandum of understanding to eliminate substandard ships; for the Safety of navigation and prevention of pollution at the Mediterranean sea region.",
+        "2024 Annual Report",
+        "Eleven members states of the memorandum have carried out 5,993 inspections on 4,907 individual ships and the number of detentions increased by 20% to record 196 detentions in 2024. 61% of the inspections (3,661 inspections) recorded with deficiencies, the total number of detainable",
+        "deficiencies recorded was 1,290 deficiencies, 16% of those deficiencies were Ro related .",
+        "MAB38: Online",
+        "04 March 2026",
+        "MAB39: Lisbon",
+        "09 - 10 June 2026",
+        "08 September 2026"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
     "id": "20261219T102510-intertanko-news-desk",
     "source_id": "intertanko-news-desk",
     "source_name": "INTERTANKO – News desk",
