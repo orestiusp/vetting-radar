@@ -1,0 +1,39 @@
+{
+  "id": "20261221T122919-equasis-home",
+  "source_id": "equasis-home",
+  "source_name": "Equasis – home",
+  "owner": "Equasis",
+  "category": "psc",
+  "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+  "detected_at": "2026-12-21T12:29:19+00:00",
+  "previous_hash": "86ac4315cd764f39181a008b00343ed38d9384735f0c571356ae6e458127712c",
+  "new_hash": "a4612e7998fd5f275a7491612ed46f2080667a0e9feb02cdd2d84f87713c124a",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -21,12 +21,9 @@\n LAST DATA UPDATE :\n-Biro Klasifikasi Indonesia\n-Mediterranean MoU\n-Paris MoU\n-Türk Loydu\n+DYNAMARINE\n+OCIMF\n+Bureau Veritas\n American Bureau of Shipping\n-Lloyd's Register\n-Türk Loydu\n-Mediterranean MoU\n-Paris MoU\n-Russian Maritime Register of Shipping\n+Nippon Kaiji Kyokai\n+Steamship Mutual Underwriting Association\n+CDI\n USER ACTIVITY :",
+    "lines_added": 6,
+    "lines_removed": 9,
+    "added_sample": [
+      "DYNAMARINE",
+      "OCIMF",
+      "Bureau Veritas",
+      "Nippon Kaiji Kyokai",
+      "Steamship Mutual Underwriting Association",
+      "CDI"
+    ],
+    "removed_sample": [
+      "Biro Klasifikasi Indonesia",
+      "Mediterranean MoU",
+      "Paris MoU",
+      "Türk Loydu",
+      "Lloyd's Register",
+      "Türk Loydu",
+      "Mediterranean MoU",
+      "Paris MoU",
+      "Russian Maritime Register of Shipping"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

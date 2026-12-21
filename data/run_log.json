@@ -1,13 +1,18 @@
 {
-  "run_at": "2026-12-20T10:36:33+00:00",
+  "run_at": "2026-12-21T12:35:30+00:00",
   "scope": "full",
   "sources_checked": 96,
   "baseline": 0,
-  "unchanged": 86,
+  "unchanged": 81,
   "changed": 1,
-  "error": 9,
+  "error": 14,
   "errors": {
     "ocimf-requesting-a-sire-2-0-inspection": "HTTPError: 403 Client Error: Forbidden for url: https://support.ocimf.org/hc/en-gb/articles/12641420845469-SIRE-Operator-Requesting-a-SIRE-2-0-Inspection",
+    "tokyo-mou-home": "ConnectTimeout: HTTPSConnectionPool(host='www.tokyo-mou.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tokyo-mou.org', port=443) at 0x7f9bec18a360>, 'Conne",
+    "tokyo-mou-detention-list": "ConnectTimeout: HTTPSConnectionPool(host='www.tokyo-mou.org', port=443): Max retries exceeded with url: /inspections-detentions/detention-list/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tokyo-mou.org'",
+    "tokyo-mou-inspections-detentions": "ConnectTimeout: HTTPSConnectionPool(host='www.tokyo-mou.org', port=443): Max retries exceeded with url: /inspections-detentions/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tokyo-mou.org', port=443) at ",
+    "tokyo-mou-annual-report-2025-pdf": "ConnectTimeout: HTTPSConnectionPool(host='www.tokyo-mou.org', port=443): Max retries exceeded with url: /wp/wp-content/uploads/ANN25.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tokyo-mou.org', port=",
+    "tokyo-mou-press-releases": "ConnectTimeout: HTTPSConnectionPool(host='www.tokyo-mou.org', port=443): Max retries exceeded with url: /news/press-releases/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tokyo-mou.org', port=443) at 0x7",
     "uscg-psc-detentions": "HTTPError: 403 Client Error: Forbidden for url: https://www.dco.uscg.mil/Our-Organization/Assistant-Commandant-for-Prevention-Policy-CG-5P/Inspections-Compliance-CG-5PC-/Commercial-Vessel-Compliance/Foreign-Offs",
     "iomou-home": "HTTPError: 403 Client Error: Forbidden for url: https://www.iomou.org/",
     "saudi-aramco-ports-terminals-book-jul-2025-pdf": "ReadTimeout: HTTPSConnectionPool(host='www.aramco.com', port=443): Read timed out. (read timeout=180)",
@@ -18,7 +23,7 @@
     "marathon-petroleum-global-marine": "HTTPError: 403 Client Error: Forbidden for url: https://www.marathonpetroleum.com/Operations/Global-Marine/"
   },
   "changed_ids": [
-    "med-mou-home"
+    "equasis-home"
   ],
   "lesson_candidates": {
     "new": 0,
