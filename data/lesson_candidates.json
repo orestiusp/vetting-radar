@@ -3,48 +3,80 @@
   "feeds": {
     "maib": {
       "initialised": true,
-      "last_checked": "2026-12-21T12:35:30+00:00",
-      "last_ok": "2026-12-21T12:35:30+00:00",
+      "last_checked": "2026-12-22T12:26:11+00:00",
+      "last_ok": "2026-12-22T12:26:11+00:00",
       "last_error": null,
       "items_in_feed": 50
     },
     "sg-tsib": {
       "initialised": true,
-      "last_checked": "2026-12-21T12:35:31+00:00",
-      "last_ok": "2026-12-21T12:35:31+00:00",
+      "last_checked": "2026-12-22T12:26:11+00:00",
+      "last_ok": "2026-12-22T12:26:11+00:00",
       "last_error": null,
       "items_in_feed": 72
     },
     "no-nsia": {
       "initialised": true,
-      "last_checked": "2026-12-21T12:35:32+00:00",
-      "last_ok": "2026-12-21T12:35:32+00:00",
+      "last_checked": "2026-12-22T12:26:12+00:00",
+      "last_ok": "2026-12-22T12:26:12+00:00",
       "last_error": null,
       "items_in_feed": 2
     },
     "ocimf-info": {
       "initialised": true,
-      "last_checked": "2026-12-21T12:35:32+00:00",
-      "last_ok": "2026-12-21T12:35:32+00:00",
+      "last_checked": "2026-12-22T12:26:12+00:00",
+      "last_ok": "2026-12-22T12:26:12+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "swedish-club": {
       "initialised": true,
-      "last_checked": "2026-12-21T12:35:33+00:00",
-      "last_ok": "2026-12-21T12:35:33+00:00",
+      "last_checked": "2026-12-22T12:26:13+00:00",
+      "last_ok": "2026-12-22T12:26:13+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "ukpandi-circulars": {
       "initialised": true,
-      "last_checked": "2026-12-21T12:35:33+00:00",
-      "last_ok": "2026-12-21T12:35:33+00:00",
+      "last_checked": "2026-12-22T12:26:13+00:00",
+      "last_ok": "2026-12-22T12:26:13+00:00",
       "last_error": null,
       "items_in_feed": 10
     }
   },
   "candidates": [
+    {
+      "key": "caba48f287c6a0c1",
+      "feed": "swedish-club",
+      "source_body": "The Swedish Club",
+      "source_type": "pandi",
+      "title": "Protection & Indemnity Insurance 2027/2028",
+      "url": "https://www.swedishclub.com/news/circulars/protection-indemnity-insurance-2027-2028-2/",
+      "published": "Mon, 21 Dec 2026 15:35:23 +0000",
+      "summary_from_feed": "Part 2 Executive summary As part of the International Group of P&#38;I Clubs, The Swedish Club offers a very high limit of P&#38;I cover to ensure that members are adequately protected. This level of cover is necessary to safeguard members and shipowners financially and to ensure protection in the event of worst-case accident scenarios, taking [&#8230;]",
+      "relevance": "unsorted",
+      "found_at": "2026-12-22T12:26:13+00:00",
+      "status": "new",
+      "reviewed": false,
+      "publish": false,
+      "lesson_id": null
+    },
+    {
+      "key": "5cf76d604eca4ee5",
+      "feed": "ukpandi-circulars",
+      "source_body": "UK P&I Club",
+      "source_type": "pandi",
+      "title": "Circular 22/26: IG Pooling and GXL Structure Finalised – 2027/28",
+      "url": "https://www.ukpandi.com/news-and-resources/circulars/article/circular-22/26-ig-pooling-and-gxl-structure-finalised-2027/28/",
+      "published": "Mon, 21 Dec 2026 15:48:00 +0000",
+      "summary_from_feed": "",
+      "relevance": "unsorted",
+      "found_at": "2026-12-22T12:26:13+00:00",
+      "status": "new",
+      "reviewed": false,
+      "publish": false,
+      "lesson_id": null
+    },
     {
       "key": "1c8a9c0402b7936a",
       "feed": "swedish-club",
@@ -2958,5 +2990,5 @@
       "lesson_id": null
     }
   ],
-  "open_new": 24
+  "open_new": 26
 }

@@ -1,5 +1,106 @@
 [
   {
+    "id": "20261222T122007-equasis-home",
+    "source_id": "equasis-home",
+    "source_name": "Equasis – home",
+    "owner": "Equasis",
+    "category": "psc",
+    "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+    "detected_at": "2026-12-22T12:20:07+00:00",
+    "previous_hash": "a4612e7998fd5f275a7491612ed46f2080667a0e9feb02cdd2d84f87713c124a",
+    "new_hash": "a6d7c3d825be89a884ea4384eef47cc1e54f773680dd6cd84ce2e8940c2c1894",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -21,9 +21,12 @@\n LAST DATA UPDATE :\n-DYNAMARINE\n-OCIMF\n-Bureau Veritas\n+MarineTraffic\n+Mediterranean MoU\n+Türk Loydu\n American Bureau of Shipping\n Nippon Kaiji Kyokai\n-Steamship Mutual Underwriting Association\n-CDI\n+Lloyd's Register\n+Mediterranean MoU\n+Mediterranean MoU\n+Mediterranean MoU\n+Paris MoU\n USER ACTIVITY :",
+      "lines_added": 8,
+      "lines_removed": 5,
+      "added_sample": [
+        "MarineTraffic",
+        "Mediterranean MoU",
+        "Türk Loydu",
+        "Lloyd's Register",
+        "Mediterranean MoU",
+        "Mediterranean MoU",
+        "Mediterranean MoU",
+        "Paris MoU"
+      ],
+      "removed_sample": [
+        "DYNAMARINE",
+        "OCIMF",
+        "Bureau Veritas",
+        "Steamship Mutual Underwriting Association",
+        "CDI"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261222T122007-imo-media-centre-press-briefings",
+    "source_id": "imo-media-centre-press-briefings",
+    "source_name": "IMO – Media centre press briefings",
+    "owner": "IMO",
+    "category": "regulation",
+    "url": "https://www.imo.org/en/MediaCentre/PressBriefings/Pages/default.aspx",
+    "detected_at": "2026-12-22T12:20:07+00:00",
+    "previous_hash": "3329b4e885cd208673ad871e20a546e97c8a3a63b79ba34ef732f1c4a97be01a",
+    "new_hash": "454ba1152ad61b6fa3b9fe7547c873b6159a5ea91fede31d7ff98823ad72b9df",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -11,2 +11,5 @@\n with your name, organization, and email address to receive the latest press releases and other information from IMO.\n+21 December 2026\n+IMO addresses threats to shipping and sets next steps for autonomous shipping rules\n+Maritime Safety Committee outlines next steps towards mandatory regulations for autonomous ships, condemns attacks on merchant ships and supports regional efforts to combat piracy.\n 14 December 2026\n@@ -32,4 +35 @@\n Secretary-General urges concrete measures to ensure compliance with international maritime regulations\n-06 November 2026\n-IMO Council urges stronger protection of seafarers amid threats to global shipping\n-Council condemns attacks on merchant shipping in the Red Sea and Black Sea, mourns loss of 25th seafarer since onset of Strait of Hormuz conflict, and renews Secretary-General’s tenure.",
+      "lines_added": 3,
+      "lines_removed": 3,
+      "added_sample": [
+        "21 December 2026",
+        "IMO addresses threats to shipping and sets next steps for autonomous shipping rules",
+        "Maritime Safety Committee outlines next steps towards mandatory regulations for autonomous ships, condemns attacks on merchant ships and supports regional efforts to combat piracy."
+      ],
+      "removed_sample": [
+        "06 November 2026",
+        "IMO Council urges stronger protection of seafarers amid threats to global shipping",
+        "Council condemns attacks on merchant shipping in the Red Sea and Black Sea, mourns loss of 25th seafarer since onset of Strait of Hormuz conflict, and renews Secretary-General’s tenure."
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261222T122003-cdi-marine-news",
+    "source_id": "cdi-marine-news",
+    "source_name": "CDI – Marine news",
+    "owner": "CDI",
+    "category": "cdi",
+    "url": "https://www.cdim.org/psp/cdim.wp_news",
+    "detected_at": "2026-12-22T12:20:03+00:00",
+    "previous_hash": "c49d0e6a25cb0461d4c64fcafb2b0bd5afb64b4633c25f93948ec71334111293",
+    "new_hash": "16a7353e6370f7179ec6b9de3dfec2b9df5c4953622e357c0b7a99ce012c3d89",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -83,2 +83,13 @@\n CDI\n+22 December 2026\n+New CDI-T report for terminal “CSA Terminal Sdn Bhd”\n+A new report is uploaded in the\n+CDI-Terminals\n+database for:\n+• Terminal:\n+CSA Terminal Sdn Bhd\n+• Country:\n+Malaysia\n+• Inspection date:\n+3rd December 2026\n 16 December 2026",
+      "lines_added": 11,
+      "lines_removed": 0,
+      "added_sample": [
+        "22 December 2026",
+        "New CDI-T report for terminal “CSA Terminal Sdn Bhd”",
+        "A new report is uploaded in the",
+        "CDI-Terminals",
+        "database for:",
+        "• Terminal:",
+        "CSA Terminal Sdn Bhd",
+        "• Country:",
+        "Malaysia",
+        "• Inspection date:",
+        "3rd December 2026"
+      ],
+      "removed_sample": []
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
     "id": "20261221T122919-equasis-home",
     "source_id": "equasis-home",
     "source_name": "Equasis – home",
