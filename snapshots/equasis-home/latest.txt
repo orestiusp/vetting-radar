@@ -6,6 +6,19 @@ Equasis is a tool aimed at reducing substandard shipping
 - Its services are free of any charge
 - You only need to register as a user
 More news
+1
+2
+News
+2026-12-23
+The
+World Fleet Report 2025
+is now available, and the
+Equasis Dashboards
+have been updated with the latest data. Explore both under the
+Statistics
+section.
+The Equasis team wishes all our users
+happy holidays and all the best for 2027!
 News
 2026-12-02
 47th Editorial Board meeting on the 5th November 2026
@@ -19,16 +32,16 @@ Please Login first
 First time visiting ?
 You need to register in order to use ship and company search.
 LAST DATA UPDATE :
-MarineTraffic
 Mediterranean MoU
 Türk Loydu
+Indian Ocean MoU
+Biro Klasifikasi Indonesia
 American Bureau of Shipping
 Nippon Kaiji Kyokai
 Lloyd's Register
-Mediterranean MoU
-Mediterranean MoU
-Mediterranean MoU
-Paris MoU
+Polish Register of Shipping
+IHS Maritime
+MarineTraffic
 USER ACTIVITY :
 Cluster Maps
 Equasis's contributors

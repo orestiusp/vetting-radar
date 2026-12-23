@@ -1,0 +1,44 @@
+{
+  "id": "20261223T115634-equasis-home",
+  "source_id": "equasis-home",
+  "source_name": "Equasis – home",
+  "owner": "Equasis",
+  "category": "psc",
+  "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+  "detected_at": "2026-12-23T11:56:34+00:00",
+  "previous_hash": "a6d7c3d825be89a884ea4384eef47cc1e54f773680dd6cd84ce2e8940c2c1894",
+  "new_hash": "980a4fea04daeaa525fc331d73781185f597db1c1220b2ec6e1a5c4bca80206a",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -8,2 +8,15 @@\n More news\n+1\n+2\n+News\n+2026-12-23\n+The\n+World Fleet Report 2025\n+is now available, and the\n+Equasis Dashboards\n+have been updated with the latest data. Explore both under the\n+Statistics\n+section.\n+The Equasis team wishes all our users\n+happy holidays and all the best for 2027!\n News\n@@ -21,5 +34,6 @@\n LAST DATA UPDATE :\n-MarineTraffic\n Mediterranean MoU\n Türk Loydu\n+Indian Ocean MoU\n+Biro Klasifikasi Indonesia\n American Bureau of Shipping\n@@ -27,6 +41,5 @@\n Lloyd's Register\n-Mediterranean MoU\n-Mediterranean MoU\n-Mediterranean MoU\n-Paris MoU\n+Polish Register of Shipping\n+IHS Maritime\n+MarineTraffic\n USER ACTIVITY :",
+    "lines_added": 18,
+    "lines_removed": 5,
+    "added_sample": [
+      "1",
+      "2",
+      "News",
+      "2026-12-23",
+      "The",
+      "World Fleet Report 2025",
+      "is now available, and the",
+      "Equasis Dashboards",
+      "have been updated with the latest data. Explore both under the",
+      "Statistics",
+      "section.",
+      "The Equasis team wishes all our users",
+      "happy holidays and all the best for 2027!",
+      "Indian Ocean MoU",
+      "Biro Klasifikasi Indonesia"
+    ],
+    "removed_sample": [
+      "MarineTraffic",
+      "Mediterranean MoU",
+      "Mediterranean MoU",
+      "Mediterranean MoU",
+      "Paris MoU"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

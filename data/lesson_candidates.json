@@ -3,48 +3,64 @@
   "feeds": {
     "maib": {
       "initialised": true,
-      "last_checked": "2026-12-22T12:26:11+00:00",
-      "last_ok": "2026-12-22T12:26:11+00:00",
+      "last_checked": "2026-12-23T12:03:19+00:00",
+      "last_ok": "2026-12-23T12:03:19+00:00",
       "last_error": null,
       "items_in_feed": 50
     },
     "sg-tsib": {
       "initialised": true,
-      "last_checked": "2026-12-22T12:26:11+00:00",
-      "last_ok": "2026-12-22T12:26:11+00:00",
+      "last_checked": "2026-12-23T12:03:20+00:00",
+      "last_ok": "2026-12-23T12:03:20+00:00",
       "last_error": null,
       "items_in_feed": 72
     },
     "no-nsia": {
       "initialised": true,
-      "last_checked": "2026-12-22T12:26:12+00:00",
-      "last_ok": "2026-12-22T12:26:12+00:00",
+      "last_checked": "2026-12-23T12:03:20+00:00",
+      "last_ok": "2026-12-23T12:03:20+00:00",
       "last_error": null,
       "items_in_feed": 2
     },
     "ocimf-info": {
       "initialised": true,
-      "last_checked": "2026-12-22T12:26:12+00:00",
-      "last_ok": "2026-12-22T12:26:12+00:00",
+      "last_checked": "2026-12-23T12:03:20+00:00",
+      "last_ok": "2026-12-23T12:03:20+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "swedish-club": {
       "initialised": true,
-      "last_checked": "2026-12-22T12:26:13+00:00",
-      "last_ok": "2026-12-22T12:26:13+00:00",
+      "last_checked": "2026-12-23T12:03:21+00:00",
+      "last_ok": "2026-12-23T12:03:21+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "ukpandi-circulars": {
       "initialised": true,
-      "last_checked": "2026-12-22T12:26:13+00:00",
-      "last_ok": "2026-12-22T12:26:13+00:00",
+      "last_checked": "2026-12-23T12:03:21+00:00",
+      "last_ok": "2026-12-23T12:03:21+00:00",
       "last_error": null,
       "items_in_feed": 10
     }
   },
   "candidates": [
+    {
+      "key": "ed9d639066640383",
+      "feed": "swedish-club",
+      "source_body": "The Swedish Club",
+      "source_type": "pandi",
+      "title": "War Risk Insurance Terms for 2027",
+      "url": "https://www.swedishclub.com/news/circulars/war-risk-insurance-terms-for-2027/",
+      "published": "Tue, 22 Dec 2026 14:25:59 +0000",
+      "summary_from_feed": "The maritime security environment deteriorated significantly during 2026, a escalating conflicts and heightened regional tensions increased the risks facing international shipping. Russia’s war against Ukraine continued to pose significant risks to shipping in the Black Sea, while the dramatic escalation of hostilities in the Strait of Hormuz and adjacent areas, together with continuing security t",
+      "relevance": "unsorted",
+      "found_at": "2026-12-23T12:03:21+00:00",
+      "status": "new",
+      "reviewed": false,
+      "publish": false,
+      "lesson_id": null
+    },
     {
       "key": "caba48f287c6a0c1",
       "feed": "swedish-club",
@@ -2990,5 +3006,5 @@
       "lesson_id": null
     }
   ],
-  "open_new": 26
+  "open_new": 27
 }
