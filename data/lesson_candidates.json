@@ -3,48 +3,64 @@
   "feeds": {
     "maib": {
       "initialised": true,
-      "last_checked": "2026-12-23T12:03:19+00:00",
-      "last_ok": "2026-12-23T12:03:19+00:00",
+      "last_checked": "2026-12-24T12:06:42+00:00",
+      "last_ok": "2026-12-24T12:06:42+00:00",
       "last_error": null,
       "items_in_feed": 50
     },
     "sg-tsib": {
       "initialised": true,
-      "last_checked": "2026-12-23T12:03:20+00:00",
-      "last_ok": "2026-12-23T12:03:20+00:00",
+      "last_checked": "2026-12-24T12:06:43+00:00",
+      "last_ok": "2026-12-24T12:06:43+00:00",
       "last_error": null,
       "items_in_feed": 72
     },
     "no-nsia": {
       "initialised": true,
-      "last_checked": "2026-12-23T12:03:20+00:00",
-      "last_ok": "2026-12-23T12:03:20+00:00",
+      "last_checked": "2026-12-24T12:06:44+00:00",
+      "last_ok": "2026-12-24T12:06:44+00:00",
       "last_error": null,
       "items_in_feed": 2
     },
     "ocimf-info": {
       "initialised": true,
-      "last_checked": "2026-12-23T12:03:20+00:00",
-      "last_ok": "2026-12-23T12:03:20+00:00",
+      "last_checked": "2026-12-24T12:06:44+00:00",
+      "last_ok": "2026-12-24T12:06:44+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "swedish-club": {
       "initialised": true,
-      "last_checked": "2026-12-23T12:03:21+00:00",
-      "last_ok": "2026-12-23T12:03:21+00:00",
+      "last_checked": "2026-12-24T12:06:45+00:00",
+      "last_ok": "2026-12-24T12:06:45+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "ukpandi-circulars": {
       "initialised": true,
-      "last_checked": "2026-12-23T12:03:21+00:00",
-      "last_ok": "2026-12-23T12:03:21+00:00",
+      "last_checked": "2026-12-24T12:06:45+00:00",
+      "last_ok": "2026-12-24T12:06:45+00:00",
       "last_error": null,
       "items_in_feed": 10
     }
   },
   "candidates": [
+    {
+      "key": "bc6d0ebc70d0f852",
+      "feed": "ukpandi-circulars",
+      "source_body": "UK P&I Club",
+      "source_type": "pandi",
+      "title": "Circular 23/26: Notice of Special General Meeting on 19th January 2027",
+      "url": "https://www.ukpandi.com/news-and-resources/circulars/article/circular-23/26-notice-of-special-general-meeting-on-19th-january-2027/",
+      "published": "Wed, 23 Dec 2026 08:20:00 +0000",
+      "summary_from_feed": "",
+      "relevance": "unsorted",
+      "found_at": "2026-12-24T12:06:45+00:00",
+      "status": "new",
+      "reviewed": false,
+      "publish": false,
+      "lesson_id": null
+    },
     {
       "key": "ed9d639066640383",
       "feed": "swedish-club",
@@ -3006,5 +3022,5 @@
       "lesson_id": null
     }
   ],
-  "open_new": 27
+  "open_new": 28
 }

@@ -1,0 +1,34 @@
+{
+  "id": "20261224T120038-equasis-home",
+  "source_id": "equasis-home",
+  "source_name": "Equasis – home",
+  "owner": "Equasis",
+  "category": "psc",
+  "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+  "detected_at": "2026-12-24T12:00:38+00:00",
+  "previous_hash": "980a4fea04daeaa525fc331d73781185f597db1c1220b2ec6e1a5c4bca80206a",
+  "new_hash": "51c1640ac882f82abb2b11e8856c1dfcb85313e63243efb8298ceabd88890c30",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -36,4 +36,3 @@\n Türk Loydu\n-Indian Ocean MoU\n-Biro Klasifikasi Indonesia\n+Russian Maritime Register of Shipping\n American Bureau of Shipping\n@@ -41,5 +40,6 @@\n Lloyd's Register\n-Polish Register of Shipping\n-IHS Maritime\n-MarineTraffic\n+Mediterranean MoU\n+Türk Loydu\n+Indian Ocean MoU\n+Biro Klasifikasi Indonesia\n USER ACTIVITY :",
+    "lines_added": 5,
+    "lines_removed": 5,
+    "added_sample": [
+      "Russian Maritime Register of Shipping",
+      "Mediterranean MoU",
+      "Türk Loydu",
+      "Indian Ocean MoU",
+      "Biro Klasifikasi Indonesia"
+    ],
+    "removed_sample": [
+      "Indian Ocean MoU",
+      "Biro Klasifikasi Indonesia",
+      "Polish Register of Shipping",
+      "IHS Maritime",
+      "MarineTraffic"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

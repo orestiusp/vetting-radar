@@ -34,14 +34,14 @@ You need to register in order to use ship and company search.
 LAST DATA UPDATE :
 Mediterranean MoU
 Türk Loydu
-Indian Ocean MoU
-Biro Klasifikasi Indonesia
+Russian Maritime Register of Shipping
 American Bureau of Shipping
 Nippon Kaiji Kyokai
 Lloyd's Register
-Polish Register of Shipping
-IHS Maritime
-MarineTraffic
+Mediterranean MoU
+Türk Loydu
+Indian Ocean MoU
+Biro Klasifikasi Indonesia
 USER ACTIVITY :
 Cluster Maps
 Equasis's contributors
