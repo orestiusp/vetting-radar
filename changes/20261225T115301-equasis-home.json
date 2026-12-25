@@ -1,0 +1,32 @@
+{
+  "id": "20261225T115301-equasis-home",
+  "source_id": "equasis-home",
+  "source_name": "Equasis – home",
+  "owner": "Equasis",
+  "category": "psc",
+  "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+  "detected_at": "2026-12-25T11:53:01+00:00",
+  "previous_hash": "51c1640ac882f82abb2b11e8856c1dfcb85313e63243efb8298ceabd88890c30",
+  "new_hash": "93ac7dfc4b0d27750c07e2120f5bcfeb2f8c827c7ad2ebafa5e8724f1a5e2375",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -34,2 +34,5 @@\n LAST DATA UPDATE :\n+Black Sea MoU\n+CDI\n+Paris MoU\n Mediterranean MoU\n@@ -39,7 +42,2 @@\n Nippon Kaiji Kyokai\n-Lloyd's Register\n-Mediterranean MoU\n-Türk Loydu\n-Indian Ocean MoU\n-Biro Klasifikasi Indonesia\n USER ACTIVITY :",
+    "lines_added": 3,
+    "lines_removed": 5,
+    "added_sample": [
+      "Black Sea MoU",
+      "CDI",
+      "Paris MoU"
+    ],
+    "removed_sample": [
+      "Lloyd's Register",
+      "Mediterranean MoU",
+      "Türk Loydu",
+      "Indian Ocean MoU",
+      "Biro Klasifikasi Indonesia"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

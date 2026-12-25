@@ -1,5 +1,105 @@
 [
   {
+    "id": "20261225T115301-equasis-home",
+    "source_id": "equasis-home",
+    "source_name": "Equasis – home",
+    "owner": "Equasis",
+    "category": "psc",
+    "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+    "detected_at": "2026-12-25T11:53:01+00:00",
+    "previous_hash": "51c1640ac882f82abb2b11e8856c1dfcb85313e63243efb8298ceabd88890c30",
+    "new_hash": "93ac7dfc4b0d27750c07e2120f5bcfeb2f8c827c7ad2ebafa5e8724f1a5e2375",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -34,2 +34,5 @@\n LAST DATA UPDATE :\n+Black Sea MoU\n+CDI\n+Paris MoU\n Mediterranean MoU\n@@ -39,7 +42,2 @@\n Nippon Kaiji Kyokai\n-Lloyd's Register\n-Mediterranean MoU\n-Türk Loydu\n-Indian Ocean MoU\n-Biro Klasifikasi Indonesia\n USER ACTIVITY :",
+      "lines_added": 3,
+      "lines_removed": 5,
+      "added_sample": [
+        "Black Sea MoU",
+        "CDI",
+        "Paris MoU"
+      ],
+      "removed_sample": [
+        "Lloyd's Register",
+        "Mediterranean MoU",
+        "Türk Loydu",
+        "Indian Ocean MoU",
+        "Biro Klasifikasi Indonesia"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261225T115258-emsa-current-detentions",
+    "source_id": "emsa-current-detentions",
+    "source_name": "EMSA THETIS – current detentions",
+    "owner": "EMSA",
+    "category": "psc",
+    "url": "https://portal.emsa.europa.eu/web/thetis/current-detentions",
+    "detected_at": "2026-12-25T11:52:58+00:00",
+    "previous_hash": "1601f2af354aaabf60c30bfcdbc89a2fe3ac0c499a403fc9f250df2a50e2a7f5",
+    "new_hash": "377cf44be866bd4b078f0b09a8f7ce4d77678aaa291ab62f3ab14d4f5cee8832",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -1,3 +1,7 @@\n-Paris MoU and EMSA assume no liability or responsibility for any errors or omissions resulting from (or pursuant to) errors or omissions in data submitted to or retrieved from the system.\n-No part of the information contained in this website may be stored in a retrieval system, or transmitted in any form, or by any means without prior authorisation in writing from the owners of the data.\n-Particulars of the ship as per first visit date of inspection\n+EMSA\n+Maritime Applications\n+Username\n+Password\n+Lost Password\n+EMSA © 2023\n+Personal data protection clause",
+      "lines_added": 7,
+      "lines_removed": 3,
+      "added_sample": [
+        "EMSA",
+        "Maritime Applications",
+        "Username",
+        "Password",
+        "Lost Password",
+        "EMSA © 2023",
+        "Personal data protection clause"
+      ],
+      "removed_sample": [
+        "Paris MoU and EMSA assume no liability or responsibility for any errors or omissions resulting from (or pursuant to) errors or omissions in data submitted to or retrieved from the system.",
+        "No part of the information contained in this website may be stored in a retrieval system, or transmitted in any form, or by any means without prior authorisation in writing from the owners of the data.",
+        "Particulars of the ship as per first visit date of inspection"
+      ]
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
+    "id": "20261225T115256-cdi-marine-news",
+    "source_id": "cdi-marine-news",
+    "source_name": "CDI – Marine news",
+    "owner": "CDI",
+    "category": "cdi",
+    "url": "https://www.cdim.org/psp/cdim.wp_news",
+    "detected_at": "2026-12-25T11:52:56+00:00",
+    "previous_hash": "16a7353e6370f7179ec6b9de3dfec2b9df5c4953622e357c0b7a99ce012c3d89",
+    "new_hash": "e4c50c983416a2238d7164a666f3a7d5d0e4fe96031b54baa8c89b8002ccc1dd",
+    "diff": {
+      "unified_diff": "--- previous\n+++ current\n@@ -83,2 +83,13 @@\n CDI\n+25 December 2026\n+New CDI-T report for terminal “Hyundai Oil Terminal Ulsan”\n+A new report is uploaded in the\n+CDI-Terminals\n+database for:\n+• Terminal:\n+Hyundai Oil Terminal Ulsan\n+• Country:\n+South Korea\n+• Inspection date:\n+4th December 2026\n 22 December 2026",
+      "lines_added": 11,
+      "lines_removed": 0,
+      "added_sample": [
+        "25 December 2026",
+        "New CDI-T report for terminal “Hyundai Oil Terminal Ulsan”",
+        "A new report is uploaded in the",
+        "CDI-Terminals",
+        "database for:",
+        "• Terminal:",
+        "Hyundai Oil Terminal Ulsan",
+        "• Country:",
+        "South Korea",
+        "• Inspection date:",
+        "4th December 2026"
+      ],
+      "removed_sample": []
+    },
+    "summary": null,
+    "significance": null,
+    "reviewed": false,
+    "publish": false
+  },
+  {
     "id": "20261224T120042-siot-trieste-terminal-information-2026-pdf",
     "source_id": "siot-trieste-terminal-information-2026-pdf",
     "source_name": "SIOT Trieste – Terminal Information & Port Regulations 2026 (PDF)",

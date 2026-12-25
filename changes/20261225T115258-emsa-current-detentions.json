@@ -1,0 +1,34 @@
+{
+  "id": "20261225T115258-emsa-current-detentions",
+  "source_id": "emsa-current-detentions",
+  "source_name": "EMSA THETIS – current detentions",
+  "owner": "EMSA",
+  "category": "psc",
+  "url": "https://portal.emsa.europa.eu/web/thetis/current-detentions",
+  "detected_at": "2026-12-25T11:52:58+00:00",
+  "previous_hash": "1601f2af354aaabf60c30bfcdbc89a2fe3ac0c499a403fc9f250df2a50e2a7f5",
+  "new_hash": "377cf44be866bd4b078f0b09a8f7ce4d77678aaa291ab62f3ab14d4f5cee8832",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -1,3 +1,7 @@\n-Paris MoU and EMSA assume no liability or responsibility for any errors or omissions resulting from (or pursuant to) errors or omissions in data submitted to or retrieved from the system.\n-No part of the information contained in this website may be stored in a retrieval system, or transmitted in any form, or by any means without prior authorisation in writing from the owners of the data.\n-Particulars of the ship as per first visit date of inspection\n+EMSA\n+Maritime Applications\n+Username\n+Password\n+Lost Password\n+EMSA © 2023\n+Personal data protection clause",
+    "lines_added": 7,
+    "lines_removed": 3,
+    "added_sample": [
+      "EMSA",
+      "Maritime Applications",
+      "Username",
+      "Password",
+      "Lost Password",
+      "EMSA © 2023",
+      "Personal data protection clause"
+    ],
+    "removed_sample": [
+      "Paris MoU and EMSA assume no liability or responsibility for any errors or omissions resulting from (or pursuant to) errors or omissions in data submitted to or retrieved from the system.",
+      "No part of the information contained in this website may be stored in a retrieval system, or transmitted in any form, or by any means without prior authorisation in writing from the owners of the data.",
+      "Particulars of the ship as per first visit date of inspection"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}
