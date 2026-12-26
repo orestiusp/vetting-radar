@@ -1,0 +1,40 @@
+{
+  "id": "20261226T112240-tokyo-mou-inspections-detentions",
+  "source_id": "tokyo-mou-inspections-detentions",
+  "source_name": "Tokyo MOU – Inspections & detentions",
+  "owner": "Tokyo MOU",
+  "category": "psc",
+  "url": "https://www.tokyo-mou.org/inspections-detentions/",
+  "detected_at": "2026-12-26T11:22:40+00:00",
+  "previous_hash": "facaef403f65a1d633020292e89a36de6805db6d27c0f78a9bfecfc665581e1f",
+  "new_hash": "13d1b0306b2c365777f1baa84f6b6cb249c2b958d8c26812a3efbc64a9524575",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -5,24 +5,24 @@\n Answers to commonly asked questions about port State control procedures\n-Group link\n+FAQ\n PSC Database\n Search and view results of inspections conducted by Tokyo MOU member Authorities\n-Group link\n+PSC Database\n New Inspection Regime\n Risk-based approach to ship inspections with ship risk profile calculation\n-Group link\n+New Inspection Regime\n Detention List\n Real-time information on vessels detained by Tokyo MOU member Authorities\n-Group link\n+Detention List\n Under-performing Ships\n List of vessels detained three or more times in the last 12 months\n-Group link\n+Under-performing Ships\n Detention Appeals & Reviews\n Comprehensive information on detention procedures, appeals, and case reviews\n-Group link\n+Detention Appeals & Reviews\n Criteria for RO Responsibility\n Criteria for attribution of Recognized Organization responsibility in detentions\n-Group link\n+Criteria for RO Responsibility\n Deficiency Codes\n Reference guide for standardized deficiency codes used in port State control inspections\n-Group link\n+Deficiency Codes\n Related Pages",
+    "lines_added": 8,
+    "lines_removed": 8,
+    "added_sample": [
+      "FAQ",
+      "PSC Database",
+      "New Inspection Regime",
+      "Detention List",
+      "Under-performing Ships",
+      "Detention Appeals & Reviews",
+      "Criteria for RO Responsibility",
+      "Deficiency Codes"
+    ],
+    "removed_sample": [
+      "Group link",
+      "Group link",
+      "Group link",
+      "Group link",
+      "Group link",
+      "Group link",
+      "Group link",
+      "Group link"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

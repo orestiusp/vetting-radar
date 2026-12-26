@@ -1,0 +1,30 @@
+{
+  "id": "20261226T112240-tokyo-mou-home",
+  "source_id": "tokyo-mou-home",
+  "source_name": "Tokyo MOU – home",
+  "owner": "Tokyo MOU",
+  "category": "psc",
+  "url": "https://www.tokyo-mou.org/",
+  "detected_at": "2026-12-26T11:22:40+00:00",
+  "previous_hash": "71ca8171f4a1ea12d0ba0ad1c56574ebd056972a2ed0fc3e753a3a687922a8e4",
+  "new_hash": "1dcd9a5653ed1fdf3a7c4abaab46f7089657c669db7aa0559ef04f4c9a852e94",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -21,3 +21,3 @@\n Latest outcomes on Port State Control Committee meetings\n-Group link\n+Tokyo MOU Port State Control Committee held the 35th Meeting in Incheon, Republic of Korea\n Annual Report\n@@ -30,6 +30,6 @@\n Latest list on under-performing ships\n-Group link\n+Under-performing Ships\n Performance Lists\n Current lists of flags and ROs and the latest lists of high performance and under-performing companies\n-Group link\n+Performance Lists\n Quick Links",
+    "lines_added": 3,
+    "lines_removed": 3,
+    "added_sample": [
+      "Tokyo MOU Port State Control Committee held the 35th Meeting in Incheon, Republic of Korea",
+      "Under-performing Ships",
+      "Performance Lists"
+    ],
+    "removed_sample": [
+      "Group link",
+      "Group link",
+      "Group link"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}
