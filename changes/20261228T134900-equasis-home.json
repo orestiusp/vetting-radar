@@ -1,0 +1,35 @@
+{
+  "id": "20261228T134900-equasis-home",
+  "source_id": "equasis-home",
+  "source_name": "Equasis – home",
+  "owner": "Equasis",
+  "category": "psc",
+  "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+  "detected_at": "2026-12-28T13:49:00+00:00",
+  "previous_hash": "93ac7dfc4b0d27750c07e2120f5bcfeb2f8c827c7ad2ebafa5e8724f1a5e2375",
+  "new_hash": "8c8f82a45e100cd3998cfbe7e5c63ee8c2538db53dc9bb628bdee9f54098dccf",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -34,10 +34,7 @@\n LAST DATA UPDATE :\n-Black Sea MoU\n-CDI\n-Paris MoU\n-Mediterranean MoU\n+VesselTracker\n+Det Norske Veritas\n+Assuranceforeningen Skuld - Norway\n+Caribbean MoU\n Türk Loydu\n-Russian Maritime Register of Shipping\n-American Bureau of Shipping\n-Nippon Kaiji Kyokai\n USER ACTIVITY :",
+    "lines_added": 4,
+    "lines_removed": 7,
+    "added_sample": [
+      "VesselTracker",
+      "Det Norske Veritas",
+      "Assuranceforeningen Skuld - Norway",
+      "Caribbean MoU"
+    ],
+    "removed_sample": [
+      "Black Sea MoU",
+      "CDI",
+      "Paris MoU",
+      "Mediterranean MoU",
+      "Russian Maritime Register of Shipping",
+      "American Bureau of Shipping",
+      "Nippon Kaiji Kyokai"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

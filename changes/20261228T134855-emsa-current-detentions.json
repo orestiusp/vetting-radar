@@ -1,0 +1,39 @@
+{
+  "id": "20261228T134855-emsa-current-detentions",
+  "source_id": "emsa-current-detentions",
+  "source_name": "EMSA THETIS – current detentions",
+  "owner": "EMSA",
+  "category": "psc",
+  "url": "https://portal.emsa.europa.eu/web/thetis/current-detentions",
+  "detected_at": "2026-12-28T13:48:55+00:00",
+  "previous_hash": "6d453e841bd056dd05ac6b4e126100aa5a1d93a9063292230e52b11e13de7b59",
+  "new_hash": "377cf44be866bd4b078f0b09a8f7ce4d77678aaa291ab62f3ab14d4f5cee8832",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -1,8 +1,7 @@\n-EMSA PORTAL.\n-EMSA Portal\n-Maintenance page\n-Dear user,\n-EMSA Portal is under maintenance and for this reason\n-cannot be accessed.\n-Sorry for the inconvenience.\n-Emsa IT Team\n+EMSA\n+Maritime Applications\n+Username\n+Password\n+Lost Password\n+EMSA © 2023\n+Personal data protection clause",
+    "lines_added": 7,
+    "lines_removed": 8,
+    "added_sample": [
+      "EMSA",
+      "Maritime Applications",
+      "Username",
+      "Password",
+      "Lost Password",
+      "EMSA © 2023",
+      "Personal data protection clause"
+    ],
+    "removed_sample": [
+      "EMSA PORTAL.",
+      "EMSA Portal",
+      "Maintenance page",
+      "Dear user,",
+      "EMSA Portal is under maintenance and for this reason",
+      "cannot be accessed.",
+      "Sorry for the inconvenience.",
+      "Emsa IT Team"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

@@ -32,14 +32,11 @@ Please Login first
 First time visiting ?
 You need to register in order to use ship and company search.
 LAST DATA UPDATE :
-Black Sea MoU
-CDI
-Paris MoU
-Mediterranean MoU
+VesselTracker
+Det Norske Veritas
+Assuranceforeningen Skuld - Norway
+Caribbean MoU
 Türk Loydu
-Russian Maritime Register of Shipping
-American Bureau of Shipping
-Nippon Kaiji Kyokai
 USER ACTIVITY :
 Cluster Maps
 Equasis's contributors
