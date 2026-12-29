@@ -1,0 +1,46 @@
+{
+  "id": "20261229T131313-med-mou-home",
+  "source_id": "med-mou-home",
+  "source_name": "Mediterranean MOU – home",
+  "owner": "Med MoU",
+  "category": "psc",
+  "url": "https://www.medmou.org/",
+  "detected_at": "2026-12-29T13:13:13+00:00",
+  "previous_hash": "13fffa0972685ed55b42c4145f7505a226f3f0ff7b22cbd305d48523d1c7b9e9",
+  "new_hash": "e63b4263e2b1646eec9f3e8ad2aaa35a445ea1230a7f6b1b2de356b207785677",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -97,2 +97,6 @@\n Recent activities & trainings\n+PSCO On-board Training on Drills – Albania, 19-21 Jan. 2027 (scheduled) – in cooperation between the Med MoU Secretariat, EMSA and Albania\n+PSCC28 Zagreb, Croatia (20-22 October 2026)\n+Seminar on Cargo Securing – Limassol, Cyprus, 15-16 July 2026\n+MAB39, Lisbon, Portugal - EMSA Premises (09-10 June 2026)\n Specialized Blended Training, delivered by EMSA, on MARPOL Annex VI - Istanbul, TÜRKIYE, 09-11 Dec. 2025\n@@ -100,2 +104,3 @@\n MAB37 Online (16 September 2025)\n+Training on the Maritime Labour Convention, 2006 (MLC) – Alexandria, EGYPT, 14-18 July 2025\n MAB36 Portugal (18-19 June 2025)\n@@ -109,3 +114,3 @@\n PSCC24 Limassol Cyprus (10-12 October 2022)\n-More than 25 Years for the Med MoU on PSC, inspected 80000+ Ships\n+For more than 28 years, the Med MoU on Port State Control has conducted over 120,000 inspections.\n Extensive efforts have been made by the member maritime authorities to provide the necessary resources, especially the qualified and experienced human resources (PSCOs), which have combined and harmonized for the safety of navigation and prevention of pollution at the Mediterranean sea region.\n@@ -113,2 +118,5 @@\n Latest news\n+New Ship Risk Profile and Revised Manual in force\n+Effective 1 January 2027\n+From 1 January 2027 the Med MoU applies the same ship risk profile as the Paris MoU, together with the completely revised Med MoU Manual and the automatic dissemination of port calls in THETIS-Med - major steps in the harmonization of PSC procedures in the Mediterranean. The refusal of access of substandard ships based on multiple detentions within a specified period applies as of 1 January 2027, with the number of detentions counted from that date.\n Enhanced Power BI Tool with Full 2025 Port State Control Statistics\n@@ -172,13 +180,7 @@\n The Memorandum\n-60\n-+\n+0\n Sea Ports\n-100\n-k\n+0\n Inspections\n-80\n-k\n-ships\n-8\n-k\n+0\n Detentions",
+    "lines_added": 12,
+    "lines_removed": 10,
+    "added_sample": [
+      "PSCO On-board Training on Drills – Albania, 19-21 Jan. 2027 (scheduled) – in cooperation between the Med MoU Secretariat, EMSA and Albania",
+      "PSCC28 Zagreb, Croatia (20-22 October 2026)",
+      "Seminar on Cargo Securing – Limassol, Cyprus, 15-16 July 2026",
+      "MAB39, Lisbon, Portugal - EMSA Premises (09-10 June 2026)",
+      "Training on the Maritime Labour Convention, 2006 (MLC) – Alexandria, EGYPT, 14-18 July 2025",
+      "For more than 28 years, the Med MoU on Port State Control has conducted over 120,000 inspections.",
+      "New Ship Risk Profile and Revised Manual in force",
+      "Effective 1 January 2027",
+      "From 1 January 2027 the Med MoU applies the same ship risk profile as the Paris MoU, together with the completely revised Med MoU Manual and the automatic dissemination of port calls in THETIS-Med - major steps in the harmonization of PSC procedures in the Mediterranean. The refusal of access of substandard ships based on multiple detentions within a specified period applies as of 1 January 2027, with the number of detentions counted from that date.",
+      "0",
+      "0",
+      "0"
+    ],
+    "removed_sample": [
+      "More than 25 Years for the Med MoU on PSC, inspected 80000+ Ships",
+      "60",
+      "+",
+      "100",
+      "k",
+      "80",
+      "k",
+      "ships",
+      "8",
+      "k"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

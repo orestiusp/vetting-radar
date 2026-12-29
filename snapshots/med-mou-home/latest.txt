@@ -95,9 +95,14 @@ Vice Chairman
 Mr. Mladen Mandic
 Know More ...
 Recent activities & trainings
+PSCO On-board Training on Drills – Albania, 19-21 Jan. 2027 (scheduled) – in cooperation between the Med MoU Secretariat, EMSA and Albania
+PSCC28 Zagreb, Croatia (20-22 October 2026)
+Seminar on Cargo Securing – Limassol, Cyprus, 15-16 July 2026
+MAB39, Lisbon, Portugal - EMSA Premises (09-10 June 2026)
 Specialized Blended Training, delivered by EMSA, on MARPOL Annex VI - Istanbul, TÜRKIYE, 09-11 Dec. 2025
 PSCC27 Malta (21-23 October 2025)
 MAB37 Online (16 September 2025)
+Training on the Maritime Labour Convention, 2006 (MLC) – Alexandria, EGYPT, 14-18 July 2025
 MAB36 Portugal (18-19 June 2025)
 MAB35 Online (26 March 2025)
 First Specialized Training on Ballast Water Management Inspection - Istanbul, Türkiye, 10-12 Dec. 2024
@@ -107,10 +112,13 @@ MAB33 Malta (03-04 July 2024)
 MAB32 Online (13 March 2024)
 PSCC25 Alexandria Egypt (17-19 October 2023)
 PSCC24 Limassol Cyprus (10-12 October 2022)
-More than 25 Years for the Med MoU on PSC, inspected 80000+ Ships
+For more than 28 years, the Med MoU on Port State Control has conducted over 120,000 inspections.
 Extensive efforts have been made by the member maritime authorities to provide the necessary resources, especially the qualified and experienced human resources (PSCOs), which have combined and harmonized for the safety of navigation and prevention of pollution at the Mediterranean sea region.
 Know our Member States
 Latest news
+New Ship Risk Profile and Revised Manual in force
+Effective 1 January 2027
+From 1 January 2027 the Med MoU applies the same ship risk profile as the Paris MoU, together with the completely revised Med MoU Manual and the automatic dissemination of port calls in THETIS-Med - major steps in the harmonization of PSC procedures in the Mediterranean. The refusal of access of substandard ships based on multiple detentions within a specified period applies as of 1 January 2027, with the number of detentions counted from that date.
 Enhanced Power BI Tool with Full 2025 Port State Control Statistics
 16 April 2026
 The Mediterranean Memorandum of Understanding on Port State
@@ -170,17 +178,11 @@ Codes for Action Taken
 Deficiency Codes
 Port State Control
 The Memorandum
-60
-+
+0
 Sea Ports
-100
-k
+0
 Inspections
-80
-k
-ships
-8
-k
+0
 Detentions
 Port State Control (PSC) is the inspection of foreign ships in national ports to verify that the condition of the ship and its equipment comply with the requirements of international regulations and that the ship is manned and operated in compliance with these rules.
 Organisation

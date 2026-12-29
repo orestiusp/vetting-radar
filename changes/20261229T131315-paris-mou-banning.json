@@ -1,0 +1,45 @@
+{
+  "id": "20261229T131315-paris-mou-banning",
+  "source_id": "paris-mou-banning",
+  "source_name": "Paris MoU – Banning",
+  "owner": "Paris MoU",
+  "category": "psc",
+  "url": "https://parismou.org/banning/",
+  "detected_at": "2026-12-29T13:13:15+00:00",
+  "previous_hash": "492d0563dc78d58876671e57ad0e0cb66aa10fe7a39ea2a807511bfcc2f108b5",
+  "new_hash": "1102fd662719248cf8c20e7a01192684b80730617261a0b0e2b54b17b2f193c1",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -1,7 +1,70 @@\n+Paris MoU\n+Memorandum\n+Port State Control Inspections\n+About Us\n+Secretariat\n+Inspection Data\n+Inspection Search\n+Company Performance\n+Ship Risk Calculations\n+Current Detentions\n Current Bannings\n-The Refusal of Access/Banning page lists ships that have been formally banned from entering any port or anchorage in the Paris MoU region — a measure applied following multiple detentions or a failure to honor detention conditions.\n-Each entry shows the ship’s particulars along with the port, date, and reason for the ban, making it possible to see which vessels are currently excluded from the Paris MoU region altogether.\n-This page provides a quick, transparent way to check whether a ship under consideration for charter, cargo, or business dealings is currently banned from Paris MoU ports, helping you avoid high-risk or substandard vessels.\n-Disclaimer\n-Paris MoU and EMSA assume no liability or responsibility for any errors or omissions resulting from (or pursuant to) errors or omissions in data submitted to or retrieved from the system.\n-No part of the information contained in this website may be stored in a retrieval system, or transmitted in any form, or by any means without prior authorisation in writing from the owners of the data.\n+Data Sharing\n+Publications\n+News\n+Annual Report\n+Appeal Procedures\n+Deficiency Codes\n+PSC Guidelines\n+Performance Calculations\n+Inspection Campaigns Results\n+Contact\n+Login\n+Zoeken naar:\n+Current Banning\n+Due to technical issues, the Current Banning list is not available\n+Contact\n+About\n+Paris MoU\n+Selection Scheme\n+Secretariat\n+Members\n+Memorandum\n+Privacy Statement\n+Inspection Data\n+Inspection Search\n+Company Performance\n+Ship Risk Calculations\n+Detentions\n+Current Banning\n+Publications\n+Appeal Procedures\n+Deficiency Codes\n+PSC Guidelines\n+Annual Report 2025\n+One Online\n+Ensuring safe, environmentally sound and compliant shipping across Europe and the North Atlantic.\n+Zoeken naar:\n+Paris MoU\n+Memorandum\n+Port State Control Inspections\n+About Us\n…(truncated)",
+    "lines_added": 69,
+    "lines_removed": 6,
+    "added_sample": [
+      "Paris MoU",
+      "Memorandum",
+      "Port State Control Inspections",
+      "About Us",
+      "Secretariat",
+      "Inspection Data",
+      "Inspection Search",
+      "Company Performance",
+      "Ship Risk Calculations",
+      "Current Detentions",
+      "Data Sharing",
+      "Publications",
+      "News",
+      "Annual Report",
+      "Appeal Procedures"
+    ],
+    "removed_sample": [
+      "The Refusal of Access/Banning page lists ships that have been formally banned from entering any port or anchorage in the Paris MoU region — a measure applied following multiple detentions or a failure to honor detention conditions.",
+      "Each entry shows the ship’s particulars along with the port, date, and reason for the ban, making it possible to see which vessels are currently excluded from the Paris MoU region altogether.",
+      "This page provides a quick, transparent way to check whether a ship under consideration for charter, cargo, or business dealings is currently banned from Paris MoU ports, helping you avoid high-risk or substandard vessels.",
+      "Disclaimer",
+      "Paris MoU and EMSA assume no liability or responsibility for any errors or omissions resulting from (or pursuant to) errors or omissions in data submitted to or retrieved from the system.",
+      "No part of the information contained in this website may be stored in a retrieval system, or transmitted in any form, or by any means without prior authorisation in writing from the owners of the data."
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}
