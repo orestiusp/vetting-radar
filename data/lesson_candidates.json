@@ -3,48 +3,64 @@
   "feeds": {
     "maib": {
       "initialised": true,
-      "last_checked": "2026-12-29T13:19:18+00:00",
-      "last_ok": "2026-12-29T13:19:18+00:00",
+      "last_checked": "2026-12-30T12:33:45+00:00",
+      "last_ok": "2026-12-30T12:33:45+00:00",
       "last_error": null,
       "items_in_feed": 50
     },
     "sg-tsib": {
       "initialised": true,
-      "last_checked": "2026-12-29T13:19:19+00:00",
-      "last_ok": "2026-12-29T13:19:19+00:00",
+      "last_checked": "2026-12-30T12:33:46+00:00",
+      "last_ok": "2026-12-30T12:33:46+00:00",
       "last_error": null,
-      "items_in_feed": 72
+      "items_in_feed": 73
     },
     "no-nsia": {
       "initialised": true,
-      "last_checked": "2026-12-29T13:19:19+00:00",
-      "last_ok": "2026-12-29T13:19:19+00:00",
+      "last_checked": "2026-12-30T12:33:46+00:00",
+      "last_ok": "2026-12-30T12:33:46+00:00",
       "last_error": null,
       "items_in_feed": 2
     },
     "ocimf-info": {
       "initialised": true,
-      "last_checked": "2026-12-29T13:19:20+00:00",
-      "last_ok": "2026-12-29T13:19:20+00:00",
+      "last_checked": "2026-12-30T12:33:47+00:00",
+      "last_ok": "2026-12-30T12:33:47+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "swedish-club": {
       "initialised": true,
-      "last_checked": "2026-12-29T13:19:20+00:00",
-      "last_ok": "2026-12-29T13:19:20+00:00",
+      "last_checked": "2026-12-30T12:33:48+00:00",
+      "last_ok": "2026-12-30T12:33:48+00:00",
       "last_error": null,
       "items_in_feed": 10
     },
     "ukpandi-circulars": {
       "initialised": true,
-      "last_checked": "2026-12-29T13:19:20+00:00",
-      "last_ok": "2026-12-29T13:19:20+00:00",
+      "last_checked": "2026-12-30T12:33:48+00:00",
+      "last_ok": "2026-12-30T12:33:48+00:00",
       "last_error": null,
       "items_in_feed": 10
     }
   },
   "candidates": [
+    {
+      "key": "da552a1778318441",
+      "feed": "sg-tsib",
+      "source_body": "Transport Safety Investigation Bureau, Singapore",
+      "source_type": "investigation",
+      "title": "Collision in Singapore Strait between bunker tanker and bulk carrier [PDF, 1.6 MB]",
+      "url": "https://isomer-user-content.by.gov.sg/287/116301c5-7080-4e52-a4c9-7855d9b6fcc7/FR%20-%20CAS.207%20-%20Collision%20between%20Marine%20Dynamo%20and%20Flag%20Gangos%20in%20Singapore%20Strait%20on%201%20Sep%202025.pdf",
+      "published": "Mon, 01 Sep 2025 00:00:00 +0800",
+      "summary_from_feed": "Marine Dynamo [TA] and Flag Gangos [CS]",
+      "relevance": "tanker-relevant",
+      "found_at": "2026-12-30T12:33:46+00:00",
+      "status": "new",
+      "reviewed": false,
+      "publish": false,
+      "lesson_id": null
+    },
     {
       "key": "bc6d0ebc70d0f852",
       "feed": "ukpandi-circulars",
@@ -3022,5 +3038,5 @@
       "lesson_id": null
     }
   ],
-  "open_new": 28
+  "open_new": 29
 }
