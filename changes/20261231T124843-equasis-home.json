@@ -1,0 +1,32 @@
+{
+  "id": "20261231T124843-equasis-home",
+  "source_id": "equasis-home",
+  "source_name": "Equasis – home",
+  "owner": "Equasis",
+  "category": "psc",
+  "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+  "detected_at": "2026-12-31T12:48:43+00:00",
+  "previous_hash": "0ae30a578e376ddb8e97dc81a3af4d1d9cdc4de520f6376809ee8ee672584e86",
+  "new_hash": "de221797033972a4d4637c1b94b4664820383a9c458724fd49e0364b06d8b2b9",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -37,3 +37,3 @@\n Paris MoU\n-Indian Ocean MoU\n+Russian Maritime Register of Shipping\n Nippon Kaiji Kyokai\n@@ -41,5 +41,5 @@\n American Bureau of Shipping\n-Polish Register of Shipping\n-US Coast Guard - QualShip 21\n-US Coast Guard - E_ZERO\n+Türk Loydu\n+Mediterranean MoU\n+Paris MoU\n USER ACTIVITY :",
+    "lines_added": 4,
+    "lines_removed": 4,
+    "added_sample": [
+      "Russian Maritime Register of Shipping",
+      "Türk Loydu",
+      "Mediterranean MoU",
+      "Paris MoU"
+    ],
+    "removed_sample": [
+      "Indian Ocean MoU",
+      "Polish Register of Shipping",
+      "US Coast Guard - QualShip 21",
+      "US Coast Guard - E_ZERO"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}
