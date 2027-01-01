@@ -1,0 +1,28 @@
+{
+  "id": "20270101T131916-equasis-home",
+  "source_id": "equasis-home",
+  "source_name": "Equasis – home",
+  "owner": "Equasis",
+  "category": "psc",
+  "url": "https://www.equasis.org/EquasisWeb/public/HomePage",
+  "detected_at": "2027-01-01T13:19:16+00:00",
+  "previous_hash": "de221797033972a4d4637c1b94b4664820383a9c458724fd49e0364b06d8b2b9",
+  "new_hash": "c1364146c261aca1d6ae016cca988f90970da63d7fd1094d8046af5991061fb0",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -34,2 +34,4 @@\n LAST DATA UPDATE :\n+CDI\n+INTERCARGO\n Türk Loydu\n@@ -42,4 +44,2 @@\n Türk Loydu\n-Mediterranean MoU\n-Paris MoU\n USER ACTIVITY :",
+    "lines_added": 2,
+    "lines_removed": 2,
+    "added_sample": [
+      "CDI",
+      "INTERCARGO"
+    ],
+    "removed_sample": [
+      "Mediterranean MoU",
+      "Paris MoU"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

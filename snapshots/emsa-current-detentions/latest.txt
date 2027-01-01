@@ -1,7 +1,13 @@
+EMSA Portal
+Maintenance page
+Dear user,
+EMSA Portal is under maintenance and for this reason cannot be accessed.
+To access the Maritime Applications, use the following links:
+SEG
+EODC
+THETIS
+THETIS-EU
+THETIS-MED
+Sorry for the inconvenience,
 EMSA
-Maritime Applications
-Username
-Password
-Lost Password
-EMSA © 2023
-Personal data protection clause
+EMSA © 2026

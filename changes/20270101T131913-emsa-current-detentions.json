@@ -1,0 +1,42 @@
+{
+  "id": "20270101T131913-emsa-current-detentions",
+  "source_id": "emsa-current-detentions",
+  "source_name": "EMSA THETIS – current detentions",
+  "owner": "EMSA",
+  "category": "psc",
+  "url": "https://portal.emsa.europa.eu/web/thetis/current-detentions",
+  "detected_at": "2027-01-01T13:19:13+00:00",
+  "previous_hash": "377cf44be866bd4b078f0b09a8f7ce4d77678aaa291ab62f3ab14d4f5cee8832",
+  "new_hash": "e9efb8cc7018f5c8c1110e95bb1165b086c37eea30a52cd027ef372651a935b8",
+  "diff": {
+    "unified_diff": "--- previous\n+++ current\n@@ -1,7 +1,13 @@\n+EMSA Portal\n+Maintenance page\n+Dear user,\n+EMSA Portal is under maintenance and for this reason cannot be accessed.\n+To access the Maritime Applications, use the following links:\n+SEG\n+EODC\n+THETIS\n+THETIS-EU\n+THETIS-MED\n+Sorry for the inconvenience,\n EMSA\n-Maritime Applications\n-Username\n-Password\n-Lost Password\n-EMSA © 2023\n-Personal data protection clause\n+EMSA © 2026",
+    "lines_added": 12,
+    "lines_removed": 6,
+    "added_sample": [
+      "EMSA Portal",
+      "Maintenance page",
+      "Dear user,",
+      "EMSA Portal is under maintenance and for this reason cannot be accessed.",
+      "To access the Maritime Applications, use the following links:",
+      "SEG",
+      "EODC",
+      "THETIS",
+      "THETIS-EU",
+      "THETIS-MED",
+      "Sorry for the inconvenience,",
+      "EMSA © 2026"
+    ],
+    "removed_sample": [
+      "Maritime Applications",
+      "Username",
+      "Password",
+      "Lost Password",
+      "EMSA © 2023",
+      "Personal data protection clause"
+    ]
+  },
+  "summary": null,
+  "significance": null,
+  "reviewed": false,
+  "publish": false
+}

@@ -32,6 +32,8 @@ Please Login first
 First time visiting ?
 You need to register in order to use ship and company search.
 LAST DATA UPDATE :
+CDI
+INTERCARGO
 Türk Loydu
 Mediterranean MoU
 Paris MoU
@@ -40,8 +42,6 @@ Nippon Kaiji Kyokai
 Lloyd's Register
 American Bureau of Shipping
 Türk Loydu
-Mediterranean MoU
-Paris MoU
 USER ACTIVITY :
 Cluster Maps
 Equasis's contributors
